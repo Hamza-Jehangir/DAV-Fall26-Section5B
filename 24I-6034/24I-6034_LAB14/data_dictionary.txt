@@ -1,0 +1,8 @@
+CityLight data dictionary (synthetic data, calendar year 2025)
+feeder_register: one row per feeder. transformer_capacity is total capacity, with its unit.
+energy_records: monthly energy supplied and billed (see energy_unit) and peak load (see load_unit).
+billing_records: monthly amount billed and paid in rupees, by tariff category.
+outage_logs: one row per outage, with start time, restoration time and reported cause.
+field_notes: remarks written by field staff.
+Suggested assumption for loading: power factor 0.9 (peak kW / (capacity kVA x 0.9)).
+Warning: files are raw and have not been checked.

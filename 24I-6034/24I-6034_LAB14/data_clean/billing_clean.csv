@@ -1,0 +1,1081 @@
+feeder_name,month,tariff_category,amount_billed_rs,amount_paid_rs,feeder_name_clean,tariff_clean,was_paid_imputed,amount_paid_clean
+Pasture Feeder,2025-09,Domestic,2934027,2753104.0,Pasture Feeder,Domestic,False,2753104.0
+Tubewell Feeder,2025-02,Agricultural,2096712,1706880.0,Tubewell Feeder,Agricultural,False,1706880.0
+Warehouse Feeder,2025-12,Domestic,798434,709839.0,Warehouse Feeder,Domestic,False,709839.0
+Sunrise Feeder,2025-04,Commercial,2616886,2428230.0,Sunrise Feeder,Commercial,False,2428230.0
+Orchard Feeder,2025-11,Domestic,6692190,6344190.0,Orchard Feeder,Domestic,False,6344190.0
+Clocktower Feeder,2025-12,Commercial,2206903,1741603.0,Clocktower Feeder,Commercial,False,1741603.0
+Foundry Feeder,2025-09,Industrial,12809546,12021577.0,Foundry Feeder,Industrial,False,12021577.0
+Sunrise Feeder,2025-02,Domestic,5474589,,Sunrise Feeder,Domestic,True,5176837.0
+Museum Feeder,2025-10,Commercial,5682832,4346094.0,Museum Feeder,Commercial,False,4346094.0
+Meadow Feeder,2025-10,Domestic,7574200,5698311.0,Meadow Feeder,Domestic,False,5698311.0
+Tubewell Feeder,2025-08,Agricultural,3346283,2752774.0,Tubewell Feeder,Agricultural,False,2752774.0
+Assembly Feeder,2025-04,Industrial,10754489,10255824.0,Assembly Feeder,Industrial,False,10255824.0
+Riverside Feeder,2025-10,Commercial,1314061,1273743.0,Riverside Feeder,Commercial,False,1273743.0
+Hillview Feeder,2025-06,Commercial,3838728,3482602.0,Hillview Feeder,Commercial,False,3482602.0
+Pasture Feeder,2025-12,Agricultural,1481602,1300393.0,Pasture Feeder,Agricultural,False,1300393.0
+City Park Feeder,2025-03,Commercial,7370397,6472035.0,City Park Feeder,Commercial,False,6472035.0
+Textile Feeder,2025-10,Commercial,1890838,1679249.0,Textile Feeder,Commercial,False,1679249.0
+Stonebridge Feeder,2025-04,Domestic,4232663,3479434.0,Stonebridge Feeder,Domestic,False,3479434.0
+Pasture Feeder,2025-03,Agricultural,1622749,1520874.0,Pasture Feeder,Agricultural,False,1520874.0
+Library Feeder,2025-02,Domestic,5017188,3989171.0,Library Feeder,Domestic,False,3989171.0
+Garden Feeder,2025-05,Domestic,5414929,5078597.0,Garden Feeder,Domestic,False,5078597.0
+Sunrise Feeder,2025-04,Domestic,6620965,6227432.0,Sunrise Feeder,Domestic,False,6227432.0
+Canal Feeder,2025-09,Domestic,3757098,2996008.0,Canal Feeder,Domestic,False,2996008.0
+Warehouse Feeder,2025-09,Commercial,2525482,2200693.0,Warehouse Feeder,Commercial,False,2200693.0
+Stadium Feeder,2025-03,Commercial,7382837,6480766.0,Stadium Feeder,Commercial,False,6480766.0
+Garden Feeder,2025-11,Domestic,4215101,3926713.0,Garden Feeder,Domestic,False,3926713.0
+City Park Feeder,2025-10,Domestic,6601702,5572350.0,City Park Feeder,Domestic,False,5572350.0
+Orchard Feeder,2025-08,Commercial,3664854,3541962.0,Orchard Feeder,Commercial,False,3541962.0
+Cement Feeder,2025-05,Commercial,2383060,2200722.0,Cement Feeder,Commercial,False,2200722.0
+Orchard Feeder,2025-09,Domestic,8563062,8093666.0,Orchard Feeder,Domestic,False,8093666.0
+Fountain Feeder,2025-04,Commercial,8071104,7022845.0,Fountain Feeder,Commercial,False,7022845.0
+Maple Feeder,2025-10,Domestic,2012431,1565346.0,Maple Feeder,Domestic,False,1565346.0
+Canal Feeder,2025-01,Domestic,2769963,2310061.0,Canal Feeder,Domestic,False,2310061.0
+Clocktower Feeder,2025-04,Commercial,2399441,1819414.0,Clocktower Feeder,Commercial,False,1819414.0
+Museum Feeder,2025-11,Commercial,5488266,4428988.0,Museum Feeder,Commercial,False,4428988.0
+Riverside Feeder,2025-04,Commercial,1551382,1460030.0,Riverside Feeder,Commercial,False,1460030.0
+Windmill Feeder,2025-12,Domestic,3017935,2532181.0,Windmill Feeder,Domestic,False,2532181.0
+Hillview Feeder,2025-10,Domestic,6441914,5681085.0,Hillview Feeder,Domestic,False,5681085.0
+Station Feeder,2025-02,Domestic,4547481,4305637.0,Station Feeder,Domestic,False,4305637.0
+Fountain Feeder,2025-07,Domestic,7516797,6319922.0,Fountain Feeder,Domestic,False,6319922.0
+Textile Feeder,2025-02,Commercial,1568935,,Textile Feeder,Commercial,True,1369929.0
+Garden Feeder,2025-03,Domestic,4831119,4437927.0,Garden Feeder,Domestic,False,4437927.0
+Cold Store Fdr,2025-12,Industrial,8632852,8391184.0,Cold Store Feeder,Industrial,False,8391184.0
+Hillview Feeder,2025-08,Domestic,8793640,7480398.0,Hillview Feeder,Domestic,False,7480398.0
+Chemical Feeder,2025-05,Domestic,971696,936903.0,Chemical Feeder,Domestic,False,936903.0
+Dry Port Feeder,2025-08,Commercial,4007013,3552128.0,Dry Port Feeder,Commercial,False,3552128.0
+Dry Port Feeder,2025-11,Domestic,1262759,1085667.0,Dry Port Feeder,Domestic,False,1085667.0
+Packaging Feeder,2025-11,Domestic,913103,764236.0,Packaging Feeder,Domestic,False,764236.0
+TUBEWELL FEEDER,2025-05,Domestic,5274469,4219108.0,Tubewell Feeder,Domestic,False,4219108.0
+Museum Feeder,2025-12,Domestic,4167173,3391584.0,Museum Feeder,Domestic,False,3391584.0
+Meadow Feeder,2025-05,Commercial,4008530,2937420.0,Meadow Feeder,Commercial,False,2937420.0
+Meadow,2025-06,Commercial,4192043,3186219.0,Meadow Feeder,Commercial,False,3186219.0
+Sunrise Feeder,2025-02,Commercial,2111424,2023140.0,Sunrise Feeder,Commercial,False,2023140.0
+Tubewell Feeder,2025-11,Domestic,4016712,3419787.0,Tubewell Feeder,Domestic,False,3419787.0
+Pasture Feeder,2025-10,Agricultural,1588376,1468268.0,Pasture Feeder,Agricultural,False,1468268.0
+Court Road Feeder,2025-06,Domestic,4628220,4075011.0,Heritage Feeder,Domestic,False,4075011.0
+Pinewood Feeder,2025-10,Domestic,4583136,3375010.0,Pinewood Feeder,Domestic,False,3375010.0
+Maple Feeder,2025-10,Commercial,803240,630876.0,Maple Feeder,Commercial,False,630876.0
+Court Road Feeder,2025-02,Domestic,3155064,2781682.0,Heritage Feeder,Domestic,False,2781682.0
+Warehouse Feeder,2025-11,Ind.,7769311,7059651.0,Warehouse Feeder,Industrial,False,7059651.0
+Valley Feeder,2025-02,Commercial,1366798,1178841.0,New Valley Feeder,Commercial,False,1178841.0
+Warehouse Feeder,2025-10,Domestic,962679,842888.0,Warehouse Feeder,Domestic,False,842888.0
+Chemical Feeder,2025-03,Industrial,7372668,7178959.0,Chemical Feeder,Industrial,False,7178959.0
+Cold Store Feeder,2025-07,Commercial,3077069,2868449.0,Cold Store Feeder,Commercial,False,2868449.0
+pasture feeder,2025-01,Agricultural,1409570,1351698.0,Pasture Feeder,Agricultural,False,1351698.0
+Mango Grove Feeder,2025-01,Domestic,2760290,2068688.0,Mango Grove Feeder,Domestic,False,2068688.0
+Heritage Feeder,2025-09,Commercial,5282241,4696823.0,Heritage Feeder,Commercial,False,4696823.0
+Riverside Feeder,2025-04,Domestic,3625762,3382662.0,Riverside Feeder,Domestic,False,3382662.0
+City Park Feeder,2025-05,Commercial,10172894,8782279.0,City Park Feeder,Commercial,False,8782279.0
+Steel Yard Feeder,2025-05,Domestic,906600,886853.0,Steel Yard Feeder,Domestic,False,886853.0
+Foundry Feeder,2025-06,Domestic,1577953,1544901.0,Foundry Feeder,Domestic,False,1544901.0
+Warehouse Feeder,2025-02,Commercial,1697062,1473360.0,Warehouse Feeder,Commercial,False,1473360.0
+Dry Port Feeder,2025-11,Commercial,2788141,2508953.0,Dry Port Feeder,Commercial,False,2508953.0
+Heritage Feeder,2025-11,Domestic,2901855,2646636.0,Heritage Feeder,Domestic,False,2646636.0
+Foundry Feeder,2025-01,Commercial,2551380,2405782.0,Foundry Feeder,Commercial,False,2405782.0
+Packaging Feeder,2025-12,Domestic,957824,829652.0,Packaging Feeder,Domestic,False,829652.0
+Windmill Feeder,2025-06,Domestic,4634292,3822030.0,Windmill Feeder,Domestic,False,3822030.0
+Valley Feeder,2025-03,Domestic,3462416,3064957.0,New Valley Feeder,Domestic,False,3064957.0
+Dry Port Feeder,2025-01,Domestic,1163938,979409.0,Dry Port Feeder,Domestic,False,979409.0
+Textile Feeder,2025-11,Commercial,1786493,1521108.0,Textile Feeder,Commercial,False,1521108.0
+Clocktower Feeder  ,2025-06,Domestic,2492585,1909945.0,Clocktower Feeder,Domestic,False,1909945.0
+Meadow Feeder,2025-10,Commercial,3135783,2451971.0,Meadow Feeder,Commercial,False,2451971.0
+Warehouse Feeder,2025-04,Commercial,2114839,1891741.0,Warehouse Feeder,Commercial,False,1891741.0
+Hillview Feeder,2025-12,Commercial,2515580,2189102.0,Hillview Feeder,Commercial,False,2189102.0
+Fountain Feeder,2025-05,Commercial,8535841,7225334.0,Fountain Feeder,Commercial,False,7225334.0
+Mango Grove Feeder,2025-12,Agricultural,1579540,1274826.0,Mango Grove Feeder,Agricultural,False,1274826.0
+Meadow Feeder,2025-09,Domestic,8959057,7016154.0,Meadow Feeder,Domestic,False,7016154.0
+Canal Feeder  ,2025-11,Agricultural,1642695,1397056.0,Canal Feeder,Agricultural,False,1397056.0
+Steel Yard Feeder,2025-02,Commercial,1563792,1456239.0,Steel Yard Feeder,Commercial,False,1456239.0
+Stadium Feeder,2025-01,Domestic,5618846,4881486.0,Stadium Feeder,Domestic,False,4881486.0
+Meadow-Feeder,2025-02,Commercial,2360304,1780361.0,Meadow Feeder,Commercial,False,1780361.0
+Stonebridge Feeder,2025-09,Domestic,4817489,3752266.0,Stonebridge Feeder,Domestic,False,3752266.0
+New Valley Feeder,2025-07,Commercial,2098488,1833895.0,New Valley Feeder,Commercial,False,1833895.0
+Tubewell Feeder,2025-04,Domestic,4873058,4301001.0,Tubewell Feeder,Domestic,False,4301001.0
+Dry Port Feeder,2025-03,Domestic,1353837,1206202.0,Dry Port Feeder,Domestic,False,1206202.0
+Assembly Feeder,2025-01,Commercial,2293221,2186280.0,Assembly Feeder,Commercial,False,2186280.0
+WAREHOUSE FEEDER,2025-04,Domestic,891044,796234.0,Warehouse Feeder,Domestic,False,796234.0
+Sunrise Feeder,2025-12,Commercial,2654077,2621061.0,Sunrise Feeder,Commercial,False,2621061.0
+Assembly Feeder,2025-09,Domestic,1192886,1137496.0,Assembly Feeder,Domestic,False,1137496.0
+Chemical Feeder,2025-02,Domestic,656994,638712.0,Chemical Feeder,Domestic,False,638712.0
+Packaging Feeder,2025-05,Commercial,2738129,2395106.0,Packaging Feeder,Commercial,False,2395106.0
+Packaging Feeder,2025-06,COMMERCIAL,3077147,,Packaging Feeder,Commercial,True,2647632.0
+Cement Feeder,2025-06,Industrial,11518946,11292394.0,Cement Feeder,Industrial,False,11292394.0
+Library Feeder,2025-10,Commercial,7529925,5923034.0,Library Feeder,Commercial,False,5923034.0
+Fountain Feeder,2025-04,Domestic,5898777,5364850.0,Fountain Feeder,Domestic,False,5364850.0
+Assembly Feeder,2025-04,Domestic,1212726,1128634.0,Assembly Feeder,Domestic,False,1128634.0
+Canal Feeder,2025-10,Agricultural,1753508,1424663.0,Canal Feeder,Agricultural,False,1424663.0
+Dry Port Feeder,2025-07,Domestic,1791029,1586540.0,Dry Port Feeder,Domestic,False,1586540.0
+Steel Yard Feeder,2025-09,Domestic,859768,844720.0,Steel Yard Feeder,Domestic,False,844720.0
+Court Road Feeder,2025-05,Domestic,4330738,3811495.0,Heritage Feeder,Domestic,False,3811495.0
+Packaging Feeder,2025-02,Commercial,2083474,1749483.0,Packaging Feeder,Commercial,False,1749483.0
+Barrage Feeder,2025-06,Domestic,4705438,3895073.0,Barrage Feeder,Domestic,False,3895073.0
+Steel Yard Feeder,2025-08,Domestic,956886,927822.0,Steel Yard Feeder,Domestic,False,927822.0
+Textile Feeder,2025-04,Commercial,1781817,1566373.0,Textile Feeder,Commercial,False,1566373.0
+Stonebridge Feeder,2025-12,Agricultural,2029373,1558378.0,Stonebridge Feeder,Agricultural,False,1558378.0
+Textile Feeder,2025-04,Industrial,7613728,6942019.0,Textile Feeder,Industrial,False,6942019.0
+Chemical Feeder,2025-05,Commercial,2194881,2053125.0,Chemical Feeder,Commercial,False,2053125.0
+Sunrise Feeder,2025-10,Domestic,6781033,6173590.0,Sunrise Feeder,Domestic,False,6173590.0
+Greenfield Feeder,2025-11,Domestic,3901185,3213730.0,Greenfield Feeder,Domestic,False,3213730.0
+Cement Feeder,2025-06,Commercial,2836594,2704155.0,Cement Feeder,Commercial,False,2704155.0
+Steel Yard Feeder,2025-03,Domestic,677330,670195.0,Steel Yard Feeder,Domestic,False,670195.0
+Library Feeder,2025-03,Commercial,7049982,5590607.0,Library Feeder,Commercial,False,5590607.0
+Valley Feeder,2025-02,Domestic,3363871,2840542.0,New Valley Feeder,Domestic,False,2840542.0
+Assembly Feeder,2025-07,Domestic,1410898,1321150.0,Assembly Feeder,Domestic,False,1321150.0
+STATION FEEDER,2025-08,Commercial,9013044,8646860.0,Station Feeder,Commercial,False,8646860.0
+Meadow Feeder,2025-03,Commercial,2829614,2171960.0,Meadow Feeder,Commercial,False,2171960.0
+Harvest Feeder,2025-02,Domestic,3419702,,Harvest Feeder,Domestic,True,2985291.0
+Stonebridge Feeder,2025-02,Domestic,3476044,2700072.0,Stonebridge Feeder,Domestic,False,2700072.0
+Brick Kiln Feeder,2025-05,Domestic,1536912,,Brick Kiln Feeder,Domestic,True,1245411.0
+Assembly Feeder,2025-08,Domestic,1419623,1252754.0,Assembly Feeder,Domestic,False,1252754.0
+Orchard Feeder,2025-05,Domestic,9451042,9396238.0,Orchard Feeder,Domestic,False,9396238.0
+Lakeside Feeder,2025-06,Domestic,6124969,5134609.0,Lakeside Feeder,Domestic,False,5134609.0
+Textile Feeder,2025-09,Commercial,2097508,1767194.0,Textile Feeder,Commercial,False,1767194.0
+Valley Feeder,2025-04,Domestic,4115284,3779893.0,New Valley Feeder,Domestic,False,3779893.0
+Clocktower Feeder,2025-08,Domestic,2207823,1737340.0,Clocktower Feeder,Domestic,False,1737340.0
+Lakeside Feeder,2025-04,Domestic,6004779,5094338.0,Lakeside Feeder,Domestic,False,5094338.0
+Stonebridge Feeder,2025-03,Agricultural,2121720,1780216.0,Stonebridge Feeder,Agricultural,False,1780216.0
+Brick Kiln Feeder,2025-08,Agricultural,910290,723929.0,Brick Kiln Feeder,Agricultural,False,723929.0
+Museum Feeder,2025-02,Domestic,4039944,3294767.0,Museum Feeder,Domestic,False,3294767.0
+Tubewell Feeder,2025-05,Agricultural,2976958,2527532.0,Tubewell Feeder,Agricultural,False,2527532.0
+Heritage Feeder,2025-08,Domestic,4561885,4036256.0,Heritage Feeder,Domestic,False,4036256.0
+Harvest Feeder,2025-04,Agricultural,2531637,2236860.0,Harvest Feeder,Agricultural,False,2236860.0
+Hillview Feeder,2025-05,Commercial,3380717,2863301.0,Hillview Feeder,Commercial,False,2863301.0
+Greenfield Feeder,2025-03,Domestic,4180460,3240770.0,Greenfield Feeder,Domestic,False,3240770.0
+New Valley Feeder,2025-09,Domestic,4262108,3937037.0,New Valley Feeder,Domestic,False,3937037.0
+orchard feeder,2025-12,Domestic,7086528,6396121.0,Orchard Feeder,Domestic,False,6396121.0
+Foundry Feeder,2025-05,Domestic,1406995,1402979.0,Foundry Feeder,Domestic,False,1402979.0
+STONEBRIDGE FEEDER,2025-09,Agricultural,2624881,2124325.0,Stonebridge Feeder,Agricultural,False,2124325.0
+Assembly Feeder,2025-02,Commercial,2315417,2167858.0,Assembly Feeder,Commercial,False,2167858.0
+Harvest Feeder,2025-04,Domestic,4429765,3952301.0,Harvest Feeder,Domestic,False,3952301.0
+Station Feeder,2025-05,Commercial,8060988,7330975.0,Station Feeder,Commercial,False,7330975.0
+Foundry Feeder,2025-08,Industrial,14770195,14545449.0,Foundry Feeder,Industrial,False,14545449.0
+Cold Store Feeder,2025-01,Commercial,2160722,1966680.0,Cold Store Feeder,Commercial,False,1966680.0
+steel yard feeder,2025-10,Domestic,748652,724321.0,Steel Yard Feeder,Domestic,False,724321.0
+Old Bazaar Feeder,2025-10,Commercial,1681650,1239600.0,Old Bazaar Feeder,Commercial,False,1239600.0
+Pinewood Feeder,2025-01,Domestic,4438927,3269694.0,Pinewood Feeder,Domestic,False,3269694.0
+Canal Feeder,2025-09,Agricultural,2191589,1837706.0,Canal Feeder,Agricultural,False,1837706.0
+Sunrise Feeder,2025-03,Domestic,6179414,5657324.0,Sunrise Feeder,Domestic,False,5657324.0
+Steel Yard Feeder,2025-01,Domestic,639427,615658.0,Steel Yard Feeder,Domestic,False,615658.0
+City Park Feeder,2025-12,Commercial,8157525,7283418.0,City Park Feeder,Commercial,False,7283418.0
+Station Feeder,2025-06,Commercial,8623827,8623827.0,Station Feeder,Commercial,False,8623827.0
+Stadium Feeder,2025-10,Commercial,7434365,6659528.0,Stadium Feeder,Commercial,False,6659528.0
+Stonebridge Feeder,2025-08,Agricultural,3000518,2465341.0,Stonebridge Feeder,Agricultural,False,2465341.0
+Foundry Feeder,2025-02,Industrial,10196404,10196404.0,Foundry Feeder,Industrial,False,10196404.0
+Packaging Feeder,2025-10,Commercial,2406811,1984440.0,Packaging Feeder,Commercial,False,1984440.0
+Warehouse Feeder,2025-05,Commercial,2635362,2391382.0,Warehouse Feeder,Commercial,False,2391382.0
+Stadium Feeder,2025-03,Domestic,5631190,4886602.0,Stadium Feeder,Domestic,False,4886602.0
+Foundry Feeder,2025-02,Domestic,1041324,983296.0,Foundry Feeder,Domestic,False,983296.0
+Maple Feeder,2025-07,Domestic,2955195,2336443.0,Maple Feeder,Domestic,False,2336443.0
+Dry Port Feeder,2025-08,Domestic,1668901,1472678.0,Dry Port Feeder,Domestic,False,1472678.0
+Hillview Feeder,2025-03,Domestic,6130835,5526425.0,Hillview Feeder,Domestic,False,5526425.0
+Warehouse Feeder,2025-12,Commercial,1956913,1725845.0,Warehouse Feeder,Commercial,False,1725845.0
+CANAL FEEDER,2025-12,Agricultural,1744151,1503087.0,Canal Feeder,Agricultural,False,1503087.0
+Chemical Feeder,2025-06,Domestic,1178827,1178827.0,Chemical Feeder,Domestic,False,1178827.0
+Well Side Feeder,2025-05,Domestic,4887100,3487117.0,Well Side Feeder,Domestic,False,3487117.0
+Well Side Feeder,2025-11,Domestic,3802141,2863105.0,Well Side Feeder,Domestic,False,2863105.0
+Sunrise Feeder,2025-11,Domestic,5729975,5603902.0,Sunrise Feeder,Domestic,False,5603902.0
+Cold Store Feeder,2025-10,Industrial,8911074,7967231.0,Cold Store Feeder,Industrial,False,7967231.0
+Windmill Feeder,2025-09,Domestic,3931493,3309578.0,Windmill Feeder,Domestic,False,3309578.0
+Tubewell Feeder,2025-08,Domestic,5838538,4953166.0,Tubewell Feeder,Domestic,False,4953166.0
+Tubewell Feeder,2025-09,Domestic,5007952,4342073.0,Tubewell Feeder,Domestic,False,4342073.0
+Packaging Feeder,2025-12,Commercial,2286571,1972779.0,Packaging Feeder,Commercial,False,1972779.0
+Dry Port Feeder,2025-01,Commercial,2714200,2432084.0,Dry Port Feeder,Commercial,False,2432084.0
+Pinewood Feeder,2025-11,Domestic,4236923,2850755.0,Pinewood Feeder,Domestic,False,2850755.0
+Pasture Feeder,2025-11,Agricultural,1302333,1232026.0,Pasture Feeder,Agricultural,False,1232026.0
+Clocktower Feeder,2025-07,Domestic,2547220,2020891.0,Clocktower Feeder,Domestic,False,2020891.0
+Chemical Feeder,2025-06,Commercial,2738399,2548684.0,Chemical Feeder,Commercial,False,2548684.0
+Fountain Feeder,2025-03,Commercial,7128729,6167689.0,Fountain Feeder,Commercial,False,6167689.0
+Cement Feeder,2025-08,Industrial,4121970,4121970.0,Cement Feeder,Industrial,False,4121970.0
+Old Bazaar Feeder,2025-10,Domestic,1386043,1042644.0,Old Bazaar Feeder,Domestic,False,1042644.0
+Mango Grove Feeder,2025-02,Agricultural,1609480,1279322.0,Mango Grove Feeder,Agricultural,False,1279322.0
+Warehouse Feeder,2025-03,Domestic,896198,767336.0,Warehouse Feeder,Domestic,False,767336.0
+Riverside Feeder,2025-08,Domestic,4540086,4156064.0,Riverside Feeder,Domestic,False,4156064.0
+Dry Port Feeder,2025-05,Commercial,2025499,1862603.0,Dry Port Feeder,Commercial,False,1862603.0
+Chemical Feeder,2025-07,Commercial,2437712,2437489.0,Chemical Feeder,Commercial,False,2437489.0
+Harvest Feeder,2025-12,Agricultural,2365941,2053485.0,Harvest Feeder,Agricultural,False,2053485.0
+Greenfield Feeder,2025-12,Domestic,3772938,3072128.0,Greenfield Feeder,Domestic,False,3072128.0
+Station Feeder,2025-01,Commercial,6522540,6234592.0,Station Feeder,Commercial,False,6234592.0
+Pasture Feeder  ,2025-01,Domestic,2403066,2182505.0,Pasture Feeder,Domestic,False,2182505.0
+Cement Feeder,2025-11,Industrial,7206025,6549782.0,Cement Feeder,Industrial,False,6549782.0
+Stadium Feeder,2025-12,Domestic,5730032,4790019.0,Stadium Feeder,Domestic,False,4790019.0
+Station Feeder,2025-05,Domestic,6518359,6112208.0,Station Feeder,Domestic,False,6112208.0
+Sunrise Feeder,2025-08,Commercial,3144294,3088281.0,Sunrise Feeder,Commercial,False,3088281.0
+Dry Port Feeder,2025-09,Commercial,3491434,3068505.0,Dry Port Feeder,Commercial,False,3068505.0
+Well Side Feeder,2025-01,Agricultural,2093561,1511063.0,Well Side Feeder,Agricultural,False,1511063.0
+City Park Feeder,2025-08,Commercial,10983789,9935803.0,City Park Feeder,Commercial,False,9935803.0
+Museum Feeder,2025-02,Commercial,5382675,4415220.0,Museum Feeder,Commercial,False,4415220.0
+Packaging Feeder,2025-05,Industrial,11011334,9422562.0,Packaging Feeder,Industrial,False,9422562.0
+Cold Store Feeder,2025-10,Domestic,919530,845089.0,Cold Store Feeder,Domestic,False,845089.0
+Old Bazaar Feeder,2025-08,Commercial,2174655,1583860.0,Old Bazaar Feeder,Commercial,False,1583860.0
+Chemical Feeder,2025-12,Commercial,1810988,1661241.0,Chemical Feeder,Commercial,False,1661241.0
+Barrage Feeder,2025-09,Domestic,3685316,3003813.0,Barrage Feeder,Domestic,False,3003813.0
+Warehouse Feeder,2025-05,Domestic,1048894,936662.0,Warehouse Feeder,Domestic,False,936662.0
+Chemical Feeder,2025-02,Industrial,6928854,6922134.0,Chemical Feeder,Industrial,False,6922134.0
+Mango Grove Feeder,2025-01,Agricultural,1634107,1258506.0,Mango Grove Feeder,Agricultural,False,1258506.0
+Canal Feeder,2025-02,Agricultural,1488227,1244559.0,Canal Feeder,Agricultural,False,1244559.0
+Textile Feeder,2025-09,Domestic,835665,760207.0,Textile Feeder,Domestic,False,760207.0
+New Valley Feeder,2025-10,Domestic,3824112,3412419.0,New Valley Feeder,Domestic,False,3412419.0
+Garden Feeder,2025-07,Domestic,6234457,5731051.0,Garden Feeder,Domestic,False,5731051.0
+Packaging Feeder,2025-12,Industrial,8786352,7536074.0,Packaging Feeder,Industrial,False,7536074.0
+Cement Feeder,2025-09,Commercial,2308290,2276750.0,Cement Feeder,Commercial,False,2276750.0
+Dry Port Feeder,2025-05,Industrial,8759953,8143434.0,Dry Port Feeder,Industrial,False,8143434.0
+Garden Feeder,2025-02,Domestic,3874676,3753830.0,Garden Feeder,Domestic,False,3753830.0
+Warehouse-Feeder,2025-01,Domestic,746607,675344.0,Warehouse Feeder,Domestic,False,675344.0
+Foundry Feeder,2025-01,Industrial,10495339,10443668.0,Foundry Feeder,Industrial,False,10443668.0
+Greenfield Feeder,2025-04,Commercial,1650432,1347994.0,Greenfield Feeder,Commercial,False,1347994.0
+Sunrise Feeder,2025-09,Domestic,7359373,6981062.0,Sunrise Feeder,Domestic,False,6981062.0
+Valley Feeder,2025-03,Commercial,1473888,1288871.0,New Valley Feeder,Commercial,False,1288871.0
+Canal Feeder,2025-03,Agricultural,1710650,,Canal Feeder,Agricultural,True,1434426.0
+Packaging Feeder,2025-04,Commercial,2381909,2037671.0,Packaging Feeder,Commercial,False,2037671.0
+Cold Store Feeder,2025-09,Domestic,1194482,1116696.0,Cold Store Feeder,Domestic,False,1116696.0
+Harvest,2025-06,Domestic,5760124,4921923.0,Harvest Feeder,Domestic,False,4921923.0
+Pasture Feeder,2025-08,Agricultural,2009380,1847207.0,Pasture Feeder,Agricultural,False,1847207.0
+Riverside Feeder,2025-08,Commercial,1858074,1736566.0,Riverside Feeder,Commercial,False,1736566.0
+Tubewell Feeder,2025-01,Agricultural,2521587,2079327.0,Tubewell Feeder,Agricultural,False,2079327.0
+Clocktower Feeder,2025-06,Commercial,3067895,2275994.0,Clocktower Feeder,Commercial,False,2275994.0
+Sunrise Feeder,2025-07,Commercial,3564447,3360165.0,Sunrise Feeder,Commercial,False,3360165.0
+Meadow Feeder,2025-04,Commercial,2997485,2205939.0,Meadow Feeder,Commercial,False,2205939.0
+Harvest Feeder,2025-12,Domestic,4197258,3515029.0,Harvest Feeder,Domestic,False,3515029.0
+Stonebridge Feeder,2025-05,Agricultural,2560447,2049856.0,Stonebridge Feeder,Agricultural,False,2049856.0
+Hillview Feeder,2025-01,Domestic,6359038,5510589.0,Hillview Feeder,Domestic,False,5510589.0
+Windmill Fdr,2025-05,Domestic,3827097,3124574.0,Windmill Feeder,Domestic,False,3124574.0
+Dry Port Feeder,2025-02,Commercial,2780438,2457870.0,Dry Port Feeder,Commercial,False,2457870.0
+Tubewell Feeder,2025-10,AGRICULTURAL,2507336,2028862.0,Tubewell Feeder,Agricultural,False,2028862.0
+RIVERSIDE FEEDER,2025-10,Domestic,3314911,3127633.0,Riverside Feeder,Domestic,False,3127633.0
+Barrage Feeder,2025-04,Domestic,3575385,,Barrage Feeder,Domestic,True,2918269.0
+Warehouse Feeder,2025-06,Industrial,11390442,10206507.0,Warehouse Feeder,Industrial,False,10206507.0
+Warehouse Feeder,2025-07,Industrial,11350763,10125550.0,Warehouse Feeder,Industrial,False,10125550.0
+Meadow Feeder,2025-06,Domestic,10648646,8268175.0,Meadow Feeder,Domestic,False,8268175.0
+ASSEMBLY FEEDER,2025-03,Industrial,9740039,9423331.0,Assembly Feeder,Industrial,False,9423331.0
+Barrage Feeder,2025-09,Agricultural,2191510,1792484.0,Barrage Feeder,Agricultural,False,1792484.0
+Old Bazaar Feeder  ,2025-12,Commercial,1646013,1241300.0,Old Bazaar Feeder,Commercial,False,1241300.0
+Orchard Feeder,2025-11,Commercial,2808862,2639131.0,Orchard Feeder,Commercial,False,2639131.0
+Maple Feeder,2025-06,Commercial,1062754,842728.0,Maple Feeder,Commercial,False,842728.0
+Pasture Feeder,2025-12,Domestic,2636248,2437634.0,Pasture Feeder,Domestic,False,2437634.0
+GREENFIELD FEEDER,2025-01,Commercial,1435154,1171422.0,Greenfield Feeder,Commercial,False,1171422.0
+Greenfield Feeder,2025-09,Commercial,1932015,1550251.0,Greenfield Feeder,Commercial,False,1550251.0
+Museum Feeder,2025-07,Domestic,6403774,5073638.0,Museum Feeder,Domestic,False,5073638.0
+Garden Feeder,2025-08,Domestic,6297907,5538712.0,Garden Feeder,Domestic,False,5538712.0
+Cold Store Feeder,2025-06,Industrial,12988205,12159148.0,Cold Store Feeder,Industrial,False,12159148.0
+Maple Feeder,2025-05,Domestic,2346806,1798359.0,Maple Feeder,Domestic,False,1798359.0
+Old Bazaar Feeder,2025-12,Domestic,1262165,940937.0,Old Bazaar Feeder,Domestic,False,940937.0
+Maple Fdr,2025-02,Commercial,676832,533442.0,Maple Feeder,Commercial,False,533442.0
+Harvest Feeder,2025-07,Domestic,5849692,4763806.0,Harvest Feeder,Domestic,False,4763806.0
+Orchard Feeder,2025-08,Domestic,9986474,8964780.0,Orchard Feeder,Domestic,False,8964780.0
+Cold Store Feeder,2025-03,Commercial,2140486,2018754.0,Cold Store Feeder,Commercial,False,2018754.0
+Meadow Feeder,2025-08,Commercial,4268468,3516252.0,Meadow Feeder,Commercial,False,3516252.0
+Dry Port Feeder,2025-07,Commercial,4443304,4038871.0,Dry Port Feeder,Commercial,False,4038871.0
+Packaging Feeder,2025-07,Domestic,1258990,1106762.0,Packaging Feeder,Domestic,False,1106762.0
+Garden-Feeder,2025-04,Commercial,6264282,5846460.0,Garden Feeder,Commercial,False,5846460.0
+Orchard Feeder,2025-03,Commercial,2932888,2826300.0,Orchard Feeder,Commercial,False,2826300.0
+Foundry Feeder,2025-12,Domestic,1237110,1219016.0,Foundry Feeder,Domestic,False,1219016.0
+Hillview Feeder,2025-09,Domestic,7829850,7070613.0,Hillview Feeder,Domestic,False,7070613.0
+Warehouse Feeder,2025-01,Industrial,7833872,7002460.0,Warehouse Feeder,Industrial,False,7002460.0
+Brick Kiln Feeder,2025-11,Agricultural,607443,483783.0,Brick Kiln Feeder,Agricultural,False,483783.0
+Orchard Feeder,2025-12,Commercial,3044603,2906523.0,Orchard Feeder,Commercial,False,2906523.0
+Barrage Feeder,2025-12,Agricultural,1893800,1513906.0,Barrage Feeder,Agricultural,False,1513906.0
+Harvest Feeder,2025-03,Domestic,3981414,3483953.0,Harvest Feeder,Domestic,False,3483953.0
+Greenfield Feeder,2025-07,Domestic,5898427,4467240.0,Greenfield Feeder,Domestic,False,4467240.0
+Station Feeder,2025-11,Domestic,4782237,4564384.0,Station Feeder,Domestic,False,4564384.0
+Cement Feeder,2025-03,Industrial,7528000,7528000.0,Cement Feeder,Industrial,False,7528000.0
+Barrage Feeder,2025-04,Agricultural,2010630,1532828.0,Barrage Feeder,Agricultural,False,1532828.0
+Well Side Feeder,2025-08,Agricultural,3169165,2400524.0,Well Side Feeder,Agricultural,False,2400524.0
+Brick Kiln Feeder,2025-07,Domestic,1679241,1402016.0,Brick Kiln Feeder,Domestic,False,1402016.0
+Heritage Feeder,2025-12,Commercial,4036448,3569014.0,Heritage Feeder,Commercial,False,3569014.0
+Pinewood Feeder,2025-03,Commercial,1736583,1120900.0,Pinewood Feeder,Commercial,False,1120900.0
+Harvest Feeder,2025-10,Domestic,4135386,3627961.0,Harvest Feeder,Domestic,False,3627961.0
+Clocktower Feeder,2025-01,Commercial,1976743,1555480.0,Clocktower Feeder,Commercial,False,1555480.0
+Textile Feeder,2025-05,Domestic,894656,782468.0,Textile Feeder,Domestic,False,782468.0
+Stadium Feeder,2025-06,Commercial,10273099,9017668.0,Stadium Feeder,Commercial,False,9017668.0
+Meadow Feeder,2025-05,Domestic,9947317,7777346.0,Meadow Feeder,Domestic,False,7777346.0
+Cement Feeder,2025-11,Commercial,1798829,1653162.0,Cement Feeder,Commercial,False,1653162.0
+Maple Feeder,2025-01,Domestic,1784032,1340787.0,Maple Feeder,Domestic,False,1340787.0
+City Park Feeder,2025-04,Domestic,7089240,6211868.0,City Park Feeder,Domestic,False,6211868.0
+Maple Feeder,2025-11,Domestic,1829910,1373324.0,Maple Feeder,Domestic,False,1373324.0
+Stadium Feeder,2025-08,Domestic,7776960,6645788.0,Stadium Feeder,Domestic,False,6645788.0
+Warehouse Feeder,2025-07,Domestic,1185383,1033121.0,Warehouse Feeder,Domestic,False,1033121.0
+Assembly Feeder,2025-11,Industrial,8852048,8488005.0,Assembly Feeder,Industrial,False,8488005.0
+Cold Store Feeder,2025-08,Domestic,1273186,1142718.0,Cold Store Feeder,Domestic,False,1142718.0
+Orchard Feeder,2025-04,Commercial,3185535,2957736.0,Orchard Feeder,Commercial,False,2957736.0
+Canal Feeder,2025-05,Agricultural,2242855,1862029.0,Canal Feeder,Agricultural,False,1862029.0
+Fountain Feeder,2025-08,Domestic,7371428,6299288.0,Fountain Feeder,Domestic,False,6299288.0
+Stonebridge Feeder,2025-03,Domestic,3631960,2824604.0,Stonebridge Feeder,Domestic,False,2824604.0
+Heritage Feeder,2025-08,Commercial,6437913,5755919.0,Heritage Feeder,Commercial,False,5755919.0
+Textile Feeder,2025-10,Domestic,777797,745724.0,Textile Feeder,Domestic,False,745724.0
+Library,2025-06,Domestic,7485156,6327839.0,Library Feeder,Domestic,False,6327839.0
+Cold Store Feeder,2025-02,Industrial,8329371,7342898.0,Cold Store Feeder,Industrial,False,7342898.0
+Tubewell Feeder,2025-03,Agricultural,2360470,1967783.0,Tubewell Feeder,Agricultural,False,1967783.0
+Stonebridge Feeder,2025-06,Domestic,5586132,4230121.0,Stonebridge Feeder,Domestic,False,4230121.0
+Warehouse Feeder,2025-12,Industrial,8189586,7066875.0,Warehouse Feeder,Industrial,False,7066875.0
+Pasture Feeder,2025-11,Domestic,2359797,2161775.0,Pasture Feeder,Domestic,False,2161775.0
+Chemical Feeder,2025-10,Industrial,8042305,7871921.0,Chemical Feeder,Industrial,False,7871921.0
+Textile Fdr,2025-01,Commercial,1586792,1395207.0,Textile Feeder,Commercial,False,1395207.0
+Cement Feeder,2025-03,Domestic,784900,749224.0,Cement Feeder,Domestic,False,749224.0
+Library Feeder,2025-05,Commercial,9245745,7510844.0,Library Feeder,Commercial,False,7510844.0
+Pinewood Feeder,2025-07,Commercial,2702493,1894467.0,Pinewood Feeder,Commercial,False,1894467.0
+Clocktower Feeder,2025-10,Domestic,1911760,1486261.0,Clocktower Feeder,Domestic,False,1486261.0
+Canal Feeder,2025-02,Domestic,2602403,2187452.0,Canal Feeder,Domestic,False,2187452.0
+Heritage Feeder,2025-09,Domestic,4040402,3652660.0,Heritage Feeder,Domestic,False,3652660.0
+Lakeside Fdr,2025-12,Dom.,6101613,5190070.0,Lakeside Feeder,Domestic,False,5190070.0
+Cold Store Feeder,2025-11,Commercial,2004453,1847727.0,Cold Store Feeder,Commercial,False,1847727.0
+Tubewell Feeder,2025-07,Domestic,6351210,,Tubewell Feeder,Domestic,True,5263441.0
+Fountain Feeder,2025-01,Domestic,4930303,4168413.0,Fountain Feeder,Domestic,False,4168413.0
+Dry Port Feeder,2025-12,Commercial,3077931,2668679.0,Dry Port Feeder,Commercial,False,2668679.0
+Museum Feeder,2025-06,Commercial,7536841,5920658.0,Museum Feeder,Commercial,False,5920658.0
+Harvest Feeder,2025-05,Domestic,4991370,4412458.0,Harvest Feeder,Domestic,False,4412458.0
+Well Side Feeder,2025-09,Domestic,4924552,3652298.0,Well Side Feeder,Domestic,False,3652298.0
+Pinewood Feeder,2025-04,Commercial,1999625,1413101.0,Pinewood Feeder,Commercial,False,1413101.0
+Pasture Feeder,2025-07,Agricultural,2126544,1994404.0,Pasture Feeder,Agricultural,False,1994404.0
+Brick Kiln Feeder,2025-06,Domestic,1565043,1268206.0,Brick Kiln Feeder,Domestic,False,1268206.0
+Foundry Feeder,2025-03,Industrial,10606589,9688474.0,Foundry Feeder,Industrial,False,9688474.0
+Station Feeder,2025-08,Domestic,7118238,6834894.0,Station Feeder,Domestic,False,6834894.0
+Library Feeder,2025-07,Commercial,10274501,8309169.0,Library Feeder,Commercial,False,8309169.0
+Greenfield Feeder,2025-07,COMMERCIAL,2312059,1980910.0,Greenfield Feeder,Commercial,False,1980910.0
+Pasture Feeder,2025-04,Domestic,2793720,2622369.0,Pasture Feeder,Domestic,False,2622369.0
+Steel Yard Feeder,2025-04,Industrial,7745886,7520909.0,Steel Yard Feeder,Industrial,False,7520909.0
+OLD BAZAAR FEEDER,2025-05,Commercial,2063610,1501809.0,Old Bazaar Feeder,Commercial,False,1501809.0
+Garden Feeder,2025-10,Domestic,4913797,4549803.0,Garden Feeder,Domestic,False,4549803.0
+Packaging Feeder,2025-10,Domestic,1017372,885241.0,Packaging Feeder,Domestic,False,885241.0
+Meadow Feeder,2025-03,Domestic,7271300,5823009.0,Meadow Feeder,Domestic,False,5823009.0
+Textile Feeder,2025-10,Industrial,7411324,6580972.0,Textile Feeder,Industrial,False,6580972.0
+Barrage Feeder,2025-06,Agricultural,2703834,2138222.0,Barrage Feeder,Agricultural,False,2138222.0
+Pasture Feeder,2025-08,Domestic,3488542,3272386.0,Pasture Feeder,Domestic,False,3272386.0
+Foundry Feeder,2025-10,Industrial,11052700,10719251.0,Foundry Feeder,Industrial,False,10719251.0
+Harvest Feeder,2025-05,Agricultural,2860247,2365598.0,Harvest Feeder,Agricultural,False,2365598.0
+Textile Feeder,2025-02,Industrial,6666519,5985748.0,Textile Feeder,Industrial,False,5985748.0
+Cement Feeder,2025-12,Industrial,7743149,7321064.0,Cement Feeder,Industrial,False,7321064.0
+Library Feeder,2025-11,Commercial,6241934,5104349.0,Library Feeder,Commercial,False,5104349.0
+Textile Feeder,2025-12,Domestic,722705,637774.0,Textile Feeder,Domestic,False,637774.0
+Tubewell Feeder  ,2025-09,Agricultural,2875226,2307696.0,Tubewell Feeder,Agricultural,False,2307696.0
+Library Feeder,2025-12,Domestic,5331271,4246335.0,Library Feeder,Domestic,False,4246335.0
+Warehouse Feeder,2025-10,Commercial,2253993,2085618.0,Warehouse Feeder,Commercial,False,2085618.0
+Riverside Feeder,2025-01,Domestic,2924744,2756740.0,Riverside Feeder,Domestic,False,2756740.0
+Assembly Feeder,2025-08,Commercial,3429346,3194721.0,Assembly Feeder,Commercial,False,3194721.0
+Cold Store Fdr,2025-03,Industrial,8718356,8074648.0,Cold Store Feeder,Industrial,False,8074648.0
+OLD BAZAAR FEEDER,2025-04,Domestic,1486208,1114531.0,Old Bazaar Feeder,Domestic,False,1114531.0
+Steel Yard Feeder,2025-07,Commercial,2314794,2299461.0,Steel Yard Feeder,Commercial,False,2299461.0
+Meadow Feeder,2025-11,Domestic,6765361,5314387.0,Meadow Feeder,Domestic,False,5314387.0
+Chemical,2025-01,Industrial,7060911,7060911.0,Chemical Feeder,Industrial,False,7060911.0
+Stonebridge Feeder,2025-05,Domestic,4715389,,Stonebridge Feeder,Domestic,True,3734035.0
+Pinewood Feeder,2025-11,Commercial,1632678,1167760.0,Pinewood Feeder,Commercial,False,1167760.0
+Orchard Feeder,2025-09,Commercial,3386810,3107361.0,Orchard Feeder,Commercial,False,3107361.0
+Greenfield Feeder,2025-02,Domestic,3804636,3102899.0,Greenfield Feeder,Domestic,False,3102899.0
+Hillview Feeder,2025-02,Commercial,2137403,1733875.0,Hillview Feeder,Commercial,False,1733875.0
+Textile-Feeder,2025-04,Domestic,789922,682078.0,Textile Feeder,Domestic,False,682078.0
+Mango Grove Feeder,2025-02,Domestic,2697799,2012866.0,Mango Grove Feeder,Domestic,False,2012866.0
+Cold Store Feeder,2025-02,Domestic,838908,779737.0,Cold Store Feeder,Domestic,False,779737.0
+Stonebridge Feeder,2025-10,Agricultural,2282735,1818557.0,Stonebridge Feeder,Agricultural,False,1818557.0
+Museum Feeder,2025-07,Commercial,8294287,6671166.0,Museum Feeder,Commercial,False,6671166.0
+Court Road Feeder,2025-01,Commercial,4148168,3748804.0,Heritage Feeder,Commercial,False,3748804.0
+Stadium Feeder,2025-10,Domestic,5797566,4939424.0,Stadium Feeder,Domestic,False,4939424.0
+Cement Feeder,2025-01,Industrial,7369324,6802650.0,Cement Feeder,Industrial,False,6802650.0
+Well Side Feeder,2025-07,Agricultural,3103908,2247245.0,Well Side Feeder,Agricultural,False,2247245.0
+City Park Feeder,2025-11,Domestic,5609031,4839111.0,City Park Feeder,Domestic,False,4839111.0
+Fountain Feeder,2025-10,Domestic,5654835,4995542.0,Fountain Feeder,Domestic,False,4995542.0
+Old Bazaar Feeder,2025-09,Domestic,1578765,1128569.0,Old Bazaar Feeder,Domestic,False,1128569.0
+Greenfield Feeder,2025-06,Domestic,5750383,4467858.0,Greenfield Feeder,Domestic,False,4467858.0
+Greenfield Feeder,2025-06,Commercial,2259995,1817542.0,Greenfield Feeder,Commercial,False,1817542.0
+Cement Feeder,2025-10,Domestic,793514,787685.0,Cement Feeder,Domestic,False,787685.0
+Orchard Feeder,2025-06,Commercial,3892728,3511969.0,Orchard Feeder,Commercial,False,3511969.0
+Steel Yard Feeder,2025-12,Commercial,1598929,1460169.0,Steel Yard Feeder,Commercial,False,1460169.0
+Steel Yard Feeder,2025-11,Domestic,703184,681528.0,Steel Yard Feeder,Domestic,False,681528.0
+Windmill Feeder,2025-10,Agricultural,1933960,1690903.0,Windmill Feeder,Agricultural,False,1690903.0
+Old Bazaar Feeder,2025-06,Domestic,1828921,,Old Bazaar Feeder,Domestic,True,1320763.0
+Dry Port Feeder,2025-08,Industrial,15681628,13481164.0,Dry Port Feeder,Industrial,False,13481164.0
+Well Side Feeder,2025-04,Domestic,4443672,3330543.0,Well Side Feeder,Domestic,False,3330543.0
+Cement Feeder,2025-05,Industrial,9902294,9535906.0,Cement Feeder,Industrial,False,9535906.0
+Assembly Feeder,2025-12,Domestic,943922,869877.0,Assembly Feeder,Domestic,False,869877.0
+Barrage Feeder,2025-08,Domestic,4649584,3806144.0,Barrage Feeder,Domestic,False,3806144.0
+Textile Feeder,2025-08,Industrial,9263032,7877232.0,Textile Feeder,Industrial,False,7877232.0
+Barrage Feeder,2025-03,Domestic,3167720,2589124.0,Barrage Feeder,Domestic,False,2589124.0
+Textile Feeder,2025-05,Industrial,8768300,7682042.0,Textile Feeder,Industrial,False,7682042.0
+Station Feeder,2025-06,Domestic,7228958,7191338.0,Station Feeder,Domestic,False,7191338.0
+Well Side Feeder,2025-07,Domestic,5300039,3967515.0,Well Side Feeder,Domestic,False,3967515.0
+Garden Feeder,2025-01,Domestic,4359909,4200830.0,Garden Feeder,Domestic,False,4200830.0
+Library Feeder,2025-08,Commercial,9941492,7545301.0,Library Feeder,Commercial,False,7545301.0
+Chemical Feeder,2025-04,Industrial,8486063,8291316.0,Chemical Feeder,Industrial,False,8291316.0
+Brick Kiln Feeder,2025-08,Domestic,1663865,1300703.0,Brick Kiln Feeder,Domestic,False,1300703.0
+City Park Feeder,2025-04,Commercial,8620354,8024383.0,City Park Feeder,Commercial,False,8024383.0
+Cement Feeder,2025-04,Commercial,2010339,1879232.0,Cement Feeder,Commercial,False,1879232.0
+City Park Feeder,2025-06,Domestic,9139296,7795898.0,City Park Feeder,Domestic,False,7795898.0
+Stonebridge Feeder,2025-11,Agricultural,1914425,1448694.0,Stonebridge Feeder,Agricultural,False,1448694.0
+Steel Yard Feeder,2025-06,Industrial,9869089,9188235.0,Steel Yard Feeder,Industrial,False,9188235.0
+Clocktower Feeder,2025-08,Commercial,2828460,2278046.0,Clocktower Feeder,Commercial,False,2278046.0
+Dry Port Feeder,2025-12,Industrial,12090039,10995474.0,Dry Port Feeder,Industrial,False,10995474.0
+Pinewood Feeder,2025-12,Commercial,1812143,1230302.0,Pinewood Feeder,Commercial,False,1230302.0
+Maple Feeder,2025-09,Dom.,2278274,1759836.0,Maple Feeder,Domestic,False,1759836.0
+Brick Kiln Feeder,2025-09,Agricultural,804654,664579.0,Brick Kiln Feeder,Agricultural,False,664579.0
+Hillview-Feeder,2025-09,Commercial,2992258,2672696.0,Hillview Feeder,Commercial,False,2672696.0
+Museum Feeder,2025-01,Domestic,4066541,3385662.0,Museum Feeder,Domestic,False,3385662.0
+Harvest Feeder,2025-01,Agricultural,2098265,1752274.0,Harvest Feeder,Agricultural,False,1752274.0
+Station Feeder,2025-09,Domestic,6587130,6208021.0,Station Feeder,Domestic,False,6208021.0
+Greenfield Feeder,2025-08,Domestic,5601556,4326410.0,Greenfield Feeder,Domestic,False,4326410.0
+Mango Grove Feeder,2025-09,Domestic,3418203,2709632.0,Mango Grove Feeder,Domestic,False,2709632.0
+Riverside Feeder,2025-11,Domestic,3149140,3004522.0,Riverside Feeder,Domestic,False,3004522.0
+Packaging Feeder,2025-03,Domestic,960381,792011.0,Packaging Feeder,Domestic,False,792011.0
+Assembly-Feeder,2025-08,Industrial,13541536,12461864.0,Assembly Feeder,Industrial,False,12461864.0
+Packaging Feeder,2025-06,Domestic,1315247,1148003.0,Packaging Feeder,Domestic,False,1148003.0
+Museum Feeder,2025-11,Domestic,4099077,3158415.0,Museum Feeder,Domestic,False,3158415.0
+Clocktower Feeder,2025-10,Commercial,2359034,1830777.0,Clocktower Feeder,Commercial,False,1830777.0
+Stonebridge Feeder,2025-02,Agricultural,1897292,1525556.0,Stonebridge Feeder,Agricultural,False,1525556.0
+Library Feeder,2025-06,Commercial,9737456,7745789.0,Library Feeder,Commercial,False,7745789.0
+Clocktower Feeder,2025-05,Commercial,2979579,2277218.0,Clocktower Feeder,Commercial,False,2277218.0
+Old Bazaar Feeder,2025-01,Domestic,1234833,885782.0,Old Bazaar Feeder,Domestic,False,885782.0
+Chemical Feeder,2025-04,Commercial,1995391,1827056.0,Chemical Feeder,Commercial,False,1827056.0
+Meadow Feeder,2025-08,Domestic,10097000,7740133.0,Meadow Feeder,Domestic,False,7740133.0
+Foundry Feeder,2025-07,Industrial,15729240,15497724.0,Foundry Feeder,Industrial,False,15497724.0
+Lakeside Feeder,2025-05,Domestic,6025679,4907051.0,Lakeside Feeder,Domestic,False,4907051.0
+Stadium Feeder,2025-06,Domestic,8110021,7113279.0,Stadium Feeder,Domestic,False,7113279.0
+Foundry Feeder  ,2025-05,Commercial,3409642,3175341.0,Foundry Feeder,Commercial,False,3175341.0
+Pinewood Feeder,2025-01,Commercial,1647227,1196447.0,Pinewood Feeder,Commercial,False,1196447.0
+Textile Feeder,2025-06,Commercial,2293221,2002346.0,Textile Feeder,Commercial,False,2002346.0
+Cement Feeder,2025-08,Domestic,416814,383897.0,Cement Feeder,Domestic,False,383897.0
+Chemical Feeder,2025-04,Domestic,896646,862605.0,Chemical Feeder,Domestic,False,862605.0
+Maple Feeder,2025-12,Domestic,1805304,1429095.0,Maple Feeder,Domestic,False,1429095.0
+Windmill Feeder,2025-07,Domestic,4652094,3762842.0,Windmill Feeder,Domestic,False,3762842.0
+Stadium Feeder,2025-02,Domestic,5367517,4698817.0,Stadium Feeder,Domestic,False,4698817.0
+Library Feeder,2025-01,Domestic,5606447,4287908.0,Library Feeder,Domestic,False,4287908.0
+Pasture Feeder,2025-06,Agricultural,2141894,1996001.0,Pasture Feeder,Agricultural,False,1996001.0
+Maple Feeder,2025-01,Commercial,721148,594940.0,Maple Feeder,Commercial,False,594940.0
+Riverside Feeder,2025-03,Commercial,1352625,1258688.0,Riverside Feeder,Commercial,False,1258688.0
+Well Side Feeder,2025-12,Agricultural,2229573,1694191.0,Well Side Feeder,Agricultural,False,1694191.0
+Windmill Feeder,2025-12,Agricultural,1778235,1456995.0,Windmill Feeder,Agricultural,False,1456995.0
+Valley Feeder,2025-04,Commercial,1758110,1510284.0,New Valley Feeder,Commercial,False,1510284.0
+Maple Feeder,2025-04,Domestic,2183892,1682612.0,Maple Feeder,Domestic,False,1682612.0
+Warehouse Feeder,2025-02,Industrial,7228063,6460709.0,Warehouse Feeder,Industrial,False,6460709.0
+Pinewood Feeder,2025-06,Domestic,6540697,4374618.0,Pinewood Feeder,Domestic,False,4374618.0
+Chemical Feeder,2025-01,Domestic,697953,672444.0,Chemical Feeder,Domestic,False,672444.0
+Chemical Feeder,2025-08,Domestic,1005954,992930.0,Chemical Feeder,Domestic,False,992930.0
+Dry Port Feeder,2025-01,Industrial,11701540,10529018.0,Dry Port Feeder,Industrial,False,10529018.0
+New Valley Feeder,2025-12,Commercial,1422089,1204549.0,New Valley Feeder,Commercial,False,1204549.0
+Dry Port Feeder,2025-09,Industrial,14252827,12891381.0,Dry Port Feeder,Industrial,False,12891381.0
+Hillview Feeder,2025-01,Commercial,2547296,2172755.0,Hillview Feeder,Commercial,False,2172755.0
+Dry Port Feeder,2025-12,Domestic,1233966,1110551.0,Dry Port Feeder,Domestic,False,1110551.0
+Warehouse Feeder,2025-07,Commercial,2795817,2544314.0,Warehouse Feeder,Commercial,False,2544314.0
+Foundry Feeder,2025-12,Industrial,10978658,10809497.0,Foundry Feeder,Industrial,False,10809497.0
+Lakeside Feeder,2025-03,Commercial,1944104,1672086.0,Lakeside Feeder,Commercial,False,1672086.0
+City Park Feeder,2025-12,Domestic,5966823,5527954.0,City Park Feeder,Domestic,False,5527954.0
+Cold Store Feeder,2025-06,Commercial,3182751,2795650.0,Cold Store Feeder,Commercial,False,2795650.0
+Harvest Feeder,2025-06,Agricultural,3413156,2918387.0,Harvest Feeder,Agricultural,False,2918387.0
+Canal Feeder,2025-04,Domestic,3069132,2595406.0,Canal Feeder,Domestic,False,2595406.0
+Dry Port Feeder,2025-09,Domestic,1442060,1287282.0,Dry Port Feeder,Domestic,False,1287282.0
+Greenfield Feeder,2025-09,Domestic,4720493,3864462.0,Greenfield Feeder,Domestic,False,3864462.0
+Tubewell Feeder,2025-11,Agricultural,2374747,1990249.0,Tubewell Feeder,Agricultural,False,1990249.0
+Windmill Feeder,2025-10,Domestic,3519931,3102760.0,Windmill Feeder,Domestic,False,3102760.0
+Packaging Feeder,2025-08,Domestic,1419880,1165317.0,Packaging Feeder,Domestic,False,1165317.0
+Canal Feeder,2025-12,Domestic,2969931,2395272.0,Canal Feeder,Domestic,False,2395272.0
+Hillview Feeder,2025-05,Domestic,8298076,7089775.0,Hillview Feeder,Domestic,False,7089775.0
+Pasture Feeder,2025-07,Domestic,3470552,3119417.0,Pasture Feeder,Domestic,False,3119417.0
+Canal Feeder,2025-01,Agricultural,1735328,1430609.0,Canal Feeder,Agricultural,False,1430609.0
+Chemical Feeder,2025-10,Domestic,831133,822527.0,Chemical Feeder,Domestic,False,822527.0
+Cold Store Feeder,2025-12,Commercial,2136100,1984119.0,Cold Store Feeder,Commercial,False,1984119.0
+Garden Feeder,2025-01,Commercial,5788035,5283186.0,Garden Feeder,Commercial,False,5283186.0
+Clocktower Feeder,2025-05,Domestic,2253030,1795415.0,Clocktower Feeder,Domestic,False,1795415.0
+Dry Port Feeder,2025-04,Industrial,13547451,12109838.0,Dry Port Feeder,Industrial,False,12109838.0
+Sunrise Feeder,2025-09,Commercial,2885128,2803363.0,Sunrise Feeder,Commercial,False,2803363.0
+Packaging Feeder,2025-01,Domestic,962170,813317.0,Packaging Feeder,Domestic,False,813317.0
+Tubewell Feeder,2025-04,Agricultural,2738685,2306198.0,Tubewell Feeder,Agricultural,False,2306198.0
+Meadow Feeder,2025-02,Domestic,6617425,5008165.0,Meadow Feeder,Domestic,False,5008165.0
+Station Feeder,2025-10,Commercial,6828758,6369131.0,Station Feeder,Commercial,False,6369131.0
+Riverside Feeder,2025-05,Dom.,4227591,3900287.0,Riverside Feeder,Domestic,False,3900287.0
+Clocktower Feeder,2025-02,Commercial,2052697,1620058.0,Clocktower Feeder,Commercial,False,1620058.0
+Packaging Feeder,2025-06,Industrial,12548559,11048704.0,Packaging Feeder,Industrial,False,11048704.0
+Foundry Feeder,2025-03,Domestic,1048213,1034828.0,Foundry Feeder,Domestic,False,1034828.0
+Cold Store Feeder,2025-04,Domestic,939091,869597.0,Cold Store Feeder,Domestic,False,869597.0
+Dry Port Feeder,2025-10,Industrial,12362342,11040400.0,Dry Port Feeder,Industrial,False,11040400.0
+Brick Kiln Feeder,2025-03,Agricultural,637300,519293.0,Brick Kiln Feeder,Agricultural,False,519293.0
+Cement Feeder,2025-04,Domestic,853410,827454.0,Cement Feeder,Domestic,False,827454.0
+Orchard Feeder,2025-03,Domestic,7862002,7489265.0,Orchard Feeder,Domestic,False,7489265.0
+Orchard Feeder,2025-06,Domestic,9952928,9062935.0,Orchard Feeder,Domestic,False,9062935.0
+Brick Kiln Feeder,2025-03,Domestic,1152273,978409.0,Brick Kiln Feeder,Domestic,False,978409.0
+Cold Store Feeder,2025-10,Commercial,2168944,1964613.0,Cold Store Feeder,Commercial,False,1964613.0
+Brick-Kiln-Feeder,2025-02,Agricultural,622122,470195.0,Brick Kiln Feeder,Agricultural,False,470195.0
+Cement Feeder  ,2025-02,Commercial,1697887,1624681.0,Cement Feeder,Commercial,False,1624681.0
+Hillview Feeder,2025-11,Commercial,2336686,2045353.0,Hillview Feeder,Commercial,False,2045353.0
+Hillview Feeder,2025-07,Commercial,3598827,3112250.0,Hillview Feeder,Commercial,False,3112250.0
+Packaging Feeder,2025-11,Industrial,8820079,7889649.0,Packaging Feeder,Industrial,False,7889649.0
+Steel Yard Feeder,2025-02,Industrial,6268794,5970068.0,Steel Yard Feeder,Industrial,False,5970068.0
+Barrage Feeder,2025-10,Domestic,3307377,2640520.0,Barrage Feeder,Domestic,False,2640520.0
+Dry Port Feeder,2025-05,Domestic,869346,797515.0,Dry Port Feeder,Domestic,False,797515.0
+Tubewell Feeder,2025-06,Domestic,5826930,4813977.0,Tubewell Feeder,Domestic,False,4813977.0
+Sunrise Feeder,2025-11,Commercial,2218831,2117275.0,Sunrise Feeder,Commercial,False,2117275.0
+Foundry Feeder,2025-09,Commercial,3297319,3127312.0,Foundry Feeder,Commercial,False,3127312.0
+Barrage Feeder,2025-02,Domestic,3009143,,Barrage Feeder,Domestic,True,2456096.0
+Maple Feeder,2025-09,Commercial,892748,668846.0,Maple Feeder,Commercial,False,668846.0
+Orchard Feeder,2025-02,Commercial,2565294,2392064.0,Orchard Feeder,Commercial,False,2392064.0
+City Park Feeder,2025-02,Commercial,7178798,6204098.0,City Park Feeder,Commercial,False,6204098.0
+Fountain Feeder,2025-09,Commercial,8799816,7446344.0,Fountain Feeder,Commercial,False,7446344.0
+Well Side Feeder,2025-11,Agricultural,2220434,1689747.0,Well Side Feeder,Agricultural,False,1689747.0
+Well Side Feeder,2025-03,Agricultural,2146976,1671177.0,Well Side Feeder,Agricultural,False,1671177.0
+Assembly Feeder,2025-06,Domestic,1468317,1331488.0,Assembly Feeder,Domestic,False,1331488.0
+Library Feeder,2025-05,Domestic,7170666,5776594.0,Library Feeder,Domestic,False,5776594.0
+Greenfield Feeder,2025-03,Commercial,1646541,1357993.0,Greenfield Feeder,Commercial,False,1357993.0
+Canal Feeder,2025-08,Domestic,3986004,3191864.0,Canal Feeder,Domestic,False,3191864.0
+Sunrise Feeder,2025-05,Domestic,7999829,7302553.0,Sunrise Feeder,Domestic,False,7302553.0
+Stonebridge Feeder,2025-12,Domestic,3487330,2910390.0,Stonebridge Feeder,Domestic,False,2910390.0
+Chemical Feeder,2025-08,Commercial,2281129,2249884.0,Chemical Feeder,Commercial,False,2249884.0
+Old Bazaar Feeder,2025-03,Commercial,1645838,1207422.0,Old Bazaar Feeder,Commercial,False,1207422.0
+Dry Port Feeder,2025-03,Commercial,3006727,2674451.0,Dry Port Feeder,Commercial,False,2674451.0
+Textile Feeder,2025-08,Domestic,1035794,912259.0,Textile Feeder,Domestic,False,912259.0
+Cold Store Feeder  ,2025-05,Commercial,2671897,2373802.0,Cold Store Feeder,Commercial,False,2373802.0
+Well Side Feeder,2025-10,Agricultural,2441073,1814937.0,Well Side Feeder,Agricultural,False,1814937.0
+Old Bazaar Feeder,2025-07,Commercial,2466405,1827675.0,Old Bazaar Feeder,Commercial,False,1827675.0
+MANGO GROVE FEEDER,2025-03,Domestic,2695224,2041530.0,Mango Grove Feeder,Domestic,False,2041530.0
+Well Side Feeder,2025-03,Domestic,3745307,2761891.0,Well Side Feeder,Domestic,False,2761891.0
+Meadow Feeder,2025-07,Domestic,10031414,7081124.0,Meadow Feeder,Domestic,False,7081124.0
+Windmill Feeder,2025-04,Domestic,3773544,3115638.0,Windmill Feeder,Domestic,False,3115638.0
+Riverside Feeder,2025-06,Domestic,4608169,4049875.0,Riverside Feeder,Domestic,False,4049875.0
+Pasture Feeder,2025-04,Agricultural,1595777,1497446.0,Pasture Feeder,Agricultural,False,1497446.0
+Maple Feeder,2025-06,Domestic,2601320,2069167.0,Maple Feeder,Domestic,False,2069167.0
+Stonebridge Feeder,2025-07,Domestic,5108631,3869923.0,Stonebridge Feeder,Domestic,False,3869923.0
+Cold Store Feeder,2025-04,Industrial,9764403,8860318.0,Cold Store Feeder,Industrial,False,8860318.0
+Mango Grove Feeder,2025-04,Agricultural,1774279,1346420.0,Mango Grove Feeder,Agricultural,False,1346420.0
+Orchard Feeder,2025-01,Domestic,6723466,6449399.0,Orchard Feeder,Domestic,False,6449399.0
+Steel Yard Feeder,2025-09,Industrial,8613944,8284237.0,Steel Yard Feeder,Industrial,False,8284237.0
+Stonebridge Feeder,2025-08,Domestic,5199077,4195808.0,Stonebridge Feeder,Domestic,False,4195808.0
+Pinewood Fdr,2025-07,Domestic,6628895,4513052.0,Pinewood Feeder,Domestic,False,4513052.0
+Lakeside Feeder,2025-02,Commercial,1802480,1455733.0,Lakeside Feeder,Commercial,False,1455733.0
+Steel Yard Feeder,2025-10,Industrial,7264987,6972964.0,Steel Yard Feeder,Industrial,False,6972964.0
+Barrage Feeder,2025-11,Domestic,2992995,2306284.0,Barrage Feeder,Domestic,False,2306284.0
+Stadium Feeder  ,2025-05,Dom.,7176968,6423708.0,Stadium Feeder,Domestic,False,6423708.0
+Orchard Feeder,2025-07,Commercial,3748411,3602121.0,Orchard Feeder,Commercial,False,3602121.0
+Well Side Feeder,2025-01,Domestic,3930117,2947676.0,Well Side Feeder,Domestic,False,2947676.0
+Windmill Feeder,2025-03,Domestic,3212362,2740367.0,Windmill Feeder,Domestic,False,2740367.0
+Well Side Feeder,2025-02,Agricultural,2056821,1448434.0,Well Side Feeder,Agricultural,False,1448434.0
+Chemical Feeder,2025-09,Commercial,2239955,2239955.0,Chemical Feeder,Commercial,False,2239955.0
+Warehouse Feeder,2025-11,Domestic,882450,778348.0,Warehouse Feeder,Domestic,False,778348.0
+greenfield feeder,2025-11,Commercial,1654801,1340526.0,Greenfield Feeder,Commercial,False,1340526.0
+Pasture Feeder,2025-10,Domestic,2893919,2561974.0,Pasture Feeder,Domestic,False,2561974.0
+Lakeside Feeder,2025-07,Domestic,6070801,5012354.0,Lakeside Feeder,Domestic,False,5012354.0
+Dry Port Feeder,2025-02,Industrial,10664320,9080745.0,Dry Port Feeder,Industrial,False,9080745.0
+Stadium Feeder,2025-09,Domestic,7069467,6108966.0,Stadium Feeder,Domestic,False,6108966.0
+Tubewell Feeder,2025-02,Domestic,3602541,2743027.0,Tubewell Feeder,Domestic,False,2743027.0
+Hillview Feeder,2025-07,Domestic,9299817,7990567.0,Hillview Feeder,Domestic,False,7990567.0
+Barrage Feeder,2025-08,Agricultural,2731440,2077680.0,Barrage Feeder,Agricultural,False,2077680.0
+Brick Kiln Feeder,2025-02,Domestic,1080669,868651.0,Brick Kiln Feeder,Domestic,False,868651.0
+Foundry Feeder,2025-04,Commercial,3014477,2834525.0,Foundry Feeder,Commercial,False,2834525.0
+Pinewood Feeder,2025-04,Domestic,5110230,3513118.0,Pinewood Feeder,Domestic,False,3513118.0
+Mango Grove Feeder,2025-11,Domestic,2619933,1939453.0,Mango Grove Feeder,Domestic,False,1939453.0
+Windmill Feeder,2025-11,Domestic,3037379,2483538.0,Windmill Feeder,Domestic,False,2483538.0
+Canal Feeder,2025-04,Agricultural,1903555,1677010.0,Canal Feeder,Agricultural,False,1677010.0
+Maple Feeder,2025-03,Commercial,853189,684283.0,Maple Feeder,Commercial,False,684283.0
+Library Feeder,2025-03,Domestic,5680329,4773189.0,Library Feeder,Domestic,False,4773189.0
+Assembly Feeder  ,2025-12,Industrial,9898718,9301606.0,Assembly Feeder,Industrial,False,9301606.0
+Chemical-Feeder,2025-06,Industrial,11257571,10988352.0,Chemical Feeder,Industrial,False,10988352.0
+Museum Feeder,2025-10,Domestic,4254065,3341236.0,Museum Feeder,Domestic,False,3341236.0
+Barrage Feeder,2025-05,Agricultural,2296417,1909349.0,Barrage Feeder,Agricultural,False,1909349.0
+Clocktower Feeder,2025-03,Commercial,2224456,1791810.0,Clocktower Feeder,Commercial,False,1791810.0
+Maple Feeder,2025-05,Commercial,912710,661947.0,Maple Feeder,Commercial,False,661947.0
+Fountain Feeder,2025-12,Domestic,5164315,4343194.0,Fountain Feeder,Domestic,False,4343194.0
+Lakeside Feeder,2025-07,Commercial,2324990,1978131.0,Lakeside Feeder,Commercial,False,1978131.0
+Brick Kiln Feeder,2025-06,Agricultural,960057,798366.0,Brick Kiln Feeder,Agricultural,False,798366.0
+Fountain Feeder,2025-02,Domestic,4794047,4175633.0,Fountain Feeder,Domestic,False,4175633.0
+Orchard Feeder,2025-02,Domestic,6394500,6249857.0,Orchard Feeder,Domestic,False,6249857.0
+Library Feeder,2025-09,Domestic,6673052,5644322.0,Library Feeder,Domestic,False,5644322.0
+Assembly Feeder,2025-07,Industrial,14174157,13530541.0,Assembly Feeder,Industrial,False,13530541.0
+City Park Feeder,2025-01,Domestic,5727781,4849315.0,City Park Feeder,Domestic,False,4849315.0
+Stadium Feeder,2025-09,Commercial,9619622,8496375.0,Stadium Feeder,Commercial,False,8496375.0
+Stadium Feeder,2025-07,Domestic,8090955,6831758.0,Stadium Feeder,Domestic,False,6831758.0
+Brick Kiln Feeder,2025-04,Domestic,1289256,1029432.0,Brick Kiln Feeder,Domestic,False,1029432.0
+Garden Feeder,2025-02,Commercial,5078836,4576362.0,Garden Feeder,Commercial,False,4576362.0
+Pinewood Feeder,2025-06,Commercial,2523344,1763658.0,Pinewood Feeder,Commercial,False,1763658.0
+Lakeside Feeder,2025-10,Commercial,2373731,2034535.0,Lakeside Feeder,Commercial,False,2034535.0
+City Park Feeder,2025-09,Domestic,7242843,6425951.0,City Park Feeder,Domestic,False,6425951.0
+Chemical Feeder,2025-11,Industrial,6911546,6687557.0,Chemical Feeder,Industrial,False,6687557.0
+Assembly Feeder,2025-09,Industrial,12169973,11482917.0,Assembly Feeder,Industrial,False,11482917.0
+Station Feeder,2025-12,Domestic,4927250,4456482.0,Station Feeder,Domestic,False,4456482.0
+Brick-Kiln-Feeder,2025-10,Domestic,1177095,891441.0,Brick Kiln Feeder,Domestic,False,891441.0
+City Park Feeder,2025-08,Domestic,8661990,7884586.0,City Park Feeder,Domestic,False,7884586.0
+Packaging Feeder,2025-05,Domestic,1179204,1038645.0,Packaging Feeder,Domestic,False,1038645.0
+Fountain Feeder,2025-08,Commercial,9726448,8185061.0,Fountain Feeder,Commercial,False,8185061.0
+Station Feeder,2025-04,Commercial,7057560,6412968.0,Station Feeder,Commercial,False,6412968.0
+Cement Feeder,2025-01,Commercial,1739434,1722926.0,Cement Feeder,Commercial,False,1722926.0
+Harvest Feeder,2025-02,Agricultural,2008179,1706141.0,Harvest Feeder,Agricultural,False,1706141.0
+Old Bazaar Feeder,2025-01,Commercial,1559946,1199113.0,Old Bazaar Feeder,Commercial,False,1199113.0
+Greenfield Feeder,2025-08,COMMERCIAL,2288515,1888957.0,Greenfield Feeder,Commercial,False,1888957.0
+Hillview Feeder,2025-03,Commercial,2547714,2283834.0,Hillview Feeder,Commercial,False,2283834.0
+Packaging Feeder,2025-07,industrial,12941384,11116238.0,Packaging Feeder,Industrial,False,11116238.0
+Riverside Feeder,2025-05,Commercial,1560065,1448487.0,Riverside Feeder,Commercial,False,1448487.0
+Pinewood Feeder,2025-09,Domestic,5252800,3615311.0,Pinewood Feeder,Domestic,False,3615311.0
+Assembly Feeder,2025-10,Commercial,2341117,2306298.0,Assembly Feeder,Commercial,False,2306298.0
+Stonebridge Feeder,2025-10,Domestic,3818311,3090099.0,Stonebridge Feeder,Domestic,False,3090099.0
+Packaging Feeder,2025-01,Industrial,8814629,7328719.0,Packaging Feeder,Industrial,False,7328719.0
+Riverside Feeder,2025-09,Commercial,1538546,1454588.0,Riverside Feeder,Commercial,False,1454588.0
+Pinewood Feeder,2025-05,Domestic,5655323,4009999.0,Pinewood Feeder,Domestic,False,4009999.0
+Sunrise Feeder,2025-01,Commercial,2333202,2206399.0,Sunrise Feeder,Commercial,False,2206399.0
+Warehouse Feeder,2025-03,Commercial,2220012,1951485.0,Warehouse Feeder,Commercial,False,1951485.0
+Station Feeder,2025-01,Domestic,5021810,4873310.0,Station Feeder,Domestic,False,4873310.0
+Clocktower Feeder,2025-11,Domestic,1546264,1148653.0,Clocktower Feeder,Domestic,False,1148653.0
+Garden Fdr,2025-06,Domestic,6525966,6189058.0,Garden Feeder,Domestic,False,6189058.0
+City Park Feeder,2025-10,Commercial,8725605,8372367.0,City Park Feeder,Commercial,False,8372367.0
+Museum Feeder,2025-03,Domestic,4504303,3562990.0,Museum Feeder,Domestic,False,3562990.0
+Cement Feeder,2025-06,Domestic,1208749,1170041.0,Cement Feeder,Domestic,False,1170041.0
+Warehouse Feeder,2025-05,Industrial,10435714,9265623.0,Warehouse Feeder,Industrial,False,9265623.0
+Cement Feeder,2025-10,Industrial,7658027,7470881.0,Cement Feeder,Industrial,False,7470881.0
+Hillview Feeder,2025-04,Commercial,2872694,2549443.0,Hillview Feeder,Commercial,False,2549443.0
+Meadow Feeder,2025-12,domestic,7313322,5794189.0,Meadow Feeder,Domestic,False,5794189.0
+City Park Feeder,2025-07,Commercial,11005120,9818504.0,City Park Feeder,Commercial,False,9818504.0
+Riverside Feeder,2025-03,Domestic,3303936,3019473.0,Riverside Feeder,Domestic,False,3019473.0
+Textile Feeder,2025-07,Domestic,1058189,933617.0,Textile Feeder,Domestic,False,933617.0
+Garden Feeder,2025-11,Commercial,5365694,4928516.0,Garden Feeder,Commercial,False,4928516.0
+WELL SIDE FEEDER,2025-05,Agricultural,2769412,2172686.0,Well Side Feeder,Agricultural,False,2172686.0
+Pasture Feeder,2025-09,Agricultural,1810937,1735848.0,Pasture Feeder,Agricultural,False,1735848.0
+Lakeside Feeder,2025-11,Commercial,2406497,1995503.0,Lakeside Feeder,Commercial,False,1995503.0
+Well Side Feeder,2025-06,Agricultural,3081137,2288063.0,Well Side Feeder,Agricultural,False,2288063.0
+Cement Feeder  ,2025-07,Commercial,2556505,2348501.0,Cement Feeder,Commercial,False,2348501.0
+Cement Feeder,2025-12,Domestic,848875,799097.0,Cement Feeder,Domestic,False,799097.0
+Foundry Feeder,2025-11,Industrial,9647235,9647235.0,Foundry Feeder,Industrial,False,9647235.0
+Hillview Feeder,2025-04,Domestic,6964594,6288508.0,Hillview Feeder,Domestic,False,6288508.0
+Mango Grove Feeder,2025-10,Agricultural,1823349,1408239.0,Mango Grove Feeder,Agricultural,False,1408239.0
+Tubewell Fdr,2025-07,Agricultural,3709110,3057004.0,Tubewell Feeder,Agricultural,False,3057004.0
+Cold Store Feeder,2025-04,Commercial,2229158,2075851.0,Cold Store Feeder,Commercial,False,2075851.0
+windmill feeder,2025-11,Agricultural,1743514,1399937.0,Windmill Feeder,Agricultural,False,1399937.0
+Stonebridge Feeder,2025-01,Domestic,3464397,2743396.0,Stonebridge Feeder,Domestic,False,2743396.0
+Steel Yard Feeder,2025-06,Domestic,1025114,,Steel Yard Feeder,Domestic,True,993978.0
+Pinewood Feeder,2025-08,Commercial,2290429,1649727.0,Pinewood Feeder,Commercial,False,1649727.0
+Windmill Feeder,2025-04,Agricultural,2149999,1896439.0,Windmill Feeder,Agricultural,False,1896439.0
+Pasture Feeder,2025-03,Domestic,2561662,2371878.0,Pasture Feeder,Domestic,False,2371878.0
+Assembly Feeder,2025-06,Industrial,14169885,13893652.0,Assembly Feeder,Industrial,False,13893652.0
+Canal Feeder,2025-06,Domestic,4344786,3730096.0,Canal Feeder,Domestic,False,3730096.0
+Pinewood Feeder,2025-02,Domestic,4189125,2688627.0,Pinewood Feeder,Domestic,False,2688627.0
+Valley Feeder,2025-05,Domestic,4536414,4014563.0,New Valley Feeder,Domestic,False,4014563.0
+Cement Feeder,2025-02,Domestic,726942,710314.0,Cement Feeder,Domestic,False,710314.0
+Cold Store Feeder,2025-11,Domestic,834349,749447.0,Cold Store Feeder,Domestic,False,749447.0
+Clocktower Feeder,2025-04,Domestic,1984468,1631596.0,Clocktower Feeder,Domestic,False,1631596.0
+Well Side Feeder,2025-12,Domestic,3759851,2723370.0,Well Side Feeder,Domestic,False,2723370.0
+Cement Feeder,2025-09,Domestic,948130,933465.0,Cement Feeder,Domestic,False,933465.0
+Assembly Feeder,2025-01,Industrial,9302474,8512257.0,Assembly Feeder,Industrial,False,8512257.0
+Harvest Feeder,2025-09,Domestic,5161041,4734566.0,Harvest Feeder,Domestic,False,4734566.0
+Court-Road-Feeder,2025-04,Commercial,4991687,4420385.0,Heritage Feeder,Commercial,False,4420385.0
+Garden Feeder,2025-09,Commercial,6257902,5739549.0,Garden Feeder,Commercial,False,5739549.0
+Museum Feeder,2025-05,Commercial,7405065,5923418.0,Museum Feeder,Commercial,False,5923418.0
+Museum Feeder  ,2025-03,Commercial,5785641,4700988.0,Museum Feeder,Commercial,False,4700988.0
+Windmill Feeder  ,2025-02,Domestic,2917348,2511633.0,Windmill Feeder,Domestic,False,2511633.0
+Fountain Feeder,2025-10,Commercial,7559774,,Fountain Feeder,Commercial,True,6397029.0
+Lakeside Feeder,2025-09,Domestic,6035206,4898292.0,Lakeside Feeder,Domestic,False,4898292.0
+Textile Feeder,2025-07,Industrial,10005167,8882948.0,Textile Feeder,Industrial,False,8882948.0
+Riverside Feeder,2025-07,Domestic,4908793,4399417.0,Riverside Feeder,Domestic,False,4399417.0
+Steel Yard Feeder,2025-11,Industrial,6251890,6159298.0,Steel Yard Feeder,Industrial,False,6159298.0
+Assembly Feeder,2025-11,Domestic,889436,845088.0,Assembly Feeder,Domestic,False,845088.0
+Steel Yard Feeder,2025-05,Commercial,2107010,1974815.0,Steel Yard Feeder,Commercial,False,1974815.0
+Pinewood Feeder,2025-10,Commercial,1832192,1216198.0,Pinewood Feeder,Commercial,False,1216198.0
+Cold Store Feeder,2025-01,Industrial,8516434,8023476.0,Cold Store Feeder,Industrial,False,8023476.0
+Harvest Feeder,2025-08,Domestic,5517592,4816682.0,Harvest Feeder,Domestic,False,4816682.0
+Greenfield Feeder,2025-05,Domestic,4752545,3892269.0,Greenfield Feeder,Domestic,False,3892269.0
+Garden Feeder,2025-05,Commercial,6985782,6723908.0,Garden Feeder,Commercial,False,6723908.0
+Well Side Feeder,2025-04,Agricultural,2694580,1989170.0,Well Side Feeder,Agricultural,False,1989170.0
+Stonebridge Feeder,2025-04,Agricultural,2551209,2044530.0,Stonebridge Feeder,Agricultural,False,2044530.0
+Well Side Feeder  ,2025-08,Domestic,5416950,4089580.0,Well Side Feeder,Domestic,False,4089580.0
+Packaging Feeder,2025-08,Industrial,12561607,10877539.0,Packaging Feeder,Industrial,False,10877539.0
+Brick Kiln Feeder,2025-12,Agricultural,638221,517627.0,Brick Kiln Feeder,Agricultural,False,517627.0
+Library Feeder,2025-10,Domestic,5753198,4944228.0,Library Feeder,Domestic,False,4944228.0
+Canal Feeder,2025-08,Agricultural,2221011,1819371.0,Canal Feeder,Agricultural,False,1819371.0
+Cement Feeder,2025-07,Domestic,1093865,1077691.0,Cement Feeder,Domestic,False,1077691.0
+Foundry Feeder,2025-08,Domestic,1458006,1415797.0,Foundry Feeder,Domestic,False,1415797.0
+Lakeside Feeder,2025-11,Domestic,6018933,4858353.0,Lakeside Feeder,Domestic,False,4858353.0
+Station Feeder,2025-02,Commercial,5759426,5476640.0,Station Feeder,Commercial,False,5476640.0
+Harvest-Feeder,2025-11,Domestic,3818348,3236680.0,Harvest Feeder,Domestic,False,3236680.0
+Riverside Feeder,2025-07,Commercial,1897361,1766688.0,Riverside Feeder,Commercial,False,1766688.0
+Foundry Feeder,2025-03,Commercial,2541881,2401601.0,Foundry Feeder,Commercial,False,2401601.0
+Stadium Feeder,2025-02,Commercial,6829612,5951400.0,Stadium Feeder,Commercial,False,5951400.0
+Textile Feeder,2025-11,Industrial,6743587,5805914.0,Textile Feeder,Industrial,False,5805914.0
+Garden Feeder,2025-04,Domestic,5057883,4702809.0,Garden Feeder,Domestic,False,4702809.0
+Orchard Feeder,2025-05,Commercial,3574444,3363363.0,Orchard Feeder,Commercial,False,3363363.0
+Fountain Feeder,2025-11,Domestic,5166260,4352748.0,Fountain Feeder,Domestic,False,4352748.0
+Steel Yard Feeder,2025-10,Commercial,1767717,1617587.0,Steel Yard Feeder,Commercial,False,1617587.0
+Textile Feeder,2025-09,Industrial,8504310,8104428.0,Textile Feeder,Industrial,False,8104428.0
+Hillview Feeder,2025-12,domestic,6461191,5789287.0,Hillview Feeder,Domestic,False,5789287.0
+Warehouse Feeder,2025-10,Industrial,8941166,8201029.0,Warehouse Feeder,Industrial,False,8201029.0
+Valley Feeder,2025-01,Domestic,3335792,3005751.0,New Valley Feeder,Domestic,False,3005751.0
+Heritage Feeder,2025-07,Commercial,6151183,5496876.0,Heritage Feeder,Commercial,False,5496876.0
+Dry Port Feeder,2025-02,Domestic,1174073,1032225.0,Dry Port Feeder,Domestic,False,1032225.0
+Steel Yard Feeder,2025-07,Domestic,1021993,996238.0,Steel Yard Feeder,Domestic,False,996238.0
+Fountain Feeder,2025-06,Commercial,9590051,8219422.0,Fountain Feeder,Commercial,False,8219422.0
+Library Feeder,2025-12,Commercial,7070671,5676194.0,Library Feeder,Commercial,False,5676194.0
+Valley Feeder,2025-01,Commercial,1277588,1090222.0,New Valley Feeder,Commercial,False,1090222.0
+Fountain Feeder,2025-09,Domestic,6697204,5503333.0,Fountain Feeder,Domestic,False,5503333.0
+New Valley Feeder,2025-08,Commercial,1947761,1771224.0,New Valley Feeder,Commercial,False,1771224.0
+Mango Grove Feeder,2025-12,Domestic,2649070,2049397.0,Mango Grove Feeder,Domestic,False,2049397.0
+Steel Yard Feeder,2025-12,Industrial,6585353,6137032.0,Steel Yard Feeder,Industrial,False,6137032.0
+Assembly Feeder,2025-06,Commercial,3592524,3433853.0,Assembly Feeder,Commercial,False,3433853.0
+Greenfield Feeder,2025-05,Commercial,1959527,1675660.0,Greenfield Feeder,Commercial,False,1675660.0
+Foundry Feeder,2025-06,Industrial,15172749,14167790.0,Foundry Feeder,Industrial,False,14167790.0
+Assembly Feeder,2025-11,Commercial,2172395,2097444.0,Assembly Feeder,Commercial,False,2097444.0
+Heritage Feeder,2025-10,Domestic,3732316,3276464.0,Heritage Feeder,Domestic,False,3276464.0
+Pasture Feeder,2025-05,Domestic,3117054,2924327.0,Pasture Feeder,Domestic,False,2924327.0
+Brick Kiln Feeder,2025-12,Domestic,1009658,824997.0,Brick Kiln Feeder,Domestic,False,824997.0
+packaging feeder,2025-09,Industrial,11191484,9727159.0,Packaging Feeder,Industrial,False,9727159.0
+Pinewood Feeder,2025-02,Commercial,1599261,1163377.0,Pinewood Feeder,Commercial,False,1163377.0
+Cement Feeder,2025-01,Domestic,775084,751404.0,Cement Feeder,Domestic,False,751404.0
+Valley Feeder,2025-06,Domestic,4904914,4406172.0,New Valley Feeder,Domestic,False,4406172.0
+Garden Feeder,2025-06,Commercial,7744327,7254276.0,Garden Feeder,Commercial,False,7254276.0
+Library Feeder,2025-01,Commercial,6838540,5695018.0,Library Feeder,Commercial,False,5695018.0
+harvest feeder,2025-11,Agricultural,2235593,2004974.0,Harvest Feeder,Agricultural,False,2004974.0
+Warehouse Feeder,2025-06,Domestic,1191040,1026912.0,Warehouse Feeder,Domestic,False,1026912.0
+Textile Feeder,2025-06,Industrial,9673360,8034366.0,Textile Feeder,Industrial,False,8034366.0
+Museum Feeder,2025-12,Commercial,5747219,4622654.0,Museum Feeder,Commercial,False,4622654.0
+Foundry Feeder,2025-04,Industrial,12718631,12718631.0,Foundry Feeder,Industrial,False,12718631.0
+Packaging Feeder,2025-03,Commercial,2119479,1796419.0,Packaging Feeder,Commercial,False,1796419.0
+Foundry Feeder,2025-02,Commercial,2553671,2400686.0,Foundry Feeder,Commercial,False,2400686.0
+Cement Feeder,2025-07,Industrial,10992125,10647415.0,Cement Feeder,Industrial,False,10647415.0
+Assembly Feeder,2025-09,Commercial,2780939,2598929.0,Assembly Feeder,Commercial,False,2598929.0
+Riverside Feeder,2025-12,Commercial,1312488,1187500.0,Riverside Feeder,Commercial,False,1187500.0
+Textile Feeder,2025-02,Domestic,677377,576647.0,Textile Feeder,Domestic,False,576647.0
+Dry Port Feeder,2025-11,Industrial,11898774,10530868.0,Dry Port Feeder,Industrial,False,10530868.0
+Textile Feeder,2025-06,Domestic,975577,934698.0,Textile Feeder,Domestic,False,934698.0
+Steel Yard Feeder,2025-03,Industrial,6428830,6141903.0,Steel Yard Feeder,Industrial,False,6141903.0
+Maple Feeder,2025-08,Commercial,1093825,871774.0,Maple Feeder,Commercial,False,871774.0
+Textile Feeder,2025-03,Domestic,722058,662142.0,Textile Feeder,Domestic,False,662142.0
+Assembly Feeder,2025-12,Commercial,2376037,2169297.0,Assembly Feeder,Commercial,False,2169297.0
+Lakeside Feeder,2025-03,Domestic,4899799,4035901.0,Lakeside Feeder,Domestic,False,4035901.0
+Station Feeder,2025-03,Domestic,5188708,5065222.0,Station Feeder,Domestic,False,5065222.0
+Garden Feeder,2025-03,Commercial,5710515,5304023.0,Garden Feeder,Commercial,False,5304023.0
+Packaging Feeder,2025-09,Domestic,1155531,1017598.0,Packaging Feeder,Domestic,False,1017598.0
+OLD BAZAAR FEEDER,2025-04,Commercial,1815513,,Old Bazaar Feeder,Commercial,True,1345346.0
+New Valley Feeder,2025-07,Domestic,5436379,4923024.0,New Valley Feeder,Domestic,False,4923024.0
+Steel Yard Feeder,2025-07,Industrial,9780348,9698744.0,Steel Yard Feeder,Industrial,False,9698744.0
+Windmill Feeder,2025-06,Agricultural,2631661,2215510.0,Windmill Feeder,Agricultural,False,2215510.0
+Riverside Feeder,2025-02,Commercial,1292130,1232011.0,Riverside Feeder,Commercial,False,1232011.0
+Old Bazaar Feeder,2025-11,Domestic,1257576,968310.0,Old Bazaar Feeder,Domestic,False,968310.0
+Cement Feeder,2025-05,Domestic,1045178,976346.0,Cement Feeder,Domestic,False,976346.0
+City Park Feeder,2025-09,Commercial,9300250,8263184.0,City Park Feeder,Commercial,False,8263184.0
+Cold Store Fdr,2025-09,Industrial,10785509,9961383.0,Cold Store Feeder,Industrial,False,9961383.0
+Sunrise Feeder,2025-03,Commercial,2293282,2190461.0,Sunrise Feeder,Commercial,False,2190461.0
+Tubewell Feeder,2025-10,Domestic,4239124,3513091.0,Tubewell Feeder,Domestic,False,3513091.0
+Foundry Feeder,2025-06,Commercial,3860273,3676835.0,Foundry Feeder,Commercial,False,3676835.0
+Sunrise Feeder,2025-06,Commercial,3409441,3315040.0,Sunrise Feeder,Commercial,False,3315040.0
+Clocktower Feeder,2025-02,Domestic,1559701,1188658.0,Clocktower Feeder,Domestic,False,1188658.0
+Library Feeder,2025-08,Domestic,7952688,6148981.0,Library Feeder,Domestic,False,6148981.0
+Chemical Feeder,2025-03,Domestic,724636,699094.0,Chemical Feeder,Domestic,False,699094.0
+Pinewood Feeder,2025-05,Commercial,2172799,1468724.0,Pinewood Feeder,Commercial,False,1468724.0
+Stadium Feeder,2025-11,DOMESTIC,5625794,5077519.0,Stadium Feeder,Domestic,False,5077519.0
+Packaging Feeder,2025-02,Industrial,8115254,6992331.0,Packaging Feeder,Industrial,False,6992331.0
+Greenfield Feeder,2025-04,Domestic,4148216,3351903.0,Greenfield Feeder,Domestic,False,3351903.0
+Textile Feeder,2025-12,Industrial,6724292,6073747.0,Textile Feeder,Industrial,False,6073747.0
+Museum Fdr,2025-04,Domestic,5170177,4024726.0,Museum Feeder,Domestic,False,4024726.0
+Old Bazaar Feeder,2025-08,Domestic,1818365,1304595.0,Old Bazaar Feeder,Domestic,False,1304595.0
+Cement Feeder,2025-09,Industrial,9227640,8481829.0,Cement Feeder,Industrial,False,8481829.0
+Clocktower Feeder,2025-09,Domestic,2120452,1738722.0,Clocktower Feeder,Domestic,False,1738722.0
+Museum Feeder,2025-04,Commercial,6328894,4989857.0,Museum Feeder,Commercial,False,4989857.0
+Foundry Feeder,2025-04,Domestic,1245541,1245541.0,Foundry Feeder,Domestic,False,1245541.0
+Dry Port Feeder,2025-10,Commercial,3275684,2978747.0,Dry Port Feeder,Commercial,False,2978747.0
+Stadium Feeder,2025-12,Commercial,7118014,6204220.0,Stadium Feeder,Commercial,False,6204220.0
+Cold Store Feeder,2025-01,Domestic,971706,920945.0,Cold Store Feeder,Domestic,False,920945.0
+Textile Feeder,2025-08,Commercial,2244638,2005897.0,Textile Feeder,Commercial,False,2005897.0
+Old Bazaar Feeder,2025-02,Domestic,1232230,914738.0,Old Bazaar Feeder,Domestic,False,914738.0
+Barrage Feeder,2025-03,Agricultural,1717850,1446035.0,Barrage Feeder,Agricultural,False,1446035.0
+Chemical Feeder,2025-01,Commercial,1660924,1618281.0,Chemical Feeder,Commercial,False,1618281.0
+Old Bazaar Feeder,2025-02,Commercial,1687381,1303959.0,Old Bazaar Feeder,Commercial,False,1303959.0
+Windmill Feeder,2025-08,Domestic,4363800,3665154.0,Windmill Feeder,Domestic,False,3665154.0
+Foundry Feeder,2025-08,Commercial,3360326,3284639.0,Foundry Feeder,Commercial,False,3284639.0
+Stonebridge Feeder,2025-06,Agricultural,3184641,2612309.0,Stonebridge Feeder,Agricultural,False,2612309.0
+Assembly Feeder,2025-10,Domestic,951726,889225.0,Assembly Feeder,Domestic,False,889225.0
+Steel Yard Feeder,2025-06,Commercial,2344135,2299307.0,Steel Yard Feeder,Commercial,False,2299307.0
+Windmill Feeder,2025-02,Agricultural,1826674,1522029.0,Windmill Feeder,Agricultural,False,1522029.0
+Packaging Feeder,2025-10,Industrial,9543821,8181159.0,Packaging Feeder,Industrial,False,8181159.0
+Stadium Feeder,2025-11,Commercial,7033316,6071242.0,Stadium Feeder,Commercial,False,6071242.0
+Textile Feeder,2025-01,Domestic,683044,636447.0,Textile Feeder,Domestic,False,636447.0
+New Valley Feeder,2025-12,Domestic,3746395,3331877.0,New Valley Feeder,Domestic,False,3331877.0
+Old Bazaar Feeder,2025-03,Domestic,1310227,930590.0,Old Bazaar Feeder,Domestic,False,930590.0
+Canal Feeder,2025-03,Domestic,2830188,2374216.0,Canal Feeder,Domestic,False,2374216.0
+Steel Yard Feeder,2025-12,Domestic,687784,651146.0,Steel Yard Feeder,Domestic,False,651146.0
+Cold Store Feeder,2025-11,Industrial,8023643,7415938.0,Cold Store Feeder,Industrial,False,7415938.0
+Well Side Feeder,2025-06,Domestic,5414937,4152867.0,Well Side Feeder,Domestic,False,4152867.0
+Cold Store Feeder,2025-12,Domestic,895227,849634.0,Cold Store Feeder,Domestic,False,849634.0
+Chemical Feeder,2025-11,Commercial,1669080,1669080.0,Chemical Feeder,Commercial,False,1669080.0
+Chemical Feeder  ,2025-09,Domestic,971580,937029.0,Chemical Feeder,Domestic,False,937029.0
+Chemical Feeder,2025-12,Industrial,7079969,6905879.0,Chemical Feeder,Industrial,False,6905879.0
+Maple Feeder,2025-11,Commercial,732165,535877.0,Maple Feeder,Commercial,False,535877.0
+Old Bazaar Feeder,2025-11,Commercial,1592537,1188671.0,Old Bazaar Feeder,Commercial,False,1188671.0
+Steel Yard Feeder,2025-03,Commercial,1569452,1491345.0,Steel Yard Feeder,Commercial,False,1491345.0
+Fountain Feeder,2025-05,Domestic,6623433,5462941.0,Fountain Feeder,Domestic,False,5462941.0
+Maple Feeder,2025-03,Domestic,2067724,1590691.0,Maple Feeder,Domestic,False,1590691.0
+Harvest Feeder,2025-09,Agricultural,2981736,2633362.0,Harvest Feeder,Agricultural,False,2633362.0
+Mango Grove Feeder,2025-10,Domestic,3201017,2265155.0,Mango Grove Feeder,Domestic,False,2265155.0
+Barrage Feeder,2025-12,Domestic,3063247,2563202.0,Barrage Feeder,Domestic,False,2563202.0
+Canal Feeder,2025-06,Agricultural,2668153,2244480.0,Canal Feeder,Agricultural,False,2244480.0
+Hillview Feeder,2025-10,Commercial,2713966,2420506.0,Hillview Feeder,Commercial,False,2420506.0
+Pasture Feeder,2025-06,Domestic,3814543,3556480.0,Pasture Feeder,Domestic,False,3556480.0
+Greenfield Feeder,2025-10,Commercial,1658282,1355171.0,Greenfield Feeder,Commercial,False,1355171.0
+Cold Store Feeder,2025-06,Domestic,1466694,1397867.0,Cold Store Feeder,Domestic,False,1397867.0
+Textile Feeder,2025-12,Commercial,1768384,1494758.0,Textile Feeder,Commercial,False,1494758.0
+Garden Feeder,2025-08,Commercial,7935277,7441715.0,Garden Feeder,Commercial,False,7441715.0
+Packaging Feeder,2025-08,Commercial,3160457,2781541.0,Packaging Feeder,Commercial,False,2781541.0
+Steel Yard Feeder,2025-04,Domestic,763237,701751.0,Steel Yard Feeder,Domestic,False,701751.0
+Garden Feeder,2025-12,Commercial,5602803,4963273.0,Garden Feeder,Commercial,False,4963273.0
+Heritage Feeder,2025-12,Domestic,3225794,2898874.0,Heritage Feeder,Domestic,False,2898874.0
+Fountain Feeder,2025-02,Commercial,5996155,4973301.0,Fountain Feeder,Commercial,False,4973301.0
+Warehouse Feeder,2025-08,Domestic,1102419,975325.0,Warehouse Feeder,Domestic,False,975325.0
+Clocktower Feeder,2025-07,Commercial,3127045,2400460.0,Clocktower Feeder,Commercial,False,2400460.0
+Garden Feeder,2025-10,Commercial,6591446,5539003.0,Garden Feeder,Commercial,False,5539003.0
+Library Feeder,2025-07,Domestic,7829503,6457213.0,Library Feeder,Domestic,False,6457213.0
+Warehouse Feeder,2025-02,Domestic,772828,677046.0,Warehouse Feeder,Domestic,False,677046.0
+Riverside Feeder,2025-09,Domestic,3886639,3449264.0,Riverside Feeder,Domestic,False,3449264.0
+Chemical Feeder,2025-02,Commercial,1590160,1568384.0,Chemical Feeder,Commercial,False,1568384.0
+Assembly Feeder,2025-10,Industrial,9851446,9178194.0,Assembly Feeder,Industrial,False,9178194.0
+Meadow Feeder,2025-07,Commercial,3936193,2972166.0,Meadow Feeder,Commercial,False,2972166.0
+Barrage Feeder,2025-07,Agricultural,2806374,2281389.0,Barrage Feeder,Agricultural,False,2281389.0
+Sunrise Feeder,2025-10,Commercial,2549238,2337400.0,Sunrise Feeder,Commercial,False,2337400.0
+Windmill Feeder,2025-01,Domestic,3057623,2576699.0,Windmill Feeder,Domestic,False,2576699.0
+RIVERSIDE FEEDER,2025-11,Commercial,1209905,1164584.0,Riverside Feeder,Commercial,False,1164584.0
+New Valley Feeder  ,2025-09,Commercial,1838171,1732705.0,New Valley Feeder,Commercial,False,1732705.0
+Library Feeder,2025-04,Commercial,7724459,6389669.0,Library Feeder,Commercial,False,6389669.0
+Brick Kiln Feeder,2025-01,Domestic,1143819,963297.0,Brick Kiln Feeder,Domestic,False,963297.0
+Riverside Feeder,2025-01,Commercial,1220217,1113386.0,Riverside Feeder,Commercial,False,1113386.0
+Pinewood Feeder,2025-08,Domestic,6140427,3998514.0,Pinewood Feeder,Domestic,False,3998514.0
+Mango Grove Feeder,2025-04,Domestic,3101804,2346342.0,Mango Grove Feeder,Domestic,False,2346342.0
+Dry Port Feeder,2025-06,Domestic,1731132,1493002.0,Dry Port Feeder,Domestic,False,1493002.0
+Cement Feeder,2025-11,Domestic,761514,726570.0,Cement Feeder,Domestic,False,726570.0
+Stonebridge Feeder,2025-07,Agricultural,3090921,2538087.0,Stonebridge Feeder,Agricultural,False,2538087.0
+Station Feeder,2025-09,Commercial,8091849,8091849.0,Station Feeder,Commercial,False,8091849.0
+Brick Kiln Feeder,2025-10,Agricultural,698809,542840.0,Brick Kiln Feeder,Agricultural,False,542840.0
+Steel Yard Feeder,2025-05,Industrial,8867082,8595889.0,Steel Yard Feeder,Industrial,False,8595889.0
+Lakeside Feeder,2025-08,Commercial,2389054,2021094.0,Lakeside Feeder,Commercial,False,2021094.0
+Hillview Feeder,2025-08,COMMERCIAL,3790109,3221418.0,Hillview Feeder,Commercial,False,3221418.0
+Cement Feeder,2025-04,Industrial,8559417,7914240.0,Cement Feeder,Industrial,False,7914240.0
+Warehouse Feeder,2025-04,Industrial,9174371,8359644.0,Warehouse Feeder,Industrial,False,8359644.0
+Foundry Feeder,2025-10,Commercial,2672283,2483146.0,Foundry Feeder,Commercial,False,2483146.0
+Court Road Feeder,2025-02,Commercial,3957387,3500636.0,Heritage Feeder,Commercial,False,3500636.0
+Stadium Feeder,2025-05,Commercial,9320394,8216919.0,Stadium Feeder,Commercial,False,8216919.0
+Cold Store Feeder,2025-09,Commercial,2574506,2379102.0,Cold Store Feeder,Commercial,False,2379102.0
+Stadium Feeder,2025-04,Commercial,8172054,7013846.0,Stadium Feeder,Commercial,False,7013846.0
+Harvest,2025-01,Domestic,3803206,3298297.0,Harvest Feeder,Domestic,False,3298297.0
+Sunrise Feeder,2025-06,Domestic,8236673,7918044.0,Sunrise Feeder,Domestic,False,7918044.0
+City Park Feeder,2025-01,Commercial,7489085,6510609.0,City Park Feeder,Commercial,False,6510609.0
+court road feeder,2025-01,Domestic,3264052,2959591.0,Heritage Feeder,Domestic,False,2959591.0
+Mango Grove Feeder,2025-05,Domestic,3559196,2648333.0,Mango Grove Feeder,Domestic,False,2648333.0
+Museum Fdr,2025-05,Domestic,5650588,4553500.0,Museum Feeder,Domestic,False,4553500.0
+New Valley Feeder,2025-10,Commercial,1429198,1272217.0,New Valley Feeder,Commercial,False,1272217.0
+Heritage Feeder,2025-10,Commercial,4417202,3986789.0,Heritage Feeder,Commercial,False,3986789.0
+Heritage Feeder,2025-11,Commercial,4074423,3616135.0,Heritage Feeder,Commercial,False,3616135.0
+Sunrise Feeder,2025-05,Commercial,3241711,3138005.0,Sunrise Feeder,Commercial,False,3138005.0
+Foundry Feeder,2025-11,Domestic,1028091,975410.0,Foundry Feeder,Domestic,False,975410.0
+Cold Store Feeder,2025-02,Commercial,2035117,1928101.0,Cold Store Feeder,Commercial,False,1928101.0
+Tubewell Feeder,2025-06,Agricultural,3533971,2924594.0,Tubewell Feeder,Agricultural,False,2924594.0
+Packaging Feeder,2025-02,Domestic,903761,765204.0,Packaging Feeder,Domestic,False,765204.0
+Mango Grove Feeder,2025-07,Agricultural,2465858,1886863.0,Mango Grove Feeder,Agricultural,False,1886863.0
+Orchard Feeder,2025-10,Dom.,7472809,6707708.0,Orchard Feeder,Domestic,False,6707708.0
+Chemical Feeder,2025-07,Domestic,1057807,1028127.0,Chemical Feeder,Domestic,False,1028127.0
+Pinewood Feeder,2025-09,Commercial,2057381,1371547.0,Pinewood Feeder,Commercial,False,1371547.0
+Assembly Feeder,2025-02,Industrial,9061056,8856930.0,Assembly Feeder,Industrial,False,8856930.0
+Tubewell Feeder,2025-03,Domestic,4224807,3458432.0,Tubewell Feeder,Domestic,False,3458432.0
+Greenfield Feeder,2025-10,Domestic,4035631,3088488.0,Greenfield Feeder,Domestic,False,3088488.0
+Meadow Feeder,2025-04,Domestic,8218113,6426929.0,Meadow Feeder,Domestic,False,6426929.0
+Assembly Feeder,2025-03,Commercial,2450712,2248520.0,Assembly Feeder,Commercial,False,2248520.0
+Maple Feeder,2025-08,Domestic,2755813,2131146.0,Maple Feeder,Domestic,False,2131146.0
+Museum Feeder,2025-01,Commercial,5239210,,Museum Feeder,Commercial,True,4213941.0
+New Valley Feeder,2025-11,Domestic,3567244,3277627.0,New Valley Feeder,Domestic,False,3277627.0
+foundry feeder,2025-09,Domestic,1385533,1316025.0,Foundry Feeder,Domestic,False,1316025.0
+Cement Feeder,2025-12,Commercial,1851027,1739609.0,Cement Feeder,Commercial,False,1739609.0
+Court Road Feeder,2025-05,Commercial,6056739,5587839.0,Heritage Feeder,Commercial,False,5587839.0
+Harvest Feeder,2025-08,Agricultural,3417891,2899823.0,Harvest Feeder,Agricultural,False,2899823.0
+Lakeside Feeder,2025-01,Domestic,4922890,4293692.0,Lakeside Feeder,Domestic,False,4293692.0
+Barrage Feeder,2025-07,Domestic,4484597,3649468.0,Barrage Feeder,Domestic,False,3649468.0
+Lakeside Feeder,2025-05,Commercial,2395896,2051130.0,Lakeside Feeder,Commercial,False,2051130.0
+Warehouse Feeder,2025-01,Commercial,1932696,1714673.0,Warehouse Feeder,Commercial,False,1714673.0
+Well Side Feeder,2025-10,Domestic,4319004,3299311.0,Well Side Feeder,Domestic,False,3299311.0
+Foundry Feeder,2025-12,Commercial,2819949,2753763.0,Foundry Feeder,Commercial,False,2753763.0
+Warehouse Feeder,2025-03,Industrial,8498416,7639787.0,Warehouse Feeder,Industrial,False,7639787.0
+Museum Feeder,2025-09,Commercial,7014400,5670641.0,Museum Feeder,Commercial,False,5670641.0
+Orchard-Feeder,2025-01,Commercial,2633895,2473422.0,Orchard Feeder,Commercial,False,2473422.0
+LAKESIDE FEEDER,2025-10,Domestic,6039784,5138963.0,Lakeside Feeder,Domestic,False,5138963.0
+Mango Grove Feeder,2025-08,Agricultural,2454413,,Mango Grove Feeder,Agricultural,True,1890264.0
+Foundry Feeder,2025-07,Domestic,1648803,1569257.0,Foundry Feeder,Domestic,False,1569257.0
+Warehouse Feeder,2025-09,Domestic,1010029,913004.0,Warehouse Feeder,Domestic,False,913004.0
+Station Feeder,2025-11,Commercial,5939109,5828453.0,Station Feeder,Commercial,False,5828453.0
+Sunrise Feeder,2025-08,Domestic,8583454,8116617.0,Sunrise Feeder,Domestic,False,8116617.0
+Steel Yard Feeder,2025-04,Commercial,1769228,1717040.0,Steel Yard Feeder,Commercial,False,1717040.0
+Steel Yard Feeder,2025-09,Commercial,2092744,1993670.0,Steel Yard Feeder,Commercial,False,1993670.0
+Stadium Feeder,2025-08,Commercial,10041499,9068692.0,Stadium Feeder,Commercial,False,9068692.0
+Mango Grove Feeder,2025-06,Agricultural,2128032,1553698.0,Mango Grove Feeder,Agricultural,False,1553698.0
+Textile Feeder,2025-01,Industrial,6366618,5722599.0,Textile Feeder,Industrial,False,5722599.0
+Museum Feeder,2025-08,Commercial,7529958,5793778.0,Museum Feeder,Commercial,False,5793778.0
+Riverside Feeder,2025-02,Domestic,3102866,2805260.0,Riverside Feeder,Domestic,False,2805260.0
+Dry Port Feeder,2025-06,Commercial,3913335,3522802.0,Dry Port Feeder,Commercial,False,3522802.0
+Museum,2025-09,Domestic,5540883,4364933.0,Museum Feeder,Domestic,False,4364933.0
+Assembly Feeder,2025-03,Domestic,984340,895744.0,Assembly Feeder,Domestic,False,895744.0
+Dry Port Feeder,2025-04,Domestic,1407200,1241305.0,Dry Port Feeder,Domestic,False,1241305.0
+Packaging Feeder,2025-04,Industrial,9581945,8228007.0,Packaging Feeder,Industrial,False,8228007.0
+Steel Yard Feeder,2025-02,Domestic,650223,642042.0,Steel Yard Feeder,Domestic,False,642042.0
+Clocktower Feeder,2025-09,Commercial,2711366,2160324.0,Clocktower Feeder,Commercial,False,2160324.0
+Garden Feeder,2025-07,Commercial,8059083,7255656.0,Garden Feeder,Commercial,False,7255656.0
+Chemical Feeder,2025-03,Commercial,1720079,1662241.0,Chemical Feeder,Commercial,False,1662241.0
+Harvest Feeder,2025-10,Agricultural,2359994,2068823.0,Harvest Feeder,Agricultural,False,2068823.0
+Textile Feeder,2025-03,Commercial,1552839,1342333.0,Textile Feeder,Commercial,False,1342333.0
+Library Feeder,2025-09,Commercial,8877092,7807839.0,Library Feeder,Commercial,False,7807839.0
+Station Feeder,2025-12,Commercial,6432088,5922363.0,Station Feeder,Commercial,False,5922363.0
+Meadow Feeder,2025-09,Commercial,3367636,2524547.0,Meadow Feeder,Commercial,False,2524547.0
+Old Bazaar Feeder,2025-07,Domestic,1941461,1376255.0,Old Bazaar Feeder,Domestic,False,1376255.0
+Pasture Feeder,2025-05,Agricultural,1874088,1696084.0,Pasture Feeder,Agricultural,False,1696084.0
+Windmill Feeder,2025-01,Agricultural,1740083,,Windmill Feeder,Agricultural,True,1464919.0
+City Park Feeder,2025-06,Commercial,11289243,9951568.0,City Park Feeder,Commercial,False,9951568.0
+Brick Kiln Feeder,2025-01,Agricultural,651215,517625.0,Brick Kiln Feeder,Agricultural,False,517625.0
+Dry Port Feeder,2025-04,Commercial,3282724,2915613.0,Dry Port Feeder,Commercial,False,2915613.0
+Windmill,2025-09,Agricultural,2267389,1857560.0,Windmill Feeder,Agricultural,False,1857560.0
+Orchard Feeder,2025-07,Domestic,10408960,10264313.0,Orchard Feeder,Domestic,False,10264313.0
+pasture feeder,2025-02,Agricultural,1377005,1219219.0,Pasture Feeder,Agricultural,False,1219219.0
+Harvest Feeder,2025-03,Agricultural,2371287,2011428.0,Harvest Feeder,Agricultural,False,2011428.0
+Heritage Feeder,2025-07,Domestic,4859910,4220753.0,Heritage Feeder,Domestic,False,4220753.0
+Orchard Feeder,2025-04,Domestic,7725151,7228602.0,Orchard Feeder,Domestic,False,7228602.0
+Packaging Feeder,2025-03,Industrial,8959999,7512562.0,Packaging Feeder,Industrial,False,7512562.0
+Warehouse Feeder,2025-09,Industrial,10641581,9783683.0,Warehouse Feeder,Industrial,False,9783683.0
+Pasture Feeder,2025-02,Domestic,2330212,2203953.0,Pasture Feeder,Domestic,False,2203953.0
+Riverside Feeder,2025-06,Commercial,1968542,1788893.0,Riverside Feeder,Commercial,False,1788893.0
+Mango Grove Feeder,2025-05,agricultural,2260572,1740956.0,Mango Grove Feeder,Agricultural,False,1740956.0
+Lakeside Feeder,2025-01,Commercial,1953084,1606132.0,Lakeside Feeder,Commercial,False,1606132.0
+City Park Feeder,2025-11,Commercial,7519009,6628619.0,City Park Feeder,Commercial,False,6628619.0
+Chemical Feeder,2025-10,Commercial,2030263,2027679.0,Chemical Feeder,Commercial,False,2027679.0
+Warehouse Feeder,2025-08,Commercial,2709750,2432675.0,Warehouse Feeder,Commercial,False,2432675.0
+Mango Grove Feeder,2025-06,Domestic,3961261,2890916.0,Mango Grove Feeder,Domestic,False,2890916.0
+Packaging Feeder,2025-07,Commercial,3000100,2581339.0,Packaging Feeder,Commercial,False,2581339.0
+Museum Feeder  ,2025-08,Domestic,6083991,4939213.0,Museum Feeder,Domestic,False,4939213.0
+Canal Feeder,2025-07,Agricultural,2472502,2088061.0,Canal Feeder,Agricultural,False,2088061.0
+Cold Store Feeder,2025-05,Industrial,10385978,9684643.0,Cold Store Feeder,Industrial,False,9684643.0
+Station Feeder,2025-07,Commercial,9525334,8535227.0,Station Feeder,Commercial,False,8535227.0
+Garden Feeder,2025-09,Domestic,5301690,4914232.0,Garden Feeder,Domestic,False,4914232.0
+Mango Grove Feeder,2025-07,Domestic,4067103,,Mango Grove Feeder,Domestic,True,3048074.0
+Sunrise,2025-07,Domestic,8659470,8142995.0,Sunrise Feeder,Domestic,False,8142995.0
+Tubewell Feeder,2025-01,DOMESTIC,4081245,3283860.0,Tubewell Feeder,Domestic,False,3283860.0
+City Park Feeder,2025-02,Domestic,5625311,4898817.0,City Park Feeder,Domestic,False,4898817.0
+Chemical Feeder,2025-07,Industrial,10089175,10013312.0,Chemical Feeder,Industrial,False,10013312.0
+Lakeside Feeder,2025-12,Commercial,2276571,1903186.0,Lakeside Feeder,Commercial,False,1903186.0
+Fountain Feeder,2025-03,Domestic,5374809,4516664.0,Fountain Feeder,Domestic,False,4516664.0
+City Park Feeder,2025-03,Domestic,6214761,5415721.0,City Park Feeder,Domestic,False,5415721.0
+Windmill Feeder,2025-07,Agricultural,2657278,2214368.0,Windmill Feeder,Agricultural,False,2214368.0
+Foundry Feeder,2025-11,Commercial,2543038,2522401.0,Foundry Feeder,Commercial,False,2522401.0
+Assembly Feeder,2025-04,Commercial,2776476,2650352.0,Assembly Feeder,Commercial,False,2650352.0
+Textile Feeder,2025-07,Commercial,2387059,2152797.0,Textile Feeder,Commercial,False,2152797.0
+Stonebridge Feeder,2025-11,Domestic,3247800,2576449.0,Stonebridge Feeder,Domestic,False,2576449.0
+Stadium Feeder,2025-07,Commercial,10890321,9519797.0,Stadium Feeder,Commercial,False,9519797.0
+Barrage Feeder,2025-02,Agricultural,1763996,1380970.0,Barrage Feeder,Agricultural,False,1380970.0
+Meadow Feeder,2025-01,Domestic,7237527,5901796.0,Meadow Feeder,Domestic,False,5901796.0
+Fountain Feeder,2025-06,Domestic,7628695,6707977.0,Fountain Feeder,Domestic,False,6707977.0
+Clocktower Feeder,2025-03,Domestic,1703048,1273111.0,Clocktower Feeder,Domestic,False,1273111.0
+Cement Feeder,2025-08,Commercial,987174,967719.0,Cement Feeder,Commercial,False,967719.0
+Old Bazaar Feeder,2025-09,Commercial,2113925,1546474.0,Old Bazaar Feeder,Commercial,False,1546474.0
+Assembly Feeder,2025-01,Domestic,1009150,964631.0,Assembly Feeder,Domestic,False,964631.0
+Mango Grove Feeder,2025-09,Agricultural,2010819,1582732.0,Mango Grove Feeder,Agricultural,False,1582732.0
+Dry Port Feeder,2025-07,Industrial,17982980,15779215.0,Dry Port Feeder,Industrial,False,15779215.0
+Assembly Feeder,2025-02,Domestic,956953,932835.0,Assembly Feeder,Domestic,False,932835.0
+Foundry Feeder,2025-01,Domestic,1086694,1086694.0,Foundry Feeder,Domestic,False,1086694.0
+Barrage Feeder,2025-10,Agricultural,1976103,1521147.0,Barrage Feeder,Agricultural,False,1521147.0
+Cement,2025-10,Commercial,1919874,1850295.0,Cement Feeder,Commercial,False,1850295.0
+Greenfield Feeder,2025-01,Domestic,3666748,2899966.0,Greenfield Feeder,Domestic,False,2899966.0
+Canal Feeder,2025-10,Domestic,3097223,2614831.0,Canal Feeder,Domestic,False,2614831.0
+Warehouse Feeder,2025-06,Commercial,3019227,2553869.0,Warehouse Feeder,Commercial,False,2553869.0
+CITY PARK FEEDER,2025-05,Domestic,7403314,6600259.0,City Park Feeder,Domestic,False,6600259.0
+Well Side Feeder,2025-09,Agricultural,2762910,2081675.0,Well Side Feeder,Agricultural,False,2081675.0
+Brick Kiln Feeder,2025-05,Agricultural,864974,674047.0,Brick Kiln Feeder,Agricultural,False,674047.0
+Greenfield Feeder,2025-02,Commercial,1579613,1265110.0,Greenfield Feeder,Commercial,False,1265110.0
+Museum Feeder,2025-06,Domestic,6336368,4999024.0,Museum Feeder,Domestic,False,4999024.0
+Brick Kiln Feeder,2025-09,Domestic,1469383,1214291.0,Brick Kiln Feeder,Domestic,False,1214291.0
+Fountain Feeder,2025-01,Commercial,6190851,5449264.0,Fountain Feeder,Commercial,False,5449264.0
+Station Feeder,2025-03,Commercial,6285702,5875644.0,Station Feeder,Commercial,False,5875644.0
+Clocktower Feeder,2025-12,Domestic,1734223,1223260.0,Clocktower Feeder,Domestic,False,1223260.0
+Station Feeder,2025-07,Domestic,7656599,7468890.0,Station Feeder,Domestic,False,7468890.0
+Windmill Feeder,2025-08,Agricultural,2693501,2338485.0,Windmill Feeder,Agricultural,False,2338485.0
+Maple Feeder,2025-07,Commercial,1213485,888079.0,Maple Feeder,Commercial,False,888079.0
+MANGO GROVE FEEDER,2025-08,Domestic,4141634,3219149.0,Mango Grove Feeder,Domestic,False,3219149.0
+Assembly Feeder,2025-05,Commercial,2981926,2720278.0,Assembly Feeder,Commercial,False,2720278.0
+New Valley Feeder,2025-08,Domestic,4967857,4394202.0,New Valley Feeder,Domestic,False,4394202.0
+Valley Feeder,2025-05,Commercial,1879407,1638723.0,New Valley Feeder,Commercial,False,1638723.0
+Cold Store Feeder,2025-08,Industrial,12164774,11146198.0,Cold Store Feeder,Industrial,False,11146198.0
+Chemical Feeder,2025-08,Industrial,9805856,9746910.0,Chemical Feeder,Industrial,False,9746910.0
+Court Road Feeder,2025-04,Domestic,3887804,3386206.0,Heritage Feeder,Domestic,False,3386206.0
+Hillview Feeder,2025-11,Domestic,5908387,5113568.0,Hillview Feeder,Domestic,False,5113568.0
+Station Feeder  ,2025-04,Domestic,5221799,4907193.0,Station Feeder,Domestic,False,4907193.0
+Brick Kiln Feeder,2025-04,Agricultural,735870,584848.0,Brick Kiln Feeder,Agricultural,False,584848.0
+Maple Feeder,2025-12,Commercial,690797,528345.0,Maple Feeder,Commercial,False,528345.0
+Textile Feeder,2025-11,Domestic,738401,658101.0,Textile Feeder,Domestic,False,658101.0
+Packaging Feeder,2025-11,Commercial,2285352,1864007.0,Packaging Feeder,Commercial,False,1864007.0
+Dry Port Feeder,2025-10,Domestic,1373214,1245859.0,Dry Port Feeder,Domestic,False,1245859.0
+Barrage Feeder,2025-01,Domestic,3026484,2324855.0,Barrage Feeder,Domestic,False,2324855.0
+Mango Grove Feeder,2025-03,Agricultural,1686558,1222891.0,Mango Grove Feeder,Agricultural,False,1222891.0
+Lakeside Feeder,2025-02,Domestic,4568642,3637721.0,Lakeside Feeder,Domestic,False,3637721.0
+Chemical Feeder,2025-11,Domestic,699138,684526.0,Chemical Feeder,Domestic,False,684526.0
+Chemical Feeder,2025-09,Industrial,9383982,9383982.0,Chemical Feeder,Industrial,False,9383982.0
+Greenfield Feeder,2025-12,Commercial,1541640,1219484.0,Greenfield Feeder,Commercial,False,1219484.0
+Foundry Feeder,2025-07,Commercial,3633562,3513860.0,Foundry Feeder,Commercial,False,3513860.0
+Barrage Feeder,2025-01,Agricultural,1769527,1426882.0,Barrage Feeder,Agricultural,False,1426882.0
+Foundry Feeder,2025-05,Industrial,14069193,13254489.0,Foundry Feeder,Industrial,False,13254489.0
+Stadium Feeder,2025-04,Domestic,6681273,5980926.0,Stadium Feeder,Domestic,False,5980926.0
+Windmill Feeder,2025-05,agricultural,2328683,2023826.0,Windmill Feeder,Agricultural,False,2023826.0
+Barrage Feeder,2025-11,Agricultural,1704138,1262436.0,Barrage Feeder,Agricultural,False,1262436.0
+Stadium Feeder,2025-01,Commercial,7208841,6243567.0,Stadium Feeder,Commercial,False,6243567.0
+textile feeder,2025-05,Commercial,2171258,1879022.0,Textile Feeder,Commercial,False,1879022.0
+Well Side Feeder,2025-02,Domestic,3441242,2536649.0,Well Side Feeder,Domestic,False,2536649.0
+Cold Store Feeder,2025-07,Industrial,12265370,10937157.0,Cold Store Feeder,Industrial,False,10937157.0
+Tubewell Feeder,2025-12,Agricultural,2374650,2026122.0,Tubewell Feeder,Agricultural,False,2026122.0
+Orchard Feeder,2025-10,Commercial,2938531,2703956.0,Orchard Feeder,Commercial,False,2703956.0
+Valley Feeder  ,2025-06,Commercial,1889408,1699579.0,New Valley Feeder,Commercial,False,1699579.0
+Sunrise Feeder,2025-01,Domestic,5804304,5558345.0,Sunrise Feeder,Domestic,False,5558345.0
+Dry Port Feeder,2025-03,Industrial,12299715,10658937.0,Dry Port Feeder,Industrial,False,10658937.0
+Pinewood Feeder,2025-12,Domestic,4431573,3212566.0,Pinewood Feeder,Domestic,False,3212566.0
+COLD STORE FEEDER,2025-03,domestic,927961,862458.0,Cold Store Feeder,Domestic,False,862458.0
+Meadow Feeder,2025-12,Commercial,2888758,2141247.0,Meadow Feeder,Commercial,False,2141247.0
+Packaging Feeder,2025-01,Commercial,2230613,1952542.0,Packaging Feeder,Commercial,False,1952542.0
+Court Road Feeder,2025-03,Commercial,4535019,4011153.0,Heritage Feeder,Commercial,False,4011153.0
+Meadow Feeder,2025-11,Commercial,2494802,1929231.0,Meadow Feeder,Commercial,False,1929231.0
+Cold Store Feeder,2025-05,Domestic,1127229,1036680.0,Cold Store Feeder,Domestic,False,1036680.0
+City Park Feeder,2025-07,Domestic,8663074,7832096.0,City Park Feeder,Domestic,False,7832096.0
+Warehouse Feeder,2025-11,Commercial,1966482,1763661.0,Warehouse Feeder,Commercial,False,1763661.0
+Court Road Feeder,2025-06,Commercial,6298554,5455703.0,Heritage Feeder,Commercial,False,5455703.0
+Clocktower Feeder,2025-11,Commercial,2074728,1544659.0,Clocktower Feeder,Commercial,False,1544659.0
+Old Bazaar Feeder,2025-05,Domestic,1678094,1211843.0,Old Bazaar Feeder,Domestic,False,1211843.0
+Library-Feeder,2025-11,Domestic,5094216,4082727.0,Library Feeder,Domestic,False,4082727.0
+Cement Feeder,2025-03,Commercial,1738329,1626456.0,Cement Feeder,Commercial,False,1626456.0
+Old Bazaar Feeder,2025-06,Commercial,2341724,1797148.0,Old Bazaar Feeder,Commercial,False,1797148.0
+Lakeside Feeder,2025-06,Commercial,2239869,1853097.0,Lakeside Feeder,Commercial,False,1853097.0
+Packaging Feeder,2025-04,Domestic,946946,764901.0,Packaging Feeder,Domestic,False,764901.0
+Packaging Feeder,2025-09,Commercial,2663575,2311679.0,Packaging Feeder,Commercial,False,2311679.0
+Maple Feeder,2025-04,Commercial,845506,631375.0,Maple Feeder,Commercial,False,631375.0
+Steel Yard Feeder,2025-11,Commercial,1610078,1517446.0,Steel Yard Feeder,Commercial,False,1517446.0
+Textile Feeder,2025-03,Industrial,6562325,5947527.0,Textile Feeder,Industrial,False,5947527.0
+Fountain Feeder,2025-11,Commercial,6544201,5522830.0,Fountain Feeder,Commercial,False,5522830.0
+Library Feeder,2025-04,Domestic,6320659,5227551.0,Library Feeder,Domestic,False,5227551.0
+Assembly Feeder,2025-05,Industrial,12069737,11659269.0,Assembly Feeder,Industrial,False,11659269.0
+Steel Yard Feeder,2025-08,Commercial,2307612,2307612.0,Steel Yard Feeder,Commercial,False,2307612.0
+Lakeside Feeder,2025-09,Commercial,2380924,1972945.0,Lakeside Feeder,Commercial,False,1972945.0
+Clocktower Feeder,2025-01,Domestic,1664182,1272764.0,Clocktower Feeder,Domestic,False,1272764.0
+New Valley Feeder,2025-11,Commercial,1404293,1293537.0,New Valley Feeder,Commercial,False,1293537.0
+Foundry Feeder,2025-10,Domestic,1054137,993044.0,Foundry Feeder,Domestic,False,993044.0
+Mango Grove Feeder,2025-11,Agricultural,1568639,1211086.0,Mango Grove Feeder,Agricultural,False,1211086.0
+Lakeside Feeder,2025-04,Commercial,2428738,2097239.0,Lakeside Feeder,Commercial,False,2097239.0
+Steel Yard Feeder,2025-08,Industrial,9088478,8516308.0,Steel Yard Feeder,Industrial,False,8516308.0
+Barrage Feeder,2025-05,Domestic,4305597,3706097.0,Barrage Feeder,Domestic,False,3706097.0
+Canal Feeder,2025-11,Domestic,2704297,2157254.0,Canal Feeder,Domestic,False,2157254.0
+Assembly Feeder,2025-05,Domestic,1232682,1179966.0,Assembly Feeder,Domestic,False,1179966.0
+Chemical Feeder,2025-12,Domestic,715125,675356.0,Chemical Feeder,Domestic,False,675356.0
+Windmill Feeder,2025-03,Agricultural,1823095,1597850.0,Windmill Feeder,Agricultural,False,1597850.0
+Court Road Feeder,2025-03,Domestic,3569043,3140702.0,Heritage Feeder,Domestic,False,3140702.0
+Pinewood Feeder,2025-03,Domestic,4346566,2982243.0,Pinewood Feeder,Domestic,False,2982243.0
+Brick Kiln Feeder,2025-11,Domestic,1059353,816748.0,Brick Kiln Feeder,Domestic,False,816748.0
+Cold Store Feeder,2025-08,Commercial,3036967,2733072.0,Cold Store Feeder,Commercial,False,2733072.0
+Library Feeder,2025-02,Commercial,6905590,6019481.0,Library Feeder,Commercial,False,6019481.0
+Stonebridge Feeder,2025-01,Agricultural,2056970,1600625.0,Stonebridge Feeder,Agricultural,False,1600625.0
+Fountain Feeder,2025-12,Commercial,6891592,5688850.0,Fountain Feeder,Commercial,False,5688850.0
+Station Feeder,2025-10,Domestic,5175855,4956803.0,Station Feeder,Domestic,False,4956803.0
+Chemical Feeder,2025-05,Industrial,9136072,8874738.0,Chemical Feeder,Industrial,False,8874738.0
+Hillview Feeder,2025-02,Domestic,5914877,5215949.0,Hillview Feeder,Domestic,False,5215949.0
+Fountain Feeder,2025-07,Commercial,9612258,8114813.0,Fountain Feeder,Commercial,False,8114813.0
+Sunrise Feeder,2025-12,Domestic,6245214,6080994.0,Sunrise Feeder,Domestic,False,6080994.0
+Canal Feeder,2025-07,Domestic,4284667,3471217.0,Canal Feeder,Domestic,False,3471217.0
+Assembly Feeder,2025-07,Commercial,3392535,3239430.0,Assembly Feeder,Commercial,False,3239430.0
+Riverside Feeder,2025-12,Domestic,3249356,2977766.0,Riverside Feeder,Domestic,False,2977766.0
+Steel Yard Feeder,2025-01,Commercial,1523825,1451483.0,Steel Yard Feeder,Commercial,False,1451483.0
+Canal Feeder,2025-05,Domestic,3857242,3105346.0,Canal Feeder,Domestic,False,3105346.0
+Warehouse Feeder,2025-08,industrial,11047628,10133243.0,Warehouse Feeder,Industrial,False,10133243.0
+Maple Feeder,2025-02,Domestic,1767768,1325307.0,Maple Feeder,Domestic,False,1325307.0
+Tubewell Feeder,2025-12,Domestic,3994588,3446945.0,Tubewell Feeder,Domestic,False,3446945.0
+Lakeside Feeder,2025-08,Domestic,6030033,4834654.0,Lakeside Feeder,Domestic,False,4834654.0
+Hillview Feeder,2025-06,Domestic,9366557,8841059.0,Hillview Feeder,Domestic,False,8841059.0
+Meadow Feeder,2025-01,Commercial,2899275,2221029.0,Meadow Feeder,Commercial,False,2221029.0
+Steel Yard Fdr,2025-01,Industrial,6517778,6186908.0,Steel Yard Feeder,Industrial,False,6186908.0
+Harvest Feeder,2025-07,Agricultural,3192834,2875679.0,Harvest Feeder,Agricultural,False,2875679.0
+Dry Port Feeder,2025-06,Industrial,16281856,14504265.0,Dry Port Feeder,Industrial,False,14504265.0
+Cement Feeder,2025-02,Industrial,6981611,6546162.0,Cement Feeder,Industrial,False,6546162.0
+Brick Kiln Feeder,2025-07,Agricultural,979886,758816.0,Brick Kiln Feeder,Agricultural,False,758816.0
+Garden Feeder,2025-12,Domestic,4595795,4326631.0,Garden Feeder,Domestic,False,4326631.0
+Cold Store Feeder,2025-07,Domestic,1372143,1239753.0,Cold Store Feeder,Domestic,False,1239753.0

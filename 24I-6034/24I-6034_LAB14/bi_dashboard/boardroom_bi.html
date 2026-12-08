@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CityLight Boardroom Decision System (Stage 2 BI)</title>
+<style>
+  :root {
+    --bg: #0f172a; --panel: #1e293b; --panel-2: #263349; --border: #334155;
+    --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --green: #34d399;
+    --amber: #fbbf24; --red: #f87171; --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.45; }
+  header { background: linear-gradient(135deg, #0f172a, #1e3a5f); padding: 18px 28px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  header h1 { margin: 0; font-size: 1.35rem; letter-spacing: -0.02em; }
+  header .sub { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+  .pill { background: rgba(56,189,248,0.15); color: var(--accent); border: 1px solid rgba(56,189,248,0.4); padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+  .layout { display: grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 75px); }
+  aside { background: var(--panel); border-right: 1px solid var(--border); padding: 18px; display: flex; flex-direction: column; gap: 16px; }
+  main { padding: 22px 26px; display: flex; flex-direction: column; gap: 18px; overflow-x: hidden; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .card h3 { margin: 0 0 10px 0; font-size: 0.95rem; color: #e2e8f0; }
+  .banner { background: linear-gradient(90deg, rgba(56,189,248,0.12), rgba(52,211,153,0.1)); border: 1px solid rgba(56,189,248,0.35); border-radius: 10px; padding: 12px 16px; font-size: 0.9rem; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
+  .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+  .kpi .lbl { font-size: 0.75rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+  .kpi .val { font-size: 1.45rem; font-weight: 700; margin: 4px 0 2px; }
+  .kpi .delta { font-size: 0.78rem; color: var(--green); }
+  .kpi .delta.warn { color: var(--amber); }
+  .kpi .delta.bad { color: var(--red); }
+  label { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 4px; }
+  select, input[type=range] { width: 100%; }
+  select { background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px; font-size: 0.85rem; }
+  .slider-row { margin-bottom: 10px; }
+  .slider-head { display: flex; justify-content: space-between; font-size: 0.8rem; }
+  .btn-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  button { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 0.78rem; cursor: pointer; font-weight: 600; }
+  button.active, button:hover { background: var(--accent); color: #0f172a; border-color: var(--accent); }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 1050px) { .layout { grid-template-columns: 1fr; } .grid-2 { grid-template-columns: 1fr; } }
+  table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; position: sticky; top: 0; background: var(--panel); }
+  tr.clickable { cursor: pointer; }
+  tr.clickable:hover { background: rgba(56,189,248,0.08); }
+  tr.selected-row { background: rgba(52,211,153,0.12); }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.72rem; font-weight: 600; }
+  .badge.sel { background: rgba(52,211,153,0.2); color: var(--green); border: 1px solid rgba(52,211,153,0.4); }
+  .badge.no { background: rgba(148,163,184,0.15); color: var(--muted); }
+  .badge.drop { background: rgba(248,113,113,0.2); color: var(--red); }
+  .table-wrap { max-height: 360px; overflow-y: auto; }
+  svg { width: 100%; display: block; }
+  .tabs { display: flex; gap: 8px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>⚡ CityLight Boardroom Decision System</h1>
+    <div class="sub">Interactive Executive BI &amp; Sensitivity Workbench · Post-Memo Revised Plan (Rs 70M Cap · All 4 Regions Covered)</div>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center;">
+    <span class="pill" id="breadcrumb">Scope: All Company (40 Feeders)</span>
+  </div>
+</header>
+
+<div class="layout">
+  <aside>
+    <div>
+      <label>1. Drill-Down: Region</label>
+      <select id="regionSelect">
+        <option value="ALL">All Regions (Company View)</option>
+        <option value="Central">Central (10 Feeders)</option>
+        <option value="Industrial">Industrial (10 Feeders)</option>
+        <option value="Suburban">Suburban (10 Feeders)</option>
+        <option value="Rural">Rural (10 Feeders)</option>
+      </select>
+    </div>
+    <div>
+      <label>2. Drill-Down: Single Feeder</label>
+      <select id="feederSelect"></select>
+    </div>
+
+    <div class="card" style="background:var(--bg);padding:12px;">
+      <h3 style="font-size:0.85rem;">3. Effectiveness Assumptions</h3>
+      <div class="btn-group" style="margin-bottom:10px;">
+        <button data-preset="low">Low</button>
+        <button data-preset="mid" class="active">Midpoint</button>
+        <button data-preset="high">High</button>
+      </div>
+      <div class="slider-row">
+        <div class="slider-head"><span>Anti-theft cabling</span><strong id="lblAt">40%</strong></div>
+        <input type="range" id="slAt" min="30" max="50" step="1" value="40" />
+      </div>
+      <div class="slider-row">
+        <div class="slider-head"><span>Transformer upgrade</span><strong id="lblTx">57.5%</strong></div>
+        <input type="range" id="slTx" min="45" max="70" step="0.5" value="57.5" />
+      </div>
+      <div class="slider-row">
+        <div class="slider-head"><span>Smart metering</span><strong id="lblSm">47.5%</strong></div>
+        <input type="range" id="slSm" min="35" max="60" step="0.5" value="47.5" />
+      </div>
+      <div class="slider-row">
+        <div class="slider-head"><span>Community recovery</span><strong id="lblCm">17.5%</strong></div>
+        <input type="range" id="slCm" min="10" max="25" step="0.5" value="17.5" />
+      </div>
+    </div>
+
+    <div class="card" style="background:var(--bg);padding:12px;font-size:0.8rem;color:var(--muted);">
+      <strong style="color:var(--text);">Memo Revision Summary</strong><br/>
+      • Budget cut: Rs 100M → <strong>Rs 70M</strong><br/>
+      • Condition: ≥1 feeder in all 4 regions<br/>
+      • Rural Sep–Dec meter fault (1.14×) fixed<br/>
+      • Mango Grove TX upgrade deferred; 3 feeders shifted from Smart Metering to Community Recovery.
+    </div>
+  </aside>
+
+  <main>
+    <div class="banner" id="execBanner"></div>
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="overview">Company &amp; Regional Drill-Down</button>
+      <button class="tab-btn" data-tab="feeder">Single Feeder Diagnostic</button>
+      <button class="tab-btn" data-tab="scenarios">Scenario &amp; Memo Comparison</button>
+    </div>
+
+    <section id="tab-overview">
+      <div class="grid-2">
+        <div class="card">
+          <h3>Regional Summary (Click a Region Row to Drill Down)</h3>
+          <div class="table-wrap"><table id="regionTable"></table></div>
+        </div>
+        <div class="card">
+          <h3>Current vs Expected Performance (Selected Scope)</h3>
+          <svg id="regionCompareSvg" viewBox="0 0 540 260"></svg>
+        </div>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <h3>Feeder Priority Matrix (Click Any Feeder to Inspect Relational Details)</h3>
+        <div class="table-wrap"><table id="feederTable"></table></div>
+      </div>
+    </section>
+
+    <section id="tab-feeder" style="display:none;">
+      <div class="card" id="feederHeaderCard"></div>
+      <div class="grid-2" style="margin-top:16px;">
+        <div class="card">
+          <h3>12-Month Energy Supplied vs Billed (MWh)</h3>
+          <svg id="feederEnergySvg" viewBox="0 0 540 240"></svg>
+        </div>
+        <div class="card">
+          <h3>12-Month Peak Loading (%) &amp; Overload Outage Hours</h3>
+          <svg id="feederLoadSvg" viewBox="0 0 540 240"></svg>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:16px;">
+        <div class="card">
+          <h3>Relational Table: Billing &amp; Collection by Tariff</h3>
+          <table id="tariffTable"></table>
+        </div>
+        <div class="card">
+          <h3>Relational Table: Outage Events &amp; Hours by Cause</h3>
+          <table id="causeTable"></table>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-scenarios" style="display:none;">
+      <div class="card">
+        <h3>Portfolio Strategy Comparison (Low / Midpoint / High Bounds)</h3>
+        <table id="scenarioTable"></table>
+      </div>
+      <div class="card" style="margin-top:16px;">
+        <h3>Selected Interventions in Revised Rs 70M Plan</h3>
+        <table id="selectedTable"></table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script>
+const D = window.CITYLIGHT_DATA;
+const state = {
+  region: 'ALL',
+  feederId: 'F29',
+  effAt: 40, effTx: 57.5, effSm: 47.5, effCm: 17.5,
+  tab: 'overview'
+};
+
+const fmtM = v => 'Rs ' + (v).toFixed(1) + 'M';
+const fmtPct = v => v.toFixed(1) + '%';
+
+function computeFeederDynamic(f) {
+  const opts = f.options || 'None';
+  let cashAt = 0, cashPay = 0, hrsCut = 0;
+  if (opts.includes('Anti-theft')) cashAt = f.unbilled_value_rs * (state.effAt / 100);
+  if (opts.includes('Smart metering')) cashPay = f.unpaid_amount_rs * (state.effSm / 100);
+  else if (opts.includes('Community')) cashPay = f.unpaid_amount_rs * (state.effCm / 100);
+  if (opts.includes('Transformer')) hrsCut = f.overload_outage_hours * (state.effTx / 100);
+
+  const expLossPct = Math.max(0, ((f.unbilled_value_rs - cashAt) / f.avg_tariff_rs_kwh / f.supplied_kwh) * 100);
+  const expCollPct = Math.min(100, ((f.amount_paid_rs + cashPay) / f.amount_billed_rs) * 100);
+  const expOutHrs = Math.max(0, f.outage_hours - hrsCut);
+  return { ...f, cashAt, cashPay, cashTotM: (cashAt + cashPay) / 1e6, hrsCut, expLossPct, expCollPct, expOutHrs };
+}
+
+function getScopedFeeders() {
+  const all = D.feeders.map(computeFeederDynamic);
+  return state.region === 'ALL' ? all : all.filter(f => f.region === state.region);
+}
+
+function populateFeederSelect() {
+  const scoped = getScopedFeeders();
+  const sel = document.getElementById('feederSelect');
+  sel.innerHTML = scoped.map(f => `<option value="${f.feeder_id}">${f.feeder_id} · ${f.feeder_name} (${f.region})</option>`).join('');
+  if (!scoped.some(f => f.feeder_id === state.feederId)) state.feederId = scoped[0].feeder_id;
+  sel.value = state.feederId;
+}
+
+function renderKPIs() {
+  const all = D.feeders.map(computeFeederDynamic);
+  const scoped = getScopedFeeders();
+  const totSup = scoped.reduce((a, b) => a + b.supplied_kwh, 0);
+  const totBill = scoped.reduce((a, b) => a + b.billed_kwh, 0);
+  const totUnbM = scoped.reduce((a, b) => a + b.unbilled_value_rs, 0) / 1e6;
+  const totBilledRs = scoped.reduce((a, b) => a + b.amount_billed_rs, 0);
+  const totPaidRs = scoped.reduce((a, b) => a + b.amount_paid_rs, 0);
+  const totUnpaidM = (totBilledRs - totPaidRs) / 1e6;
+  const totOut = scoped.reduce((a, b) => a + b.outage_hours, 0);
+  const totOv = scoped.reduce((a, b) => a + b.overload_outage_hours, 0);
+  const invM = scoped.reduce((a, b) => a + b.invest_cost_rs_m, 0);
+  const recM = scoped.reduce((a, b) => a + b.cashTotM, 0);
+  const cutH = scoped.reduce((a, b) => a + b.hrsCut, 0);
+  const payback = recM > 0 ? (invM / recM).toFixed(2) + ' yrs' : 'N/A';
+
+  document.getElementById('breadcrumb').textContent = state.region === 'ALL'
+    ? 'Scope: All Company (40 Feeders)'
+    : `Scope: ${state.region} Region (${scoped.length} Feeders)`;
+
+  document.getElementById('execBanner').innerHTML =
+    `<strong>30-Second Executive Readout (${state.region === 'ALL' ? 'Company-Wide' : state.region}):</strong> ` +
+    `Total revenue leakage is <strong>${fmtM(totUnbM + totUnpaidM)}/yr</strong> (${fmtM(totUnbM)} unbilled + ${fmtM(totUnpaidM)} unpaid). ` +
+    `Investing <strong>Rs ${invM.toFixed(0)}M</strong> recovers <strong>${fmtM(recM)}/yr</strong> (Payback: <strong>${payback}</strong>) and cuts <strong>${cutH.toFixed(1)} overload outage hrs/yr</strong>.`;
+
+  const cards = [
+    { lbl: 'Unbilled Loss Rate', val: fmtPct((1 - totBill / totSup) * 100), delta: `${fmtM(totUnbM)}/yr unbilled`, cls: 'bad' },
+    { lbl: 'Bill Collection Rate', val: fmtPct((totPaidRs / totBilledRs) * 100), delta: `${fmtM(totUnpaidM)}/yr unpaid`, cls: 'warn' },
+    { lbl: 'Total Outage Hours', val: totOut.toFixed(0) + ' h', delta: `${totOv.toFixed(0)} h from overload`, cls: 'warn' },
+    { lbl: 'Allocated Budget', val: `Rs ${invM.toFixed(0)}M`, delta: `${scoped.filter(f => f.selected).length} of ${scoped.length} feeders funded`, cls: '' },
+    { lbl: 'Expected Cash Recovery', val: fmtM(recM) + '/yr', delta: `Simple payback: ${payback}`, cls: '' },
+    { lbl: 'Overload Hours Saved', val: `-${cutH.toFixed(1)} h`, delta: `${totOv > 0 ? (cutH / totOv * 100).toFixed(1) : '0.0'}% overload reduction`, cls: '' },
+  ];
+  document.getElementById('kpiGrid').innerHTML = cards.map(c =>
+    `<div class="kpi"><div class="lbl">${c.lbl}</div><div class="val">${c.val}</div><div class="delta ${c.cls}">${c.delta}</div></div>`
+  ).join('');
+}
+
+function renderRegionTable() {
+  const all = D.feeders.map(computeFeederDynamic);
+  const regs = ['Central', 'Industrial', 'Suburban', 'Rural'].map(r => {
+    const grp = all.filter(f => f.region === r);
+    const inv = grp.reduce((a, b) => a + b.invest_cost_rs_m, 0);
+    const rec = grp.reduce((a, b) => a + b.cashTotM, 0);
+    const hcut = grp.reduce((a, b) => a + b.hrsCut, 0);
+    const loss = grp.reduce((a, b) => a + b.unbilled_loss_pct, 0) / grp.length;
+    const coll = grp.reduce((a, b) => a + b.collection_efficiency_pct, 0) / grp.length;
+    const ov = grp.reduce((a, b) => a + b.overload_outage_hours, 0);
+    return { r, sel: grp.filter(f => f.selected).length, loss, coll, ov, inv, rec, hcut };
+  });
+  document.getElementById('regionTable').innerHTML = `
+    <thead><tr><th>Region</th><th>Selected</th><th>Avg Loss%</th><th>Avg Coll%</th><th>Overload Hrs</th><th>Spend</th><th>Exp Cash/yr</th><th>Hrs Cut</th></tr></thead>
+    <tbody>${regs.map(x => `
+      <tr class="clickable ${state.region === x.r ? 'selected-row' : ''}" data-reg="${x.r}">
+        <td><strong>${x.r}</strong></td><td>${x.sel} / 10</td><td>${x.loss.toFixed(1)}%</td><td>${x.coll.toFixed(1)}%</td>
+        <td>${x.ov.toFixed(1)}h</td><td>Rs ${x.inv.toFixed(0)}M</td><td>${fmtM(x.rec)}</td><td>-${x.hcut.toFixed(1)}h</td>
+      </tr>`).join('')}</tbody>`;
+  document.querySelectorAll('#regionTable tr[data-reg]').forEach(tr => {
+    tr.onclick = () => {
+      state.region = state.region === tr.dataset.reg ? 'ALL' : tr.dataset.reg;
+      document.getElementById('regionSelect').value = state.region;
+      populateFeederSelect();
+      renderAll();
+    };
+  });
+}
+
+function renderRegionCompareSvg() {
+  const scoped = getScopedFeeders().filter(f => f.selected);
+  const svg = document.getElementById('regionCompareSvg');
+  if (!scoped.length) { svg.innerHTML = '<text x="20" y="40" fill="#94a3b8">No selected feeders in filter.</text>'; return; }
+  const w = 540, h = 260, padL = 115, padR = 25, padT = 20, padB = 30;
+  const maxVal = Math.max(50, ...scoped.map(f => (f.unbilled_value_rs + f.unpaid_amount_rs) / 1e6));
+  const rowH = (h - padT - padB) / scoped.length;
+  let html = '';
+  scoped.forEach((f, i) => {
+    const y = padT + i * rowH;
+    const curM = (f.unbilled_value_rs + f.unpaid_amount_rs) / 1e6;
+    const expM = Math.max(0, curM - f.cashTotM);
+    const scale = (w - padL - padR) / maxVal;
+    html += `<text x="${padL - 8}" y="${y + rowH * 0.45}" text-anchor="end" fill="#e2e8f0" font-size="11">${f.feeder_name.replace(' Feeder','')}</text>`;
+    html += `<rect x="${padL}" y="${y + 2}" width="${curM * scale}" height="${rowH * 0.32}" fill="#f87171" rx="3"/>`;
+    html += `<rect x="${padL}" y="${y + rowH * 0.4}" width="${expM * scale}" height="${rowH * 0.32}" fill="#34d399" rx="3"/>`;
+    html += `<text x="${padL + curM * scale + 5}" y="${y + rowH * 0.32}" fill="#cbd5e1" font-size="10">${curM.toFixed(1)}M → ${expM.toFixed(1)}M</text>`;
+  });
+  html += `<rect x="${padL}" y="${h-18}" width="10" height="10" fill="#f87171"/><text x="${padL+14}" y="${h-9}" fill="#94a3b8" font-size="11">Current Annual Leakage (Rs M)</text>`;
+  html += `<rect x="${padL+185}" y="${h-18}" width="10" height="10" fill="#34d399"/><text x="${padL+199}" y="${h-9}" fill="#94a3b8" font-size="11">Expected After Investment</text>`;
+  svg.innerHTML = html;
+}
+
+function renderFeederTable() {
+  const scoped = [...getScopedFeeders()].sort((a, b) => b.composite_priority_score - a.composite_priority_score);
+  document.getElementById('feederTable').innerHTML = `
+    <thead><tr><th>ID</th><th>Feeder</th><th>Region</th><th>Consumers</th><th>Loss%</th><th>Coll%</th><th>Peak Load%</th><th>Overload Hrs</th><th>Priority</th><th>Plan</th></tr></thead>
+    <tbody>${scoped.map(f => `
+      <tr class="clickable ${f.feeder_id === state.feederId ? 'selected-row' : ''}" data-fid="${f.feeder_id}">
+        <td>${f.feeder_id}</td><td><strong>${f.feeder_name}</strong></td><td>${f.region}</td><td>${f.consumer_count.toLocaleString()}</td>
+        <td>${f.unbilled_loss_pct.toFixed(1)}%</td><td>${f.collection_efficiency_pct.toFixed(1)}%</td>
+        <td>${f.peak_loading_pct.toFixed(1)}%</td><td>${f.overload_outage_hours.toFixed(1)}h</td>
+        <td><strong>${f.composite_priority_score.toFixed(1)}</strong></td>
+        <td>${f.selected ? `<span class="badge sel">${f.options} (Rs ${f.invest_cost_rs_m}M)</span>` : '<span class="badge no">Not Selected</span>'}</td>
+      </tr>`).join('')}</tbody>`;
+  document.querySelectorAll('#feederTable tr[data-fid]').forEach(tr => {
+    tr.onclick = () => {
+      state.feederId = tr.dataset.fid;
+      document.getElementById('feederSelect').value = state.feederId;
+      switchTab('feeder');
+    };
+  });
+}
+
+function renderFeederDiagnostic() {
+  const f = getScopedFeeders().find(x => x.feeder_id === state.feederId) || computeFeederDynamic(D.feeders[0]);
+  document.getElementById('feederHeaderCard').innerHTML = `
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;align-items:center;">
+      <div>
+        <h3 style="margin:0;font-size:1.15rem;">${f.feeder_id} · ${f.feeder_name} (${f.region})</h3>
+        <div style="color:var(--muted);font-size:0.85rem;margin-top:3px;">${f.consumer_types} · ${f.consumer_count.toLocaleString()} consumers · Effective Capacity: ${f.effective_capacity_kw} kW (${f.capacity_kva} kVA × 0.9 PF)</div>
+      </div>
+      <div>${f.selected ? `<span class="badge sel">${f.options} · Rs ${f.invest_cost_rs_m}M</span>` : '<span class="badge no">Not Selected in Rs 70M Cap</span>'}</div>
+    </div>
+    <p style="margin:10px 0 6px;font-size:0.88rem;">${f.citizen_explanation}</p>
+    <div style="display:flex;gap:18px;flex-wrap:wrap;font-size:0.82rem;color:var(--accent);">
+      <span>Loss: <strong>${f.unbilled_loss_pct.toFixed(1)}% → ${f.expLossPct.toFixed(1)}%</strong></span>
+      <span>Collection: <strong>${f.collection_efficiency_pct.toFixed(1)}% → ${f.expCollPct.toFixed(1)}%</strong></span>
+      <span>Outages: <strong>${f.outage_hours.toFixed(1)}h → ${f.expOutHrs.toFixed(1)}h</strong></span>
+      <span>Cash Gain: <strong>${fmtM(f.cashTotM)}/yr</strong></span>
+    </div>
+    ${f.field_note_status ? `<div style="margin-top:8px;font-size:0.78rem;color:var(--amber);">📋 Field/Audit Note: ${f.field_note_status}</div>` : ''}
+  `;
+
+  const mRows = D.monthly.filter(m => m.feeder_id === f.feeder_id).sort((a, b) => a.month.localeCompare(b.month));
+  // Energy SVG
+  const eSvg = document.getElementById('feederEnergySvg');
+  const maxE = Math.max(...mRows.map(m => m.supplied_kwh / 1000)) * 1.1;
+  const bw = 460 / 12;
+  let eHtml = '';
+  mRows.forEach((m, i) => {
+    const x = 50 + i * bw;
+    const hS = (m.supplied_kwh / 1000 / maxE) * 180;
+    const hB = (m.billed_kwh / 1000 / maxE) * 180;
+    eHtml += `<rect x="${x + 2}" y="${205 - hS}" width="${bw * 0.4}" height="${hS}" fill="#38bdf8" rx="2"/>`;
+    eHtml += `<rect x="${x + 2 + bw * 0.42}" y="${205 - hB}" width="${bw * 0.4}" height="${hB}" fill="#34d399" rx="2"/>`;
+    eHtml += `<text x="${x + bw * 0.42}" y="220" text-anchor="middle" fill="#94a3b8" font-size="9">${m.month.slice(5)}</text>`;
+  });
+  eHtml += `<text x="12" y="25" fill="#94a3b8" font-size="10">${maxE.toFixed(0)} MWh</text><line x1="45" y1="205" x2="520" y2="205" stroke="#334155"/>`;
+  eHtml += `<rect x="50" y="228" width="10" height="8" fill="#38bdf8"/><text x="64" y="236" fill="#94a3b8" font-size="10">Supplied (MWh)</text>`;
+  eHtml += `<rect x="155" y="228" width="10" height="8" fill="#34d399"/><text x="169" y="236" fill="#94a3b8" font-size="10">Billed (MWh)</text>`;
+  eSvg.innerHTML = eHtml;
+
+  // Loading & Overload SVG
+  const lSvg = document.getElementById('feederLoadSvg');
+  const maxL = Math.max(120, ...mRows.map(m => m.loading_pct));
+  const y100 = 205 - (100 / maxL) * 180;
+  let pts = [], lHtml = `<line x1="45" y1="${y100}" x2="520" y2="${y100}" stroke="#f87171" stroke-dasharray="4,3"/>`;
+  lHtml += `<text x="48" y="${y100 - 4}" fill="#f87171" font-size="9">100% Effective Capacity</text>`;
+  const maxOv = Math.max(5, ...mRows.map(m => m.overload_hours));
+  mRows.forEach((m, i) => {
+    const x = 50 + i * bw + bw * 0.45;
+    const y = 205 - (m.loading_pct / maxL) * 180;
+    const oh = (m.overload_hours / maxOv) * 90;
+    lHtml += `<rect x="${x - 8}" y="${205 - oh}" width="16" height="${oh}" fill="rgba(251,191,36,0.45)" rx="2"/>`;
+    pts.push(`${x},${y}`);
+    lHtml += `<text x="${x}" y="220" text-anchor="middle" fill="#94a3b8" font-size="9">${m.month.slice(5)}</text>`;
+  });
+  lHtml += `<polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="${pts.join(' ')}"/>`;
+  pts.forEach(p => { const [cx, cy] = p.split(','); lHtml += `<circle cx="${cx}" cy="${cy}" r="3.5" fill="#38bdf8"/>`; });
+  lHtml += `<rect x="50" y="228" width="10" height="8" fill="#38bdf8"/><text x="64" y="236" fill="#94a3b8" font-size="10">Peak Load %</text>`;
+  lHtml += `<rect x="145" y="228" width="10" height="8" fill="rgba(251,191,36,0.6)"/><text x="159" y="236" fill="#94a3b8" font-size="10">Overload Outage Hrs</text>`;
+  lSvg.innerHTML = lHtml;
+
+  const tRows = D.tariffs.filter(t => t.feeder_id === f.feeder_id);
+  document.getElementById('tariffTable').innerHTML = `<thead><tr><th>Tariff</th><th>Billed (Rs M)</th><th>Paid (Rs M)</th><th>Collection %</th></tr></thead>
+    <tbody>${tRows.map(t => `<tr><td>${t.tariff_clean}</td><td>${(t.amount_billed_rs/1e6).toFixed(2)}</td><td>${(t.amount_paid_rs/1e6).toFixed(2)}</td><td>${t.collection_pct.toFixed(1)}%</td></tr>`).join('')}</tbody>`;
+
+  const cRows = D.causes.filter(c => c.feeder_id === f.feeder_id).sort((a, b) => b.hours - a.hours);
+  document.getElementById('causeTable').innerHTML = `<thead><tr><th>Cause</th><th>Events</th><th>Total Hours</th></tr></thead>
+    <tbody>${cRows.map(c => `<tr><td>${c.cause_clean}</td><td>${c.events}</td><td>${c.hours.toFixed(2)} h</td></tr>`).join('')}</tbody>`;
+}
+
+function renderScenarios() {
+  document.getElementById('scenarioTable').innerHTML = `
+    <thead><tr><th>Strategy</th><th>Cost</th><th>Feeders</th><th>Cash Low–High (Mid)</th><th>Payback Range (Mid)</th><th>Overload Hrs Cut</th><th>Status</th></tr></thead>
+    <tbody>${D.plan_summaries.map(p => `
+      <tr class="${p.plan_name.includes('Revised Balanced') ? 'selected-row' : ''}">
+        <td><strong>${p.plan_name}</strong></td><td>Rs ${p.total_cost_rs_m}M</td><td>${p.feeders_count}</td>
+        <td>Rs ${p.cash_low_rs_m}M – ${p.cash_high_rs_m}M (<strong>${p.cash_mid_rs_m}M</strong>)</td>
+        <td>${p.payback_low_yr}–${p.payback_high_yr} yr (<strong>${p.payback_mid_yr} yr</strong>)</td>
+        <td>${p.overload_hrs_cut_low}–${p.overload_hrs_cut_high}h (<strong>${p.overload_hrs_cut_mid}h</strong>)</td>
+        <td>${p.plan_name.includes('Revised Balanced') ? '<span class="badge sel">RECOMMENDED</span>' : (p.plan_name.includes('Pre-Memo') ? '<span class="badge no">Superseded</span>' : '<span class="badge drop">Rejected</span>')}</td>
+      </tr>`).join('')}</tbody>`;
+
+  const rev = D.scenarios.filter(s => s.plan_name.includes('Revised Balanced'));
+  document.getElementById('selectedTable').innerHTML = `
+    <thead><tr><th>ID</th><th>Feeder</th><th>Region</th><th>Intervention</th><th>Cost</th><th>Cash Mid (Low–High)</th><th>Hrs Cut Mid</th></tr></thead>
+    <tbody>${rev.map(s => `
+      <tr><td>${s.feeder_id}</td><td><strong>${s.feeder_name}</strong></td><td>${s.region}</td><td>${s.option}</td>
+      <td>Rs ${s.cost_rs_m}M</td><td>Rs ${s.cash_recovered_mid_rs_m.toFixed(2)}M (${s.cash_recovered_low_rs_m.toFixed(1)}–${s.cash_recovered_high_rs_m.toFixed(1)}M)</td>
+      <td>${s.overload_hrs_cut_mid.toFixed(1)} h</td></tr>`).join('')}</tbody>`;
+}
+
+function switchTab(t) {
+  state.tab = t;
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === t));
+  ['overview', 'feeder', 'scenarios'].forEach(k => document.getElementById('tab-' + k).style.display = k === t ? 'block' : 'none');
+  renderAll();
+}
+
+function renderAll() {
+  renderKPIs();
+  renderRegionTable();
+  renderRegionCompareSvg();
+  renderFeederTable();
+  if (state.tab === 'feeder') renderFeederDiagnostic();
+  if (state.tab === 'scenarios') renderScenarios();
+}
+
+document.getElementById('regionSelect').onchange = e => { state.region = e.target.value; populateFeederSelect(); renderAll(); };
+document.getElementById('feederSelect').onchange = e => { state.feederId = e.target.value; renderAll(); };
+document.querySelectorAll('.tab-btn').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+
+function bindSlider(id, lblId, key) {
+  document.getElementById(id).oninput = e => {
+    state[key] = parseFloat(e.target.value);
+    document.getElementById(lblId).textContent = state[key] + '%';
+    document.querySelectorAll('[data-preset]').forEach(b => b.classList.remove('active'));
+    renderAll();
+  };
+}
+bindSlider('slAt', 'lblAt', 'effAt');
+bindSlider('slTx', 'lblTx', 'effTx');
+bindSlider('slSm', 'lblSm', 'effSm');
+bindSlider('slCm', 'lblCm', 'effCm');
+
+document.querySelectorAll('[data-preset]').forEach(btn => {
+  btn.onclick = () => {
+    const p = btn.dataset.preset;
+    const vals = p === 'low' ? [30, 45, 35, 10] : p === 'high' ? [50, 70, 60, 25] : [40, 57.5, 47.5, 17.5];
+    [state.effAt, state.effTx, state.effSm, state.effCm] = vals;
+    [['slAt','lblAt',0],['slTx','lblTx',1],['slSm','lblSm',2],['slCm','lblCm',3]].forEach(([s,l,i]) => {
+      document.getElementById(s).value = vals[i];
+      document.getElementById(l).textContent = vals[i] + '%';
+    });
+    document.querySelectorAll('[data-preset]').forEach(b => b.classList.toggle('active', b === btn));
+    renderAll();
+  };
+});
+
+populateFeederSelect();
+renderAll();
+</script>
+</body>
+</html>

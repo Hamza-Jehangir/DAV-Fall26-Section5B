@@ -1,0 +1,1881 @@
+outage_id,feeder_name,start_time,restoration_time,reported_cause
+OUT00001,Clocktower Feeder,2025-01-10 01:45,2025-01-10 02:35,Transformer fault
+OUT00002,Clocktower Feeder,2025-01-09 03:05,2025-01-09 03:41,Planned maintenance
+OUT00003,Clocktower Feeder,2025-01-25 00:50,2025-01-25 02:00,Storm
+OUT00004,Clocktower Feeder,2025-01-14 10:55,2025-01-14 13:50,Planned maintenance
+OUT00005,Clocktower Feeder,2025-02-09 08:45,2025-02-09 09:35,Line fault 
+OUT00006,Clocktower Feeder,2025-02-20 08:05,2025-02-20 09:38,Planned maintenance
+OUT00007,Clocktower Feeder,2025-03-10 17:50,2025-03-10 20:29,Planned maintenance
+OUT00008,Clocktower Feeder,2025-03-18 14:03,2025-03-18 10:55,Transformer fault
+OUT00009,Clocktower Feeder,2025-04-22 01:10,2025-04-22 03:57,Planned maintenance
+OUT00010,Clocktower Feeder,2025-04-09 10:50,2025-04-09 11:25,Transformer fault
+OUT00011,Clocktower Feeder,2025-04-09 23:45,2025-04-10 00:11,Line fault
+OUT00012,Clocktower Feeder,2025-05-28 22:25,2025-05-28 23:56,Planned maintenance
+OUT00013,Clocktower Feeder,2025-05-06 15:35,2025-05-06 17:24,Overload
+OUT00014,Clocktower Feeder,05/05/2025 04:55,05/05/2025 05:27,Transformer fault
+OUT00015,Clocktower Fdr,2025-05-23 17:15,2025-05-23 18:24,Overload
+OUT00016,Clocktower Feeder,2025-05-30 07:40,2025-05-30 08:41,Transformer fault
+OUT00017,Clocktower Feeder,2025-05-12 07:20,2025-05-12 08:09,Storm
+OUT00018,Clocktower Feeder,2025-05-22 19:00,2025-05-22 19:46,Storm
+OUT00019,Clocktower Feeder,2025-05-16 21:35,2025-05-16 22:56,Planned maintenance
+OUT00020,Clocktower Feeder,29/05/2025 11:55,29/05/2025 13:10,Overload
+OUT00021,clocktower feeder,2025-06-22 11:30,2025-06-22 13:40,Overload
+OUT00022,Clocktower Feeder,2025-06-17 20:35,2025-06-17 21:26,Overload
+OUT00023,Clocktower Feeder,05/06/2025 18:45,05/06/2025 19:11,Overload
+OUT00024,Clocktower Feeder,2025-06-29 10:05,2025-06-29 11:34,Overload
+OUT00025,Clocktower Feeder,2025-06-12 22:30,,Overload
+OUT00026,Clocktower Feeder,2025-06-03 16:25,2025-06-03 17:16,Overload
+OUT00027,Clocktower Feeder,2025-06-18 02:55,2025-06-18 05:02,Cable damage
+OUT00028,Clocktower Feeder,2025-06-23 05:35,2025-06-23 06:55,Line fault
+OUT00029,Clocktower Feeder,2025-06-04 03:15,2025-06-04 03:42,Transformer fault
+OUT00030,Clocktower Feeder,2025-06-24 22:30,2025-06-24 23:55,Overload
+OUT00031,Clocktower Feeder,27/06/2025 09:25,27/06/2025 09:51,Transformer fault
+OUT00031,Clocktower Feeder,27/06/2025 09:25,27/06/2025 09:51,Transformer fault
+OUT00032,Clocktower Feeder,2025-06-02 06:00,2025-06-02 08:03,Transformer fault
+OUT00033,Clocktower Feeder,2025-06-16 01:40,2025-06-16 02:40,Overload
+OUT00034,Clocktower Feeder,2025-07-26 10:35,2025-07-26 11:02,Cable damage
+OUT00035,Clocktower Feeder,2025-07-03 04:05,2025-07-03 12:09,Overload
+OUT00036,Clocktower Feeder,2025-07-09 00:20,2025-07-09 03:37,Overload
+OUT00037,Clocktower Feeder,2025-07-14 16:40,2025-07-14 19:41,Overload
+OUT00038,Clocktower Feeder,2025-07-21 12:35,2025-07-21 14:07,Overload
+OUT00039,Clocktower Feeder,2025-07-24 08:05,2025-07-24 08:48,Overload
+OUT00040,Clocktower Feeder,2025-07-25 21:10,2025-07-25 22:57,Planned maintenance
+OUT00041,Clocktower Feeder,2025-08-30 11:05,2025-08-30 12:12,Line fault
+OUT00042,Clocktower Feeder,2025-08-15 05:05,2025-08-15 06:05,Storm
+OUT00043,Clocktower Feeder,2025-08-24 13:55,2025-08-24 15:20,Overload
+OUT00044,Clocktower Feeder,2025-08-02 21:40,2025-08-02 23:10,Overload
+OUT00045,Clocktower Feeder,2025-09-03 14:35,2025-09-03 16:05,Overload
+OUT00046,Clocktower Feeder,2025-09-22 15:10,2025-09-22 17:25,Cable damage
+OUT00047,Clocktower Feeder,2025-09-21 10:15,2025-09-21 11:23,Cable damage
+OUT00048,Clocktower Feeder,05/09/2025 13:55,05/09/2025 14:37,Transformer fault
+OUT00049,Clocktower Feeder,2025-09-10 06:25,2025-09-10 07:15,Line fault
+OUT00050,Clocktower Feeder,2025-09-01 17:00,2025-09-01 19:12,Transformer fault
+OUT00051,Clocktower Feeder,2025-10-28 00:30,2025-10-28 02:10,Line fault
+OUT00052,Clocktower Feeder,2025-10-18 04:40,2025-10-18 05:56,Overload
+OUT00053,CLOCKTOWER FEEDER,2025-10-31 12:15,2025-10-31 16:11,Transformer fault
+OUT00054,Clocktower Fdr,24/10/2025 07:05,24/10/2025 08:41,Transformer fault
+OUT00055,Clocktower Feeder,2025-10-09 01:35,2025-10-09 02:21,Cable damage
+OUT00056,Clocktower Feeder,2025-11-22 11:10,2025-11-22 14:33,Planned maintenance
+OUT00057,Clocktower Feeder,2025-11-04 15:50,2025-11-04 16:36,Planned maintenance
+OUT00058,Clocktower Feeder,2025-11-16 15:30,2025-11-16 19:55,Storm
+OUT00058,Clocktower Feeder,2025-11-16 15:30,2025-11-16 19:55,Storm
+OUT00059,Clocktower Feeder,2025-12-04 11:25,2025-12-04 13:28,Overload
+OUT00060,CLOCKTOWER FEEDER,2025-12-30 23:45,2025-12-31 00:32,Transformer fault
+OUT00061,Clocktower Feeder,2025-12-21 15:45,2025-12-21 17:01,Cable damage
+OUT00062,Library Feeder,2025-01-18 16:20,2025-01-18 16:57,Transformer fault
+OUT00063,Library Feeder,2025-01-09 10:20,2025-01-09 11:19,Transformer fault 
+OUT00064,Library Feeder,2025-01-06 11:55,2025-01-06 12:44,Line fault
+OUT00065,Library Feeder,2025-01-23 06:25,2025-01-23 06:51,Overload
+OUT00066,Library Feeder,2025-02-03 19:30,2025-02-03 19:59,Transformer fault
+OUT00067,Library Feeder,2025-02-16 00:10,2025-02-16 03:05,Cable damage
+OUT00068,Library Feeder,2025-03-30 18:10,2025-03-30 19:43,Storm
+OUT00069,Library Feeder,2025-03-20 16:55,2025-03-20 17:54,Cable damage
+OUT00070,Library Feeder,2025-03-10 01:30,2025-03-10 02:23,Transformer fault
+OUT00071,Library Feeder,2025-04-17 15:45,2025-04-17 16:15,Transformer fault
+OUT00071,Library Feeder,2025-04-17 15:45,2025-04-17 16:15,Transformer fault
+OUT00072,Library Feeder,2025-04-14 10:35,2025-04-14 11:05,Storm
+OUT00073,Library Feeder,2025-05-24 03:55,2025-05-24 04:35,Overload
+OUT00074,Library Feeder,2025-05-29 17:50,2025-05-29 21:27,Overload
+OUT00075,Library Feeder,2025-06-06 07:55,2025-06-06 09:16,Line fault
+OUT00076,Library Feeder,2025-06-27 03:30,2025-06-27 04:20,Line fault
+OUT00077,Library Feeder,2025-06-14 00:15,2025-06-14 02:03,Planned maintenance
+OUT00078,Library Feeder,2025-07-21 20:05,2025-07-22 00:45,Overload
+OUT00079,Library Feeder,2025-07-11 23:40,2025-07-12 01:55,Overload
+OUT00080,Library Feeder,2025-07-24 16:15,2025-07-24 17:37,Planned maintenance
+OUT00081,Library Feeder,2025-07-21 12:35,2025-07-21 15:45,Overload
+OUT00082,LIBRARY FEEDER,2025-08-07 21:25,2025-08-07 22:47,Overload
+OUT00083,Library Feeder,2025-08-31 21:50,2025-09-01 03:21,Overload
+OUT00084,Library Feeder,17/08/2025 03:05,17/08/2025 03:57,Planned maintenance
+OUT00085,Library Feeder,2025-08-12 05:10,2025-08-12 06:24,Overload
+OUT00086,Library Feeder,2025-08-28 01:10,2025-08-28 02:19,Overload
+OUT00087,Library Feeder,2025-08-09 19:25,2025-08-09 19:54,Storm
+OUT00088,Library Feeder,2025-08-19 11:00,2025-08-19 12:52,Overload
+OUT00089,Library Feeder,2025-08-01 23:50,2025-08-02 02:19,Overload
+OUT00090,LIBRARY FEEDER,2025-08-15 19:35,2025-08-15 21:05,Storm
+OUT00091,Library Feeder,2025-08-05 06:55,2025-08-05 07:53,Line fault
+OUT00092,Library Feeder,2025-09-13 20:20,2025-09-13 21:02,Storm
+OUT00093,Library Feeder,2025-09-21 16:30,2025-09-21 17:53,Storm
+OUT00094,Library Feeder,2025-09-16 10:30,2025-09-16 11:35,Transformer fault
+OUT00095,Library Feeder,2025-09-23 15:20,2025-09-23 15:52,Storm
+OUT00096,LIBRARY FEEDER,2025-09-04 09:50,2025-09-04 11:19,Line fault
+OUT00097,Library Feeder,2025-09-22 22:50,2025-09-22 23:45,Transformer fault
+OUT00098,Library Feeder,2025-09-10 14:50,2025-09-10 16:33,Storm
+OUT00099,Library Feeder,2025-09-21 04:35,2025-09-21 06:31,Overload
+OUT00100,Library Feeder,2025-09-17 13:55,2025-09-17 14:16,Planned maintenance
+OUT00101,Library Feeder,2025-10-20 23:35,2025-10-21 00:07,Transformer fault
+OUT00102,Library Feeder,21/10/2025 16:30,21/10/2025 17:40,Transformer fault
+OUT00103,Library Feeder,2025-10-21 18:30,2025-10-21 20:30,Storm
+OUT00104,Library Feeder,2025-11-06 03:50,2025-11-06 04:31,Cable damage
+OUT00105,LIBRARY FEEDER,2025-11-21 07:40,2025-11-21 09:10,Line fault
+OUT00106,Library Feeder,2025-11-28 07:20,2025-11-28 08:36,Cable damage
+OUT00107,Library Feeder,2025-11-17 10:30,2025-11-17 10:56,Line fault
+OUT00108,Library Feeder,2025-11-29 23:10,2025-11-30 00:19,Line fault
+OUT00109,Library Feeder,2025-12-28 20:15,2025-12-28 21:55,Planned maintenance
+OUT00110,Library Feeder,2025-12-18 09:30,2025-12-18 10:26,Storm
+OUT00111,Library Feeder  ,2025-12-11 08:40,2025-12-11 09:43,Storm
+OUT00112,Museum Feeder,2025-01-04 08:35,2025-01-04 09:33,Transformer fault
+OUT00113,Museum Feeder,2025-01-26 23:45,2025-01-27 01:06,Cable damage
+OUT00114,Museum Feeder,2025-02-07 20:50,2025-02-07 21:16,Line fault
+OUT00115,Museum Feeder,2025-02-17 22:55,2025-02-18 00:35,Cable damage
+OUT00116,Museum-Feeder,22/02/2025 08:05,22/02/2025 08:48,Cable damage
+OUT00117,Museum Feeder,2025-03-12 01:05,2025-03-12 02:43,Line fault
+OUT00118,Museum Feeder,2025-03-09 00:45,2025-03-09 01:17,storm
+OUT00118,Museum Feeder,2025-03-09 00:45,2025-03-09 01:17,storm
+OUT00119,Museum Feeder,09/03/2025 01:50,09/03/2025 02:43,Storm
+OUT00120,Museum Feeder,2025-04-08 11:25,2025-04-08 12:58,Transformer fault
+OUT00121,Museum Feeder,2025-05-12 10:25,2025-05-12 11:32,Line fault
+OUT00122,Museum Feeder,2025-05-05 11:30,2025-05-05 12:29,Transformer fault
+OUT00123,Museum Feeder,2025-06-03 19:00,2025-06-03 19:57,Transformer fault
+OUT00124,Museum Feeder,2025-06-22 08:15,2025-06-22 09:59,Overload
+OUT00125,Museum Feeder,2025-07-16 12:00,2025-07-16 13:20,Planned maintenance
+OUT00126,Museum Feeder,2025-07-23 04:55,2025-07-23 06:24,Line fault
+OUT00127,Museum Fdr,2025-07-17 12:00,2025-07-17 13:07,Overload
+OUT00128,Museum Feeder,2025-07-10 21:15,,Overload
+OUT00129,Museum Feeder,2025-07-24 10:20,2025-07-24 10:37,Storm
+OUT00130,Museum Feeder,2025-07-30 08:40,2025-07-30 10:08,Transformer fault
+OUT00131,Museum Feeder,2025-07-31 17:45,2025-07-31 18:31,Planned maintenance
+OUT00132,Museum Feeder,2025-08-24 14:55,2025-08-24 17:07,Cable damage
+OUT00133,Museum Feeder,2025-08-12 14:15,2025-08-12 14:30,Line fault
+OUT00134,Museum Feeder,2025-08-07 08:55,2025-08-07 11:42,Line fault
+OUT00135,Museum Feeder,2025-08-16 04:25,2025-08-16 06:12,LINE FAULT
+OUT00136,Museum Feeder,24/09/2025 13:15,24/09/2025 13:46,Line fault
+OUT00137,Museum Feeder,2025-09-25 18:20,2025-09-25 19:53,Transformer fault
+OUT00138,Museum Feeder,2025-09-13 03:35,2025-09-13 04:05,Line fault
+OUT00139,Museum Feeder,2025-11-26 22:00,2025-11-26 22:37,Line fault
+OUT00140,Museum Feeder,2025-11-12 18:25,2025-11-12 19:40,Storm
+OUT00141,Museum Feeder,2025-11-13 11:20,2025-11-13 12:04,Transformer fault
+OUT00142,Museum Feeder,22/11/2025 18:50,22/11/2025 19:30,Transformer fault
+OUT00143,Museum Feeder,2025-12-25 09:15,2025-12-25 10:07,Cable damage
+OUT00144,Old Bazaar Feeder,2025-01-31 03:50,2025-01-31 06:28,Planned maintenance
+OUT00145,Old Bazaar Feeder,2025-01-16 22:35,2025-01-16 23:17,Transformer fault
+OUT00146,Old Bazaar Feeder,2025-02-18 03:35,2025-02-18 04:23,Planned maintenance
+OUT00147,Old Bazaar Feeder,2025-02-14 01:35,2025-02-14 03:07,Cable damage
+OUT00148,Old Bazaar Feeder  ,2025-03-05 11:10,2025-03-05 12:07,Transformer fault
+OUT00149,Old Bazaar Feeder,2025-03-23 08:00,2025-03-23 08:23,Storm
+OUT00150,Old Bazaar Feeder,2025-03-19 10:45,2025-03-19 12:57,Transformer fault
+OUT00151,Old Bazaar Feeder,2025-03-27 20:00,2025-03-27 20:52,Line fault 
+OUT00152,Old Bazaar Feeder,2025-03-26 22:20,2025-03-26 22:49,Line fault
+OUT00153,Old Bazaar Feeder,2025-03-06 19:40,2025-03-06 22:33,Transformer fault
+OUT00154,Old Bazaar Feeder,2025-04-27 05:00,2025-04-27 06:31,Transformer fault
+OUT00155,Old Bazaar Feeder,2025-05-26 14:15,2025-05-26 18:00,Line fault
+OUT00156,Old Bazaar Feeder,29/05/2025 07:20,29/05/2025 08:56,Planned maintenance
+OUT00157,Old Bazaar Feeder,2025-05-17 16:30,2025-05-17 18:08,Overload
+OUT00158,old bazaar feeder,2025-06-26 03:30,2025-06-26 04:56,Overload
+OUT00159,Old Bazaar Feeder,2025-07-25 11:10,2025-07-25 12:16,Overload
+OUT00160,OLD BAZAAR FEEDER,2025-07-12 03:05,2025-07-12 13:25,PLANNED MAINTENANCE
+OUT00161,Old Bazaar Feeder,2025-07-25 17:25,2025-07-25 21:36,Overload
+OUT00162,Old Bazaar Feeder,2025-07-03 09:20,2025-07-03 09:59,Overload
+OUT00163,Old Bazaar Feeder,2025-07-26 05:00,2025-07-26 08:16,Line fault
+OUT00164,Old Bazaar Feeder,2025-07-05 07:20,2025-07-05 11:39,Line fault
+OUT00165,Old Bazaar Feeder,2025-07-14 18:15,2025-07-14 19:41,Overload
+OUT00166,Old Bazaar Feeder,24/09/2025 05:40,24/09/2025 06:47,Storm
+OUT00167,Old Bazaar Feeder,2025-10-27 02:05,2025-10-27 02:35,Transformer fault
+OUT00167,Old Bazaar Feeder,2025-10-27 02:05,2025-10-27 02:35,Transformer fault
+OUT00168,Old Bazaar Feeder,2025-11-28 00:05,2025-11-28 02:47,Transformer fault
+OUT00169,Old Bazaar Feeder,2025-11-10 00:35,2025-11-10 01:59,Line fault
+OUT00170,Old Bazaar Feeder,29/11/2025 02:55,29/11/2025 03:25,Line fault
+OUT00171,Old Bazaar Feeder,2025-12-29 07:55,2025-12-29 09:45,Storm
+OUT00172,Old Bazaar Feeder,2025-12-26 15:35,2025-12-26 16:02,Cable damage
+OUT00173,City Park Feeder,2025-01-14 14:55,2025-01-14 15:23,Planned maintenance
+OUT00174,City Park Feeder,18/02/2025 12:25,18/02/2025 13:26,Overload
+OUT00175,City-Park-Feeder,2025-02-28 22:00,2025-02-28 23:40,Line fault
+OUT00176,City Park Feeder  ,2025-03-19 11:40,2025-03-19 12:23,Storm
+OUT00176,City Park Feeder  ,2025-03-19 11:40,2025-03-19 12:23,Storm
+OUT00177,City Park Feeder,2025-03-05 16:30,2025-03-05 17:21,Cable damage
+OUT00178,City Park Feeder,05/03/2025 07:55,05/03/2025 09:20,Line fault
+OUT00179,City Park Feeder,2025-03-05 10:00,2025-03-05 10:50,Transformer fault
+OUT00180,City Park Feeder,2025-04-07 13:05,2025-04-07 14:23,Planned maintenance
+OUT00181,City Park Feeder,2025-04-25 03:35,2025-04-25 04:19,Cable damage
+OUT00182,City Park Feeder,2025-05-16 01:05,2025-05-16 01:42,Transformer fault
+OUT00183,City Park Feeder,2025-05-29 00:40,2025-05-29 01:26,Line fault
+OUT00184,City Park Feeder,2025-05-12 12:30,2025-05-12 12:58,Storm
+OUT00185,City Park Feeder,2025-05-01 15:30,2025-05-01 16:04,Storm
+OUT00186,City Park Feeder,2025-06-02 16:35,2025-06-02 18:30,Overload
+OUT00187,City Park Feeder,2025-07-31 12:20,2025-07-31 16:54,Overload
+OUT00188,City Park Feeder,2025-07-06 00:40,2025-07-06 01:52,Line fault
+OUT00188,City Park Feeder,2025-07-06 00:40,2025-07-06 01:52,Line fault
+OUT00189,City Park Feeder,2025-07-28 03:45,2025-07-28 05:52,Storm
+OUT00190,City-Park-Feeder,2025-08-27 03:00,2025-08-27 03:38,Planned maintenance
+OUT00191,City Park Feeder,2025-08-18 00:35,2025-08-18 02:53,Overload
+OUT00192,City Park Feeder,2025-10-27 17:15,2025-10-27 19:40,Planned maintenance
+OUT00193,City Park Feeder,2025-10-09 13:15,2025-10-09 17:01,Line fault
+OUT00194,City Park Feeder,2025-10-14 21:50,2025-10-14 23:33,Transformer fault
+OUT00195,City Park Feeder,2025-10-08 00:45,2025-10-08 03:02,Planned maintenance
+OUT00196,City Park Feeder,2025-10-15 09:45,2025-10-15 15:45,Storm
+OUT00197,City Park Feeder,2025-11-11 07:10,2025-11-11 08:38,storm
+OUT00198,City Park Feeder,2025-11-15 10:25,2025-11-15 11:21,Storm
+OUT00198,City Park Feeder,2025-11-15 10:25,2025-11-15 11:21,Storm
+OUT00199,City Park Feeder,2025-11-04 16:10,2025-11-04 17:14,Storm
+OUT00200,City Park Feeder,2025-11-26 09:05,2025-11-26 10:05,storm
+OUT00201,City Park Feeder,2025-12-30 22:50,2025-12-31 01:51,Line fault
+OUT00202,Station Feeder,2025-01-31 21:10,2025-01-31 22:44,Planned maintenance
+OUT00203,Station Feeder,2025-01-16 18:45,2025-01-16 19:26,Planned maintenance
+OUT00204,Station Feeder,2025-01-04 07:10,2025-01-04 07:39,Planned maintenance
+OUT00205,Station Feeder,21/01/2025 16:15,21/01/2025 17:51,TRANSFORMER FAULT
+OUT00206,Station Feeder,2025-01-05 23:15,2025-01-05 23:50,Planned maintenance
+OUT00207,Station Feeder,2025-02-03 21:45,2025-02-03 22:20,Storm
+OUT00208,Station Feeder,2025-02-23 21:00,2025-02-23 21:49,Transformer fault
+OUT00209,Station Feeder,2025-02-25 23:30,2025-02-26 01:31,Cable damage
+OUT00210,Station Feeder,27/02/2025 20:20,28/02/2025 01:57,Planned maintenance
+OUT00211,Station Feeder,2025-05-18 15:20,2025-05-18 17:12,Storm
+OUT00212,Station Feeder,2025-05-04 21:45,2025-05-05 00:14,Overload
+OUT00213,Station Feeder,05/05/2025 20:35,06/05/2025 03:23,Planned maintenance
+OUT00214,Station Feeder,28/05/2025 09:55,28/05/2025 10:15,Planned maintenance
+OUT00215,Station Feeder,2025-06-12 11:25,2025-06-12 14:04,Cable damage
+OUT00216,Station Feeder  ,07/06/2025 16:25,07/06/2025 17:03,Line fault
+OUT00217,Station Feeder,2025-07-06 06:05,2025-07-06 08:27,Overload
+OUT00218,Station Feeder,2025-07-17 06:50,2025-07-17 09:37,Overload
+OUT00219,Station Feeder,2025-07-06 22:10,2025-07-06 22:56,Overload
+OUT00220,Station Feeder,2025-07-23 12:10,2025-07-23 12:44,Transformer fault
+OUT00221,Station Feeder,2025-07-15 06:25,2025-07-15 07:36,Overload
+OUT00222,Station Feeder,2025-07-13 12:10,2025-07-13 12:49,Storm
+OUT00223,station feeder,2025-07-07 07:50,2025-07-07 09:29,Overload
+OUT00224,Station Feeder,2025-08-03 19:35,2025-08-03 20:51,Line fault
+OUT00225,Station Feeder,2025-08-01 15:45,2025-08-01 16:27,Planned maintenance
+OUT00226,Station Feeder,2025-08-05 21:25,2025-08-05 22:16,Overload
+OUT00227,Station Feeder,2025-08-18 16:10,2025-08-18 17:36,Overload
+OUT00228,Station Feeder,2025-08-20 00:50,2025-08-20 01:52,Cable damage
+OUT00229,Station Feeder,2025-08-31 13:50,2025-08-31 14:06,Storm
+OUT00230,Station Feeder,2025-08-12 01:05,2025-08-12 03:47,Transformer fault
+OUT00231,Station Feeder,2025-08-28 20:15,2025-08-28 20:47,Transformer fault
+OUT00232,Station Feeder,2025-09-29 17:45,2025-09-29 18:52,Overload
+OUT00233,Station Feeder,10/09/2025 19:10,10/09/2025 19:34,Planned maintenance 
+OUT00234,Station Feeder,2025-09-19 21:35,2025-09-19 23:29,Line fault
+OUT00235,Station Feeder,2025-10-12 22:40,2025-10-13 00:45,Storm
+OUT00236,Station Feeder,2025-10-27 09:00,2025-10-27 10:02,cable damage
+OUT00237,Station Feeder  ,2025-10-02 13:10,2025-10-02 13:56,Overload
+OUT00238,Station Feeder,2025-11-22 13:15,2025-11-22 16:28,Storm
+OUT00239,Station Feeder,2025-11-06 12:25,2025-11-06 14:11,Planned maintenance
+OUT00240,Station Feeder,2025-12-23 12:55,2025-12-23 13:23,Cable damage
+OUT00241,Station Feeder,2025-12-27 07:40,2025-12-27 08:25,Transformer fault
+OUT00242,Station Feeder,2025-12-30 01:50,2025-12-30 04:21,Overload
+OUT00243,Station Feeder,2025-12-26 15:20,2025-12-26 17:12,Line fault
+OUT00244,Court Road Feeder,2025-01-12 10:50,2025-01-12 12:49,Line fault
+OUT00245,Court Road Feeder,02/01/2025 22:25,02/01/2025 22:54,Planned maintenance
+OUT00246,Court Road Feeder,2025-01-31 17:50,2025-01-31 18:34,Line fault
+OUT00247,Court Road Fdr,2025-02-10 19:45,2025-02-10 20:06,Cable damage
+OUT00248,Court Road Feeder,2025-02-04 21:40,2025-02-04 22:10,Line fault
+OUT00249,Court Road Feeder,2025-03-14 13:15,2025-03-14 14:26,Cable damage
+OUT00250,Court Road Feeder,2025-03-30 11:15,2025-03-30 12:22,Storm
+OUT00251,Court Road,2025-04-16 16:10,2025-04-16 19:49,Line fault
+OUT00252,Court Road Feeder,2025-04-28 19:55,2025-04-28 20:18,TRANSFORMER FAULT
+OUT00253,Court Road Feeder,2025-04-05 17:00,2025-04-05 18:38,Line fault
+OUT00254,Court Road Feeder,2025-04-21 04:10,2025-04-21 05:09,Cable damage
+OUT00255,Court Road Feeder,05/04/2025 10:05,05/04/2025 11:25,Transformer fault
+OUT00256,Court Road Feeder,2025-05-17 05:15,2025-05-17 05:40,Transformer fault
+OUT00257,Court Road Feeder,2025-05-31 09:00,2025-05-31 11:11,Transformer fault
+OUT00258,Court Road Feeder,2025-05-15 19:00,2025-05-15 19:59,Transformer fault
+OUT00259,Court Road Feeder,2025-06-10 00:25,2025-06-10 01:22,Line fault
+OUT00260,Court Road Feeder,2025-06-24 21:00,2025-06-25 06:44,Transformer fault
+OUT00261,Court Road Feeder,2025-06-03 19:40,2025-06-03 20:47,Cable damage
+OUT00262,Court Road Feeder,2025-06-12 03:00,2025-06-12 04:59,Overload
+OUT00263,Heritage Feeder,2025-07-27 02:40,2025-07-27 03:45,Line fault
+OUT00264,Heritage Feeder,2025-07-19 19:25,2025-07-19 20:26,Planned maintenance
+OUT00265,Heritage Feeder,2025-07-23 11:05,2025-07-23 15:25,Cable damage
+OUT00266,Heritage Feeder,2025-08-24 11:40,,Planned maintenance
+OUT00267,Heritage Feeder,2025-08-21 23:20,2025-08-22 00:15,Cable damage
+OUT00268,Heritage Feeder,2025-08-28 14:55,2025-08-28 15:16,Transformer fault 
+OUT00269,Heritage Feeder,2025-08-24 19:15,2025-08-24 20:00,Planned maintenance
+OUT00269,Heritage Feeder,2025-08-24 19:15,2025-08-24 20:00,Planned maintenance
+OUT00270,Heritage Feeder,2025-08-30 10:05,2025-08-30 11:15,Cable damage
+OUT00271,Heritage-Feeder,2025-09-14 04:35,2025-09-14 06:25,Storm
+OUT00272,Heritage Feeder,2025-09-25 22:55,2025-09-25 23:20,Line fault
+OUT00273,Heritage Feeder,2025-10-28 11:55,2025-10-28 12:25,Planned maintenance
+OUT00274,Heritage Feeder,2025-10-04 10:10,2025-10-04 11:09,Cable damage
+OUT00275,Heritage Feeder,2025-10-25 00:15,2025-10-25 01:34,Storm
+OUT00276,Heritage Feeder,2025-11-28 20:05,2025-11-28 20:49,Line fault
+OUT00277,Heritage Feeder,2025-11-24 13:35,2025-11-24 14:42,Transformer fault
+OUT00278,Heritage Feeder,2025-11-28 21:55,2025-11-28 22:39,Line fault
+OUT00279,Heritage Feeder,2025-12-06 18:00,2025-12-06 18:41,Cable damage
+OUT00280,Heritage Feeder,2025-12-03 18:15,2025-12-03 19:07,Line fault
+OUT00281,Fountain Feeder,2025-01-26 13:15,2025-01-26 14:28,Transformer fault
+OUT00282,Fountain Feeder,2025-01-31 17:10,2025-01-31 18:38,Storm
+OUT00283,Fountain Feeder,2025-01-15 02:10,2025-01-15 02:41,Planned maintenance
+OUT00284,Fountain Feeder,2025-01-02 03:20,2025-01-02 03:44,Transformer fault
+OUT00285,Fountain Feeder,2025-02-05 11:10,2025-02-05 12:09,Transformer fault
+OUT00286,Fountain,2025-02-27 14:05,2025-02-27 18:31,Planned maintenance
+OUT00287,Fountain Feeder,2025-03-09 13:05,2025-03-09 16:11,Storm
+OUT00288,Fountain Feeder,2025-03-04 03:30,2025-03-04 06:19,Line fault
+OUT00289,Fountain Feeder,2025-03-28 15:10,2025-03-28 17:10,Transformer fault
+OUT00290,Fountain Feeder,2025-03-21 03:25,2025-03-21 04:37,Storm
+OUT00291,Fountain Feeder,2025-04-06 06:25,2025-04-06 07:53,Planned maintenance
+OUT00292,Fountain Feeder,2025-04-11 23:25,2025-04-12 00:08,Line fault
+OUT00293,Fountain Feeder,2025-05-08 13:05,2025-05-08 14:53,Cable damage
+OUT00294,Fountain Feeder,23/05/2025 16:25,23/05/2025 18:09,Storm
+OUT00295,Fountain Feeder,25/05/2025 21:55,25/05/2025 22:42,Transformer fault
+OUT00296,Fountain Feeder,2025-05-13 17:15,2025-05-13 17:55,Planned maintenance
+OUT00297,Fountain Feeder,2025-06-08 02:45,2025-06-08 04:10,Overload
+OUT00298,Fountain Feeder,2025-06-30 08:25,2025-06-30 08:53,Overload
+OUT00299,Fountain Feeder,2025-06-20 14:40,2025-06-20 17:47,Storm
+OUT00299,Fountain Feeder,2025-06-20 14:40,2025-06-20 17:47,Storm
+OUT00300,Fountain Feeder,2025-06-18 17:05,2025-06-18 17:19,Planned maintenance
+OUT00301,Fountain Feeder,2025-07-08 19:40,2025-07-08 20:19,Line fault
+OUT00302,Fountain Feeder,2025-07-14 00:30,2025-07-14 01:02,Planned maintenance
+OUT00303,Fountain Feeder,2025-07-26 20:20,2025-07-26 21:37,Transformer fault
+OUT00304,fountain feeder,25/07/2025 09:25,25/07/2025 10:33,Planned maintenance
+OUT00305,Fountain Feeder,2025-08-22 10:35,2025-08-22 11:48,Line fault
+OUT00306,Fountain Feeder,2025-08-30 07:10,2025-08-30 08:40,Planned maintenance
+OUT00307,Fountain Feeder,22/08/2025 11:00,22/08/2025 13:59,Transformer fault
+OUT00308,Fountain Feeder,2025-08-08 04:35,2025-08-08 05:29,Planned maintenance
+OUT00309,Fountain Feeder,2025-09-06 07:10,2025-09-06 08:33,Line fault
+OUT00310,Fountain Feeder,2025-09-19 17:20,2025-09-19 21:04,Transformer fault
+OUT00311,Fountain Feeder,2025-09-18 11:15,2025-09-18 12:37,Line fault
+OUT00312,Fountain Feeder,2025-09-13 04:00,2025-09-13 04:48,Line fault
+OUT00313,Fountain Feeder,2025-10-14 17:05,2025-10-14 18:03,Cable damage
+OUT00314,Fountain Feeder,2025-11-04 15:20,2025-11-04 16:27,Storm
+OUT00315,Fountain Feeder,2025-11-12 13:20,2025-11-12 14:13,Planned maintenance
+OUT00316,Fountain Feeder,2025-11-29 04:40,2025-11-29 05:59,Line fault
+OUT00317,Fountain Feeder,24/12/2025 05:20,24/12/2025 06:41,Transformer fault
+OUT00318,Fountain Feeder,2025-12-27 07:36,2025-12-27 05:50,Transformer fault
+OUT00319,Fountain Feeder,2025-12-18 09:50,2025-12-18 10:39,Line fault
+OUT00319,Fountain Feeder,2025-12-18 09:50,2025-12-18 10:39,Line fault
+OUT00320,Stadium Feeder,2025-01-22 08:30,2025-01-22 09:30,Storm
+OUT00321,Stadium Feeder,2025-02-25 15:50,2025-02-25 16:59,Cable damage
+OUT00322,Stadium Feeder,2025-04-28 18:25,2025-04-28 19:07,Storm
+OUT00323,Stadium Feeder,2025-04-20 21:55,2025-04-20 22:55,Planned maintenance
+OUT00324,Stadium Feeder,2025-05-28 20:55,2025-05-28 22:20,Line fault
+OUT00325,Stadium Feeder,2025-05-04 02:25,2025-05-04 03:40,Overload
+OUT00326,Stadium Feeder,2025-06-06 11:10,2025-06-06 15:52,Storm
+OUT00327,Stadium Feeder,2025-06-10 10:15,2025-06-10 10:36,Planned maintenance
+OUT00328,Stadium,2025-07-31 13:25,2025-07-31 14:18,Transformer fault
+OUT00329,Stadium Feeder,2025-07-27 21:15,2025-07-27 22:16,Line fault
+OUT00329,Stadium Feeder,2025-07-27 21:15,2025-07-27 22:16,Line fault
+OUT00330,Stadium Feeder,2025-07-03 04:20,2025-07-03 07:56,Overload
+OUT00331,Stadium Feeder,2025-07-20 14:55,2025-07-20 16:29,Transformer fault
+OUT00332,Stadium Feeder,2025-07-26 04:05,2025-07-26 05:03,Transformer fault
+OUT00333,Stadium Feeder,08/07/2025 08:00,08/07/2025 10:22,Transformer fault
+OUT00333,Stadium Feeder,08/07/2025 08:00,08/07/2025 10:22,Transformer fault
+OUT00334,Stadium Feeder,2025-07-13 13:50,2025-07-13 15:11,Transformer fault
+OUT00335,Stadium Feeder,2025-07-04 17:35,2025-07-04 19:01,Overload
+OUT00336,Stadium,10/07/2025 07:45,10/07/2025 09:11,Cable damage
+OUT00337,Stadium Feeder,2025-07-08 11:50,2025-07-08 12:26,Planned maintenance
+OUT00338,Stadium Feeder,2025-09-28 23:50,2025-09-29 00:14,Cable damage
+OUT00339,Stadium Feeder,2025-09-05 23:55,2025-09-06 00:21,Cable damage
+OUT00340,Stadium Feeder,2025-09-12 19:35,2025-09-12 20:04,Transformer fault
+OUT00341,Stadium Feeder,2025-09-03 14:00,2025-09-03 14:58,Line fault
+OUT00342,Stadium Feeder,2025-09-07 17:10,2025-09-07 22:21,Overload
+OUT00343,Stadium Feeder,2025-10-30 00:10,2025-10-30 02:29,Planned maintenance
+OUT00344,Stadium Feeder,2025-11-23 07:05,2025-11-23 09:56,Transformer fault
+OUT00345,Stadium Feeder,2025-11-23 03:10,2025-11-23 03:32,Transformer fault
+OUT00346,Stadium Feeder,2025-11-10 13:40,2025-11-10 14:28,Cable damage
+OUT00347,Stadium Feeder,2025-12-26 09:10,2025-12-26 09:45,Cable damage
+OUT00348,Stadium Feeder,2025-12-15 05:00,2025-12-15 06:17,Line fault
+OUT00349,Garden Feeder,05/01/2025 20:30,05/01/2025 20:54,TRANSFORMER FAULT
+OUT00349,Garden Feeder,05/01/2025 20:30,05/01/2025 20:54,TRANSFORMER FAULT
+OUT00350,Garden Feeder,2025-01-11 11:20,2025-01-11 12:49,Line fault
+OUT00351,Garden Feeder,2025-01-25 15:35,2025-01-25 16:29,Storm
+OUT00352,Garden Feeder,2025-01-09 21:45,2025-01-09 22:58,Transformer fault
+OUT00353,Garden Feeder,2025-02-08 09:55,2025-02-08 11:47,Line fault
+OUT00354,Garden Feeder,05/02/2025 11:35,05/02/2025 12:50,planned maintenance
+OUT00355,Garden Feeder,2025-02-23 15:55,2025-02-23 17:06,Storm
+OUT00356,Garden Feeder,2025-03-27 08:35,2025-03-27 08:55,Transformer fault
+OUT00357,Garden Feeder,2025-03-13 04:35,2025-03-13 07:56,Transformer fault
+OUT00358,Garden Feeder,2025-03-31 08:40,2025-03-31 09:02,Cable damage
+OUT00359,Garden Feeder,2025-04-21 23:00,2025-04-21 23:44,Transformer fault
+OUT00360,Garden Feeder,2025-05-09 20:20,2025-05-09 21:18,Cable damage
+OUT00361,Garden Feeder,2025-05-18 11:45,2025-05-18 15:51,Storm
+OUT00362,Garden Feeder,2025-05-21 22:35,2025-05-21 23:30,Storm
+OUT00363,Garden Feeder,2025-05-01 04:45,2025-05-01 05:17,Overload
+OUT00364,Garden Feeder,2025-05-11 14:35,2025-05-11 15:56,Overload
+OUT00365,Garden Feeder,2025-05-18 08:00,2025-05-18 09:58,Transformer fault
+OUT00366,Garden,2025-05-21 03:45,2025-05-21 04:09,Transformer fault
+OUT00367,Garden Feeder,2025-06-27 14:45,2025-06-27 15:53,Overload
+OUT00368,Garden Feeder,2025-06-13 13:30,2025-06-14 03:30,Overload
+OUT00369,Garden Feeder,2025-06-11 14:05,2025-06-11 16:10,Overload
+OUT00370,Garden Feeder,2025-06-28 18:40,2025-06-28 20:18,Planned maintenance
+OUT00370,Garden Feeder,2025-06-28 18:40,2025-06-28 20:18,Planned maintenance
+OUT00371,Garden Feeder,2025-06-10 19:15,2025-06-10 20:02,Transformer fault
+OUT00372,Garden Feeder,2025-06-04 09:05,2025-06-04 10:26,Overload
+OUT00373,Garden Feeder,2025-07-10 12:50,2025-07-10 14:03,Overload
+OUT00374,Garden Feeder,2025-07-02 01:10,2025-07-02 03:50,Overload
+OUT00375,Garden Feeder  ,23/07/2025 13:50,23/07/2025 16:19,Transformer fault
+OUT00376,Garden Feeder,2025-07-19 20:25,2025-07-20 00:51,Overload
+OUT00377,Garden Feeder,08/07/2025 00:45,08/07/2025 01:55,Overload
+OUT00378,Garden Feeder,2025-08-03 13:50,2025-08-03 15:09,Line fault
+OUT00379,Garden Feeder,2025-08-25 18:20,2025-08-25 19:34,LINE FAULT
+OUT00380,Garden Feeder,2025-09-09 20:05,2025-09-09 21:25,Planned maintenance
+OUT00381,Garden Feeder,2025-09-07 00:50,2025-09-07 01:36,Storm
+OUT00382,Garden Feeder,2025-09-05 20:15,2025-09-06 01:58,Overload
+OUT00383,Garden Feeder,2025-10-07 20:10,2025-10-07 20:41,Line fault
+OUT00384,Garden Fdr,2025-10-15 05:00,2025-10-15 06:23,Storm
+OUT00385,Garden Feeder,2025-10-09 14:30,2025-10-09 16:51,Planned maintenance
+OUT00386,Garden Feeder,2025-11-28 11:50,2025-11-28 12:31,Transformer fault 
+OUT00387,Garden-Feeder,2025-11-27 02:35,2025-11-27 03:10,Transformer fault
+OUT00388,Garden Feeder,2025-12-01 05:55,2025-12-01 06:55,Planned maintenance
+OUT00389,Garden Feeder,2025-12-13 13:00,2025-12-13 14:08,Line fault
+OUT00390,Garden Feeder,2025-12-23 04:35,2025-12-23 06:05,Line fault
+OUT00391,Foundry Feeder,2025-02-14 20:30,2025-02-14 21:51,Planned maintenance
+OUT00392,Foundry Feeder,2025-02-10 14:10,2025-02-10 15:33,Storm
+OUT00393,Foundry Feeder,2025-02-22 13:45,2025-02-22 15:09,transformer fault
+OUT00394,Foundry Feeder,06/02/2025 10:20,06/02/2025 11:27,Transformer fault
+OUT00395,Foundry Feeder,2025-03-21 01:30,2025-03-21 03:22,Cable damage
+OUT00396,Foundry Feeder,2025-03-10 21:20,2025-03-10 22:17,Planned maintenance
+OUT00397,Foundry Feeder,2025-04-15 23:05,2025-04-16 00:27,Planned maintenance
+OUT00398,Foundry Feeder,2025-04-25 09:30,2025-04-25 11:11,Cable damage
+OUT00399,Foundry Feeder,2025-04-13 08:55,2025-04-13 09:57,Line fault
+OUT00400,Foundry Feeder,2025-04-03 22:05,2025-04-03 22:54,Cable damage
+OUT00401,Foundry Feeder,2025-04-10 09:30,2025-04-10 11:01,Transformer fault
+OUT00402,Foundry Feeder,2025-05-24 13:10,2025-05-24 14:22,Planned maintenance
+OUT00403,Foundry Feeder,2025-05-18 01:35,2025-05-18 03:38,Storm
+OUT00403,Foundry Feeder,2025-05-18 01:35,2025-05-18 03:38,Storm
+OUT00404,Foundry Feeder,2025-06-19 11:15,2025-06-19 13:03,Transformer fault
+OUT00405,Foundry Feeder,2025-06-17 17:40,2025-06-17 18:29,Planned maintenance
+OUT00406,Foundry Feeder,2025-06-16 17:20,2025-06-16 17:58,Cable damage
+OUT00407,Foundry Feeder,2025-07-16 10:50,2025-07-16 14:50,Planned maintenance
+OUT00408,Foundry Feeder,03/08/2025 04:40,03/08/2025 06:02,PLANNED MAINTENANCE
+OUT00409,Foundry Feeder,2025-08-25 10:40,2025-08-25 12:04,Planned maintenance
+OUT00410,Foundry Feeder,2025-08-16 20:00,2025-08-16 22:17,Cable damage
+OUT00411,Foundry Feeder,2025-08-06 02:20,2025-08-06 02:54,Cable damage
+OUT00412,Foundry Feeder,2025-12-24 12:00,2025-12-24 12:56,Cable damage
+OUT00413,Foundry Fdr,2025-12-22 03:40,2025-12-22 04:25,Line fault
+OUT00414,Foundry Feeder,2025-12-03 15:10,2025-12-03 15:39,Line fault
+OUT00415,Foundry Feeder,2025-12-08 21:55,2025-12-08 23:33,Cable damage
+OUT00416,Textile Feeder,2025-01-16 12:30,2025-01-16 13:50,STORM
+OUT00417,Textile Feeder,11/01/2025 07:15,11/01/2025 07:46,Planned maintenance
+OUT00418,Textile Feeder,2025-01-07 06:25,2025-01-07 08:53,Overload
+OUT00419,Textile Feeder,23/01/2025 03:20,23/01/2025 03:42,Cable damage
+OUT00420,Textile Feeder,2025-02-24 01:50,2025-02-24 02:52,Cable damage
+OUT00421,Textile Feeder,2025-02-27 01:05,2025-02-27 03:00,Line fault
+OUT00422,Textile Feeder,2025-03-28 03:40,2025-03-28 06:43,Transformer fault
+OUT00423,Textile Feeder,2025-04-12 20:40,2025-04-12 21:07,Planned maintenance
+OUT00424,Textile Feeder,2025-04-13 18:00,2025-04-13 19:38,Line fault
+OUT00425,Textile Feeder,2025-04-26 04:00,2025-04-26 07:07,Overload
+OUT00426,Textile Feeder,2025-05-24 03:25,2025-05-24 06:55,Cable damage
+OUT00427,Textile Feeder,2025-06-27 22:30,2025-06-27 23:23,Line fault
+OUT00428,Textile Feeder,2025-07-20 01:00,2025-07-20 01:30,Planned maintenance
+OUT00428,Textile Feeder,2025-07-20 01:00,2025-07-20 01:30,Planned maintenance
+OUT00429,Textile Feeder,2025-07-16 05:35,2025-07-16 08:38,Overload
+OUT00430,Textile Feeder,2025-07-04 12:50,,Transformer fault
+OUT00431,Textile Feeder,27/07/2025 23:25,28/07/2025 00:35,Transformer fault
+OUT00432,Textile Feeder,2025-07-03 17:05,2025-07-03 17:46,Cable damage
+OUT00433,Textile Feeder,2025-07-03 14:30,2025-07-03 16:22,Cable damage
+OUT00434,Textile Feeder,2025-08-09 02:45,2025-08-09 03:25,Line fault
+OUT00435,Textile Feeder,2025-08-13 00:00,2025-08-13 01:11,Transformer fault
+OUT00436,Textile Feeder,2025-08-23 03:15,2025-08-23 04:43,Transformer fault
+OUT00437,Textile Feeder,28/08/2025 23:20,29/08/2025 00:33,Overload
+OUT00438,Textile Feeder,2025-08-20 16:40,2025-08-20 18:20,Overload
+OUT00439,Textile Feeder,2025-09-05 06:10,,Overload
+OUT00440,Textile Feeder,2025-10-14 16:30,2025-10-14 21:01,Storm
+OUT00441,Textile Feeder,2025-10-04 05:25,2025-10-04 06:25,Planned maintenance
+OUT00442,Textile Feeder,07/10/2025 21:55,07/10/2025 22:53,Storm
+OUT00443,Textile Feeder,2025-12-11 15:50,2025-12-11 16:28,Planned maintenance
+OUT00444,Textile Feeder,2025-12-21 21:50,2025-12-21 22:17,Storm
+OUT00445,Cement Feeder,2025-01-27 15:45,2025-01-27 16:51,Storm
+OUT00446,Cement Feeder,2025-01-04 03:05,2025-01-04 03:31,Line fault
+OUT00447,Cement Feeder,2025-01-02 19:25,2025-01-02 20:35,Cable damage
+OUT00448,Cement Feeder,2025-01-13 19:50,2025-01-13 21:17,Line fault
+OUT00449,Cement Feeder,2025-01-12 22:45,2025-01-12 23:57,Planned maintenance
+OUT00450,Cement Feeder,2025-02-11 02:50,2025-02-11 05:28,Planned maintenance
+OUT00451,Cement Feeder,2025-02-15 08:25,2025-02-15 09:49,Transformer fault
+OUT00452,Cement Feeder,02/02/2025 18:50,02/02/2025 20:31,Line fault
+OUT00453,Cement Feeder,2025-02-09 04:55,2025-02-09 05:57,Transformer fault
+OUT00454,Cement Feeder,2025-03-01 15:35,2025-03-01 16:02,Transformer fault
+OUT00455,Cement Feeder,2025-04-17 22:50,2025-04-18 00:57,cable damage
+OUT00456,Cement Feeder,2025-04-11 00:25,2025-04-11 02:15,Line fault
+OUT00457,Cement Feeder,2025-04-13 09:40,2025-04-13 10:14,Cable damage
+OUT00457,Cement Feeder,2025-04-13 09:40,2025-04-13 10:14,Cable damage
+OUT00458,Cement Feeder,2025-04-20 07:10,2025-04-20 08:52,line fault
+OUT00459,Cement Feeder,2025-05-01 18:30,2025-05-01 19:53,Transformer fault
+OUT00460,Cement Feeder,25/05/2025 21:45,26/05/2025 00:48,Transformer fault
+OUT00461,Cement Feeder,2025-06-28 14:40,2025-06-28 15:45,Planned maintenance
+OUT00462,Cement Feeder,2025-06-27 22:30,2025-06-28 00:04,Planned maintenance
+OUT00463,Cement Feeder,2025-07-24 23:50,2025-07-25 00:10,Transformer fault
+OUT00464,Cement Feeder,2025-07-06 12:00,2025-07-06 12:43,Storm
+OUT00465,Cement Feeder,2025-07-07 14:10,2025-07-07 14:37,Transformer fault
+OUT00466,Cement,2025-07-25 11:30,2025-07-25 12:07,Transformer fault
+OUT00467,Cement Feeder,2025-07-09 18:10,2025-07-09 21:58,Transformer fault
+OUT00468,Cement Feeder,2025-08-09 06:55,2025-08-09 08:18,Planned maintenance
+OUT00469,Cement Feeder,2025-09-20 05:45,2025-09-20 07:23,cable damage
+OUT00470,Cement Feeder,2025-09-18 12:45,2025-09-18 13:03,Planned maintenance
+OUT00471,Cement Feeder,2025-09-18 12:55,2025-09-18 13:41,Planned maintenance
+OUT00472,Cement Feeder,2025-09-06 15:45,2025-09-06 17:23,Line fault
+OUT00473,Cement Feeder,2025-10-06 23:35,2025-10-07 00:43,Cable damage
+OUT00474,Cement Feeder,02/10/2025 11:35,02/10/2025 11:46,Cable damage
+OUT00475,Cement Feeder,2025-11-18 06:30,2025-11-18 08:46,Line fault
+OUT00476,Cement Feeder,2025-11-25 04:00,,Cable damage
+OUT00477,Cement Feeder,2025-11-05 14:35,2025-11-05 15:21,Planned maintenance
+OUT00478,Cement Feeder,2025-11-29 09:55,2025-11-29 11:02,Planned maintenance
+OUT00479,Cement Feeder,2025-12-02 07:10,2025-12-02 08:22,Storm
+OUT00480,Cement Feeder,2025-12-06 02:45,2025-12-06 03:35,Line fault
+OUT00481,Cement Feeder,2025-12-22 11:45,2025-12-22 12:26,Planned maintenance
+OUT00482,Warehouse Feeder,2025-01-20 08:15,2025-01-20 09:59,Planned maintenance
+OUT00483,Warehouse Feeder,2025-01-03 09:20,2025-01-03 10:05,Transformer fault
+OUT00484,Warehouse Feeder,2025-02-09 01:55,2025-02-09 04:30,Line fault
+OUT00485,Warehouse Feeder,2025-03-23 19:05,2025-03-23 20:30,Transformer fault
+OUT00486,Warehouse Feeder,2025-03-08 11:15,2025-03-08 14:01,Planned maintenance
+OUT00487,Warehouse Feeder,05/04/2025 15:20,05/04/2025 16:08,Transformer fault
+OUT00488,Warehouse Feeder,2025-04-22 11:55,2025-04-22 14:15,Cable damage
+OUT00489,Warehouse Feeder,2025-04-23 02:00,2025-04-23 03:00,Storm
+OUT00490,Warehouse Feeder,2025-05-06 07:15,2025-05-06 09:36,Overload
+OUT00491,Warehouse Feeder,2025-05-28 23:05,2025-05-29 02:33,Line fault
+OUT00492,Warehouse-Feeder,2025-05-21 21:45,2025-05-21 22:48,Transformer fault
+OUT00493,Warehouse Feeder,2025-06-12 13:40,2025-06-12 14:16,Overload
+OUT00494,Warehouse Feeder,2025-06-27 06:15,2025-06-27 06:38,Storm
+OUT00495,Warehouse Feeder,2025-07-20 03:35,2025-07-20 04:16,Overload
+OUT00496,Warehouse Feeder,2025-07-27 05:40,2025-07-27 13:19,Overload
+OUT00497,Warehouse Feeder,2025-08-07 14:50,2025-08-07 17:31,Overload
+OUT00498,Warehouse Feeder,2025-08-07 18:40,2025-08-07 19:41,Line fault
+OUT00499,Warehouse Feeder,2025-09-07 21:10,2025-09-07 21:35,Overload
+OUT00500,Warehouse Feeder,2025-09-05 20:45,,line fault
+OUT00501,Warehouse Feeder,2025-09-18 01:15,2025-09-18 03:53,Planned maintenance
+OUT00502,Warehouse Feeder,2025-09-09 11:00,2025-09-09 13:08,Overload
+OUT00503,WAREHOUSE FEEDER,2025-09-13 10:20,2025-09-13 10:46,Storm
+OUT00504,Warehouse Feeder,2025-09-23 06:00,2025-09-23 06:24,Line fault
+OUT00505,Warehouse Feeder,2025-10-17 01:20,2025-10-17 02:15,Planned maintenance
+OUT00506,Warehouse Feeder,2025-10-29 11:50,2025-10-29 12:04,Cable damage
+OUT00507,Warehouse Feeder,2025-10-18 08:50,2025-10-18 11:11,Transformer fault
+OUT00508,Warehouse Feeder,2025-10-10 08:25,2025-10-10 09:14,Line fault
+OUT00509,Warehouse Feeder  ,2025-10-23 14:15,2025-10-23 15:55,Storm
+OUT00510,Warehouse Feeder,2025-10-05 02:40,2025-10-05 05:22,Overload
+OUT00511,Warehouse Feeder,2025-10-03 19:25,2025-10-03 20:55,Cable damage
+OUT00512,Warehouse Feeder,2025-10-04 15:20,2025-10-04 16:08,Transformer fault
+OUT00513,Warehouse Feeder,2025-11-11 10:55,2025-11-11 14:09,LINE FAULT
+OUT00514,Warehouse Feeder,2025-12-19 10:00,2025-12-19 11:28,Line fault
+OUT00515,Warehouse Feeder,2025-12-11 00:10,2025-12-11 00:41,Storm
+OUT00516,Warehouse Feeder,2025-12-24 02:20,2025-12-24 03:10,Transformer fault
+OUT00517,Dry Port Feeder,2025-01-02 12:35,2025-01-02 13:55,Transformer fault
+OUT00518,Dry Port Feeder,2025-01-11 11:20,2025-01-11 13:27,Planned maintenance
+OUT00519,Dry Port Feeder,2025-02-17 11:50,2025-02-17 12:54,Storm
+OUT00520,Dry Port,2025-03-09 17:10,2025-03-09 17:58,Line fault
+OUT00521,Dry Port Feeder,01/03/2025 12:35,01/03/2025 13:02,Cable damage
+OUT00522,Dry Port Feeder,2025-03-16 21:35,2025-03-16 22:39,Storm
+OUT00522,Dry Port Feeder,2025-03-16 21:35,2025-03-16 22:39,Storm
+OUT00523,Dry Port Feeder,2025-04-03 23:05,2025-04-04 00:31,Line fault
+OUT00524,Dry Port Feeder,2025-04-19 07:00,2025-04-19 07:43,Line fault
+OUT00525,Dry Port Feeder,2025-04-22 21:25,2025-04-22 22:06,Line fault
+OUT00526,Dry Port Feeder,2025-04-09 14:35,2025-04-09 15:07,Line fault
+OUT00527,Dry Port Feeder,2025-04-08 15:00,2025-04-08 16:09,Transformer fault
+OUT00528,Dry Port Feeder,2025-05-22 10:50,2025-05-22 14:42,Overload
+OUT00529,Dry Port Feeder,15/05/2025 03:25,15/05/2025 06:35,Overload
+OUT00530,Dry Port Feeder,04/05/2025 05:10,04/05/2025 09:06,Planned maintenance
+OUT00531,Dry Port Feeder,2025-05-03 05:25,2025-05-03 06:14,Planned maintenance
+OUT00532,Dry Port Feeder,2025-05-25 06:05,2025-05-25 10:32,Overload
+OUT00533,Dry Port Feeder,2025-05-15 07:30,2025-05-15 09:11,Storm
+OUT00534,Dry Port Feeder,2025-05-24 11:15,2025-05-24 09:00,Line fault
+OUT00535,Dry Port Feeder,2025-05-02 22:50,2025-05-03 00:39,Overload
+OUT00536,Dry Port Feeder,2025-05-04 21:55,2025-05-04 23:39,Overload
+OUT00537,Dry Port Feeder,20/05/2025 14:05,20/05/2025 15:52,Overload
+OUT00538,Dry Port,2025-06-26 20:25,2025-06-26 21:24,Transformer fault
+OUT00539,Dry Port Feeder,2025-06-16 05:52,2025-06-16 05:10,Transformer fault
+OUT00539,Dry Port Feeder,2025-06-16 05:52,2025-06-16 05:10,Transformer fault
+OUT00540,Dry Port Feeder,2025-06-20 12:50,2025-06-20 15:48,Overload
+OUT00541,Dry Port Feeder,2025-06-22 07:20,2025-06-22 08:07,Overload
+OUT00542,Dry Port Feeder,2025-06-20 06:05,2025-06-20 08:06,Overload
+OUT00543,Dry Port Feeder,2025-06-28 20:35,2025-06-28 21:42,Line fault
+OUT00544,Dry Port Feeder,2025-06-16 23:30,2025-06-17 00:22,Overload
+OUT00545,Dry Port Feeder,2025-07-13 17:00,2025-07-13 19:42,Overload
+OUT00546,Dry Port Feeder,2025-07-27 10:20,2025-07-27 13:46,Cable damage
+OUT00547,Dry Port Feeder,2025-07-06 19:00,2025-07-06 22:35,Overload
+OUT00548,Dry Port Feeder,2025-07-27 19:40,2025-07-27 20:40,Cable damage
+OUT00549,Dry Port Feeder,2025-07-02 05:20,2025-07-02 08:05,Overload
+OUT00550,Dry Port Feeder,2025-07-22 22:20,2025-07-23 01:13,Overload
+OUT00551,Dry Port Feeder,07/07/2025 02:15,07/07/2025 03:49,Overload
+OUT00552,Dry Port Feeder,2025-07-28 09:15,2025-07-28 09:59,Overload
+OUT00553,Dry Port Feeder,2025-07-13 02:40,2025-07-13 05:26,Planned maintenance
+OUT00554,Dry Port Feeder,2025-07-17 11:05,2025-07-17 12:17,Overload
+OUT00555,Dry Port Feeder,2025-07-18 13:45,2025-07-18 15:55,Overload
+OUT00556,Dry Port Feeder,19/07/2025 20:10,19/07/2025 23:48,Overload
+OUT00557,Dry Port Feeder,2025-07-04 17:15,2025-07-04 18:44,Overload
+OUT00558,Dry Port Feeder,2025-07-17 19:10,2025-07-17 21:27,Overload
+OUT00559,Dry Port Feeder,2025-08-10 15:15,2025-08-10 16:07,Overload
+OUT00560,Dry-Port-Feeder,2025-08-16 16:05,2025-08-16 17:04,Transformer fault
+OUT00561,Dry Port Feeder,2025-08-25 19:05,2025-08-25 21:39,Cable damage
+OUT00562,Dry Port Feeder,2025-08-08 16:35,2025-08-08 18:12,Planned maintenance
+OUT00563,Dry Port Feeder,2025-08-29 12:35,2025-08-29 12:57,Storm
+OUT00564,Dry Port Feeder,29/08/2025 07:00,29/08/2025 11:18,Cable damage
+OUT00565,Dry Port Feeder,2025-09-07 04:00,2025-09-07 04:44,Transformer fault
+OUT00566,Dry Port Feeder,2025-09-16 10:40,2025-09-16 12:18,Overload
+OUT00567,Dry Port Feeder,2025-09-05 19:20,2025-09-05 20:40,Overload
+OUT00568,Dry Port Feeder,2025-10-29 22:35,2025-10-30 00:02,Line fault
+OUT00569,Dry Port,2025-10-19 15:15,2025-10-19 15:30,Line fault
+OUT00570,Dry Port Feeder,2025-11-09 01:00,2025-11-09 03:07,Storm
+OUT00571,Dry Port Feeder,2025-11-19 02:55,2025-11-19 06:15,Overload
+OUT00571,Dry Port Feeder,2025-11-19 02:55,2025-11-19 06:15,Overload
+OUT00572,Dry Port Feeder,2025-11-12 20:15,2025-11-12 22:08,Cable damage
+OUT00573,Dry Port Feeder,2025-12-24 03:55,2025-12-24 06:57,Transformer fault
+OUT00574,Dry Port Feeder,2025-12-25 16:20,2025-12-25 17:02,Planned maintenance
+OUT00575,Dry Port Feeder,27/12/2025 09:25,27/12/2025 10:43,Storm
+OUT00576,Steel Yard Feeder,2025-01-22 21:50,2025-01-22 22:37,Cable damage
+OUT00577,Steel Yard Feeder,2025-01-27 14:40,2025-01-27 15:27,Cable damage
+OUT00578,Steel Yard Feeder,2025-01-09 00:25,2025-01-09 01:24,Cable damage
+OUT00579,Steel Yard Feeder,2025-01-21 05:20,2025-01-21 05:37,Transformer fault
+OUT00580,Steel Yard Feeder,2025-02-27 23:50,2025-02-28 00:36,Storm
+OUT00581,Steel Yard Feeder,2025-02-18 14:10,2025-02-18 15:34,STORM
+OUT00582,Steel Yard Feeder,2025-02-21 23:40,2025-02-22 00:38,Storm
+OUT00583,Steel-Yard-Feeder,2025-03-24 15:30,2025-03-24 16:12,Cable damage
+OUT00584,Steel Yard Feeder,2025-04-14 17:10,2025-04-14 20:06,Line fault
+OUT00585,Steel Yard Feeder,2025-05-31 01:05,2025-05-31 02:50,Transformer fault
+OUT00586,Steel Yard Feeder,2025-05-25 11:50,2025-05-25 13:02,Overload
+OUT00587,Steel Yard Feeder,2025-05-16 05:30,2025-05-16 08:21,Overload
+OUT00588,Steel Yard Feeder,2025-05-30 15:00,2025-05-30 15:42,Line fault
+OUT00589,Steel Yard Feeder,2025-05-25 07:40,2025-05-25 08:17,Overload
+OUT00590,Steel Yard Feeder,13/05/2025 08:15,13/05/2025 10:21,Overload
+OUT00591,Steel Yard Feeder,2025-05-25 21:40,2025-05-25 22:09,Storm
+OUT00592,Steel Yard Feeder,2025-05-07 15:20,2025-05-07 17:19,Overload
+OUT00593,Steel Yard Feeder,2025-05-29 18:25,2025-05-29 20:19,Overload
+OUT00594,Steel-Yard-Feeder,2025-05-10 09:10,2025-05-10 11:49,Planned maintenance
+OUT00595,Steel Yard Feeder,2025-05-28 14:25,2025-05-28 16:15,Transformer fault
+OUT00596,Steel Yard Feeder,2025-05-01 01:20,2025-05-01 02:09,Line fault
+OUT00597,Steel Yard Feeder,2025-05-19 07:20,2025-05-19 11:15,Overload
+OUT00598,Steel Yard Feeder,2025-05-07 02:25,2025-05-07 03:55,Overload
+OUT00599,Steel Yard Feeder,2025-05-12 00:00,2025-05-12 01:35,Transformer fault
+OUT00600,Steel Yard Feeder,2025-06-08 21:20,2025-06-08 23:03,Overload
+OUT00601,Steel Yard Feeder,2025-06-09 20:05,2025-06-09 22:47,Overload
+OUT00602,Steel Yard Fdr,2025-06-02 03:30,2025-06-02 05:11,Storm
+OUT00603,Steel Yard Feeder,2025-06-13 08:05,2025-06-13 09:04,Overload
+OUT00604,Steel Yard Feeder,10/06/2025 02:10,10/06/2025 06:20,Overload
+OUT00605,Steel Yard Feeder,2025-06-24 23:40,2025-06-24 21:55,Overload
+OUT00606,Steel Yard Feeder,2025-06-26 04:35,2025-06-26 06:02,Overload
+OUT00607,Steel Yard Feeder,2025-06-30 06:25,2025-06-30 08:24,Storm
+OUT00608,Steel Yard Feeder,2025-06-27 15:00,2025-06-27 17:24,Overload
+OUT00609,Steel Yard Feeder,2025-06-30 18:00,2025-06-30 18:36,Overload
+OUT00610,Steel Yard Feeder,2025-06-27 23:55,2025-06-28 00:33,Storm
+OUT00611,Steel Yard Feeder,2025-06-10 03:20,2025-06-10 03:53,Overload
+OUT00612,Steel Yard Feeder,15/07/2025 13:50,15/07/2025 14:30,Line fault
+OUT00613,Steel Yard Feeder,2025-08-11 21:10,2025-08-11 22:36,Line fault
+OUT00614,Steel Yard Feeder,2025-08-14 09:45,2025-08-14 10:53,Overload
+OUT00615,Steel Yard Feeder,20/08/2025 00:50,20/08/2025 03:36,Overload
+OUT00616,Steel Yard Feeder,2025-08-31 10:55,2025-08-31 15:46,Cable damage
+OUT00617,Steel Yard Feeder,2025-08-23 15:15,2025-08-23 15:43,Planned maintenance
+OUT00618,Steel Yard Feeder,2025-08-26 18:35,2025-08-26 19:04,Transformer fault
+OUT00619,Steel Yard Feeder,2025-09-13 13:45,2025-09-13 15:42,Line fault
+OUT00620,Steel Yard Feeder,22/09/2025 08:50,22/09/2025 10:01,Overload
+OUT00621,Steel-Yard-Feeder,2025-09-30 05:40,2025-09-30 06:13,Line fault
+OUT00622,Steel Yard Feeder,2025-09-23 21:50,2025-09-23 22:49,Overload
+OUT00623,Steel Yard Feeder,2025-09-05 16:10,2025-09-05 16:59,Overload
+OUT00624,Steel Yard Feeder,2025-09-05 04:20,2025-09-05 05:41,Transformer fault
+OUT00625,Steel Yard Feeder,2025-09-20 16:20,2025-09-20 16:50,Transformer fault
+OUT00626,Steel Yard Feeder,2025-10-12 03:30,2025-10-12 04:53,Storm 
+OUT00627,Steel Yard Feeder,2025-10-24 07:35,2025-10-24 09:01,Cable damage
+OUT00628,Steel Yard Feeder,2025-10-10 04:10,2025-10-10 05:20,Overload
+OUT00629,Steel Yard Feeder,2025-10-30 10:25,2025-10-30 13:36,Cable damage
+OUT00630,Steel-Yard-Feeder,2025-10-07 20:50,2025-10-07 21:29,Overload
+OUT00631,Steel Yard Feeder,2025-11-02 22:55,2025-11-02 23:38,Cable damage
+OUT00632,Steel Yard Feeder,2025-11-12 03:20,2025-11-12 03:59,Storm
+OUT00633,Steel Yard Feeder,2025-12-24 05:30,2025-12-24 05:59,Transformer fault
+OUT00634,Steel Yard Feeder,2025-12-18 23:10,2025-12-19 01:55,Line fault
+OUT00635,Packaging Feeder,2025-01-26 12:15,2025-01-26 13:53,Planned maintenance
+OUT00636,Packaging Feeder,15/01/2025 22:00,15/01/2025 23:49,Storm
+OUT00637,Packaging Feeder,2025-01-09 03:50,2025-01-09 04:27,Cable damage
+OUT00638,Packaging Feeder,2025-01-21 12:40,2025-01-21 16:44,Transformer fault
+OUT00639,Packaging Feeder,2025-01-13 05:25,2025-01-13 06:28,Planned maintenance
+OUT00640,Packaging Feeder,2025-02-11 17:40,2025-02-11 18:12,Storm
+OUT00641,Packaging Feeder,2025-02-10 21:45,2025-02-10 23:22,Storm
+OUT00642,Packaging Feeder,2025-02-11 22:50,2025-02-12 01:16,Transformer fault
+OUT00643,Packaging Feeder,2025-03-19 15:25,2025-03-19 23:20,TRANSFORMER FAULT
+OUT00644,Packaging Feeder,2025-03-03 02:15,2025-03-03 04:08,Planned maintenance
+OUT00645,Packaging Feeder,2025-03-31 10:55,2025-03-31 11:36,Line fault
+OUT00646,Packaging Feeder,2025-03-09 04:25,2025-03-09 05:35,Planned maintenance
+OUT00647,Packaging Feeder,2025-04-13 17:00,2025-04-13 19:12,Transformer fault
+OUT00648,Packaging Feeder,06/04/2025 21:15,06/04/2025 22:45,Line fault
+OUT00649,Packaging Feeder,2025-04-15 15:59,2025-04-15 15:00,Overload
+OUT00650,Packaging Feeder,2025-04-04 04:25,2025-04-04 05:04,Storm
+OUT00651,Packaging Feeder,2025-05-07 21:20,2025-05-07 23:16,Cable damage
+OUT00652,Packaging Feeder,2025-05-23 15:50,2025-05-23 17:42,Overload
+OUT00653,Packaging Feeder,2025-05-12 00:45,2025-05-12 02:30,Transformer fault
+OUT00654,Packaging Feeder,17/06/2025 12:45,17/06/2025 13:49,Transformer fault
+OUT00655,Packaging Feeder,2025-06-18 07:05,2025-06-18 07:20,Cable damage
+OUT00656,Packaging Feeder,2025-06-25 00:15,2025-06-25 00:37,Transformer fault
+OUT00657,Packaging Feeder,2025-06-06 04:05,2025-06-06 05:56,Planned maintenance
+OUT00658,Packaging Feeder,2025-07-03 05:00,2025-07-03 09:15,Planned maintenance
+OUT00659,Packaging Feeder,2025-07-23 12:40,2025-07-23 14:35,Planned maintenance
+OUT00660,Packaging Feeder,2025-07-12 11:25,2025-07-12 13:58,Line fault
+OUT00661,Packaging Feeder,2025-08-26 05:05,2025-08-26 06:05,STORM
+OUT00662,Packaging Feeder,2025-08-23 21:45,2025-08-23 22:23,Transformer fault
+OUT00663,Packaging Feeder,2025-10-04 11:25,2025-10-04 13:37,Storm
+OUT00664,Packaging Feeder,2025-10-15 09:50,2025-10-15 10:44,line fault
+OUT00665,Packaging Feeder,2025-11-25 10:25,2025-11-25 10:51,Cable damage
+OUT00666,Packaging Feeder,2025-11-22 00:10,2025-11-22 00:56,Planned maintenance
+OUT00667,Chemical Feeder,25/01/2025 12:00,25/01/2025 13:17,Cable damage
+OUT00668,Chemical Feeder,2025-01-12 02:25,2025-01-12 03:56,line fault
+OUT00669,Chemical Feeder,2025-01-10 07:15,2025-01-10 09:01,Transformer fault
+OUT00670,Chemical Feeder,08/01/2025 08:05,08/01/2025 08:29,Cable damage
+OUT00671,Chemical Feeder,2025-01-29 20:00,2025-01-29 21:12,Transformer fault
+OUT00671,Chemical Feeder,2025-01-29 20:00,2025-01-29 21:12,Transformer fault
+OUT00672,Chemical Feeder,19/02/2025 02:20,19/02/2025 04:13,Transformer fault
+OUT00673,Chemical Feeder,2025-02-01 06:42,2025-02-01 06:05,Line fault
+OUT00674,Chemical Feeder,2025-02-05 18:55,2025-02-05 20:20,Transformer fault
+OUT00675,Chemical Feeder,2025-03-30 10:40,2025-03-30 14:47,Cable damage
+OUT00676,Chemical Feeder,2025-03-30 15:25,2025-03-30 16:23,Planned maintenance
+OUT00677,Chemical Feeder,2025-03-27 08:35,2025-03-27 10:46,Overload
+OUT00678,Chemical Feeder,2025-03-17 02:45,2025-03-17 04:11,Cable damage
+OUT00679,Chemical Feeder,27/04/2025 10:35,27/04/2025 11:37,Planned maintenance
+OUT00680,Chemical Feeder,2025-04-04 11:20,2025-04-04 11:58,Storm
+OUT00681,Chemical Feeder,2025-05-12 08:40,2025-05-12 10:25,Planned maintenance
+OUT00682,Chemical Feeder,2025-05-29 11:40,2025-05-29 13:31,Planned maintenance
+OUT00683,Chemical Feeder,2025-05-22 09:40,2025-05-22 10:33,Planned maintenance
+OUT00684,Chemical Feeder,2025-05-02 16:50,2025-05-02 17:53,Planned maintenance
+OUT00685,Chemical Feeder,2025-05-18 22:10,2025-05-18 23:16,Transformer fault
+OUT00686,Chemical Feeder,2025-06-27 07:50,2025-06-27 09:20,Storm
+OUT00687,Chemical Feeder,01/06/2025 01:20,01/06/2025 01:41,Planned maintenance
+OUT00688,Chemical Feeder,2025-07-23 06:05,2025-07-23 07:33,Overload
+OUT00689,Chemical Feeder,2025-08-08 03:05,2025-08-08 04:00,Transformer fault
+OUT00690,Chemical Feeder,02/08/2025 08:50,02/08/2025 09:31,Planned maintenance
+OUT00691,Chemical Feeder,24/10/2025 00:00,24/10/2025 02:28,Planned maintenance
+OUT00692,Chemical Feeder,2025-10-09 00:10,2025-10-09 00:38,Transformer fault
+OUT00693,Chemical Feeder,2025-10-11 09:55,2025-10-11 11:18,Line fault
+OUT00694,Chemical Feeder,2025-10-23 11:35,2025-10-23 12:00,Storm
+OUT00695,Chemical Feeder,2025-10-17 21:55,2025-10-17 23:26,Cable damage
+OUT00696,Chemical Feeder,2025-11-07 02:15,2025-11-07 03:09,Storm
+OUT00697,Chemical Feeder,2025-11-17 16:35,2025-11-17 18:50,Transformer fault
+OUT00698,Chemical Feeder,27/11/2025 10:10,27/11/2025 11:05,Planned maintenance
+OUT00698,Chemical Feeder,27/11/2025 10:10,27/11/2025 11:05,Planned maintenance
+OUT00699,Chemical Feeder,2025-11-08 02:10,2025-11-08 03:22,Planned maintenance
+OUT00700,Chemical Feeder,2025-11-02 16:40,2025-11-02 19:31,Transformer fault
+OUT00701,Chemical Feeder,12/12/2025 22:20,12/12/2025 23:58,Planned maintenance
+OUT00702,Assembly Feeder,2025-01-13 18:55,2025-01-13 19:39,Storm
+OUT00703,Assembly Feeder,2025-01-05 16:50,2025-01-05 18:51,Cable damage
+OUT00704,Assembly Feeder,2025-01-28 11:15,2025-01-28 12:37,Storm
+OUT00705,Assembly Feeder,2025-01-02 18:00,2025-01-02 19:14,Cable damage
+OUT00705,Assembly Feeder,2025-01-02 18:00,2025-01-02 19:14,Cable damage
+OUT00706,Assembly Feeder,2025-02-13 04:25,2025-02-13 06:03,Overload
+OUT00707,ASSEMBLY FEEDER,2025-02-26 02:20,2025-02-26 03:54,Storm
+OUT00708,Assembly Feeder,2025-02-26 20:10,2025-02-26 20:59,Line fault
+OUT00709,Assembly Feeder,2025-03-11 22:55,2025-03-12 00:29,Cable damage
+OUT00710,Assembly Feeder,2025-03-01 15:35,2025-03-01 17:05,Planned maintenance
+OUT00711,Assembly Feeder,2025-03-01 06:05,2025-03-01 06:47,Transformer fault
+OUT00712,Assembly Feeder,2025-04-04 13:15,2025-04-04 14:03,Cable damage 
+OUT00713,Assembly Feeder,2025-04-16 21:45,2025-04-16 22:36,Storm
+OUT00714,Assembly Feeder,2025-04-17 06:30,2025-04-17 07:25,Cable damage
+OUT00715,Assembly Feeder,2025-04-30 17:15,2025-04-30 17:36,Transformer fault
+OUT00716,Assembly Feeder,2025-04-26 19:20,2025-04-26 19:55,Cable damage
+OUT00717,Assembly Feeder,2025-05-21 13:25,2025-05-21 14:42,Storm
+OUT00718,Assembly Feeder,2025-05-06 01:45,2025-05-06 02:55,Cable damage
+OUT00719,Assembly Feeder,2025-06-09 00:50,2025-06-09 02:02,Cable damage
+OUT00720,Assembly Feeder,2025-06-25 07:45,2025-06-25 08:20,LINE FAULT
+OUT00721,Assembly Feeder,2025-06-11 18:00,2025-06-11 19:22,Line fault
+OUT00722,Assembly Feeder,2025-06-29 19:10,2025-06-29 19:33,Transformer fault
+OUT00723,Assembly Feeder,2025-06-08 03:30,2025-06-08 05:23,Cable damage
+OUT00724,Assembly Feeder,2025-06-28 15:40,2025-06-28 16:39,Cable damage
+OUT00725,Assembly Feeder,2025-06-19 07:35,2025-06-19 08:15,Storm
+OUT00726,Assembly Feeder,2025-08-17 07:35,2025-08-17 08:04,Transformer fault
+OUT00727,Assembly Feeder,2025-08-04 13:40,2025-08-04 15:45,line fault
+OUT00728,Assembly Fdr,2025-08-03 13:35,2025-08-03 14:28,Planned maintenance
+OUT00729,Assembly Feeder,2025-08-07 17:00,2025-08-07 18:44,Transformer fault 
+OUT00730,Assembly Feeder,2025-09-01 23:15,2025-09-02 01:03,Cable damage
+OUT00731,Assembly Feeder,09/09/2025 13:20,09/09/2025 14:00,Planned maintenance
+OUT00732,Assembly Feeder,2025-09-22 20:10,2025-09-22 20:58,Line fault
+OUT00733,Assembly Feeder,2025-09-16 19:10,2025-09-16 19:58,Line fault
+OUT00734,Assembly Feeder,2025-10-19 16:10,2025-10-19 17:15,Planned maintenance
+OUT00735,Assembly Feeder,2025-10-30 19:00,2025-10-30 22:12,Transformer fault
+OUT00736,Assembly Feeder,2025-10-19 07:20,2025-10-19 08:08,Storm
+OUT00737,Assembly Feeder,2025-10-01 08:10,2025-10-01 09:40,Transformer fault
+OUT00738,Assembly Feeder,2025-11-03 07:15,2025-11-03 08:16,Storm
+OUT00739,Assembly Feeder,2025-12-27 15:30,2025-12-27 17:32,Cable damage
+OUT00740,Assembly Feeder,2025-12-16 17:25,2025-12-16 18:54,Cable damage
+OUT00741,Assembly Feeder,2025-12-25 10:25,2025-12-25 15:21,Cable damage
+OUT00742,Cold Store Feeder,2025-01-11 02:30,2025-01-11 03:05,Cable damage
+OUT00743,Cold Store Feeder,2025-01-04 20:20,2025-01-04 21:12,Storm 
+OUT00744,Cold Store Feeder,2025-01-31 11:30,2025-01-31 12:13,Transformer fault
+OUT00745,Cold Store Feeder,2025-01-10 20:40,2025-01-10 22:02,Planned maintenance
+OUT00746,Cold Store Feeder,19/02/2025 07:20,19/02/2025 08:18,LINE FAULT
+OUT00747,Cold Store Feeder,2025-02-05 20:40,2025-02-05 21:26,Storm
+OUT00748,Cold Store Feeder,2025-03-06 00:05,2025-03-06 00:51,Storm
+OUT00749,Cold Store Feeder,2025-03-28 05:00,2025-03-28 05:44,Planned maintenance
+OUT00750,Cold Store Feeder,2025-03-01 13:10,2025-03-01 16:26,Line fault
+OUT00751,Cold Store Feeder,2025-03-16 18:40,2025-03-16 20:15,Transformer fault
+OUT00752,Cold Store Feeder,2025-03-22 09:25,2025-03-22 10:47,Planned maintenance
+OUT00753,Cold Store Feeder,2025-03-06 18:05,2025-03-06 18:49,Line fault
+OUT00754,Cold Store Feeder,2025-04-11 13:15,2025-04-11 13:39,Planned maintenance
+OUT00755,Cold Store Feeder,20/04/2025 17:55,20/04/2025 19:21,Storm
+OUT00756,Cold Store Feeder,2025-04-01 12:40,2025-04-01 13:30,Line fault
+OUT00757,Cold Store Feeder,2025-05-23 17:55,2025-05-23 18:38,Overload
+OUT00758,Cold Store Feeder,2025-06-08 02:25,2025-06-08 02:55,Overload
+OUT00759,Cold Store Feeder,2025-06-13 10:15,2025-06-13 10:50,Planned maintenance
+OUT00760,Cold Store Feeder,2025-06-22 10:30,2025-06-22 12:14,Overload
+OUT00761,Cold Store Feeder,2025-06-25 17:30,2025-06-25 20:04,Storm
+OUT00762,Cold Store Feeder,2025-06-02 11:10,2025-06-02 12:20,Overload
+OUT00763,Cold Store Feeder,2025-07-16 06:45,2025-07-16 10:02,Overload
+OUT00764,Cold Store Feeder,2025-07-28 14:40,2025-07-28 17:35,Storm
+OUT00765,Cold Store Feeder,2025-07-28 03:10,2025-07-28 03:56,Cable damage
+OUT00766,Cold Store Feeder,2025-07-26 01:30,2025-07-26 03:36,OVERLOAD
+OUT00767,Cold Store Feeder,2025-07-25 12:55,2025-07-25 15:11,Planned maintenance
+OUT00768,Cold Store Feeder,2025-07-01 07:40,2025-07-01 08:37,Overload
+OUT00768,Cold Store Feeder,2025-07-01 07:40,2025-07-01 08:37,Overload
+OUT00769,Cold Store Feeder,24/07/2025 01:55,24/07/2025 03:01,Storm
+OUT00770,Cold Store Feeder,2025-07-20 06:55,2025-07-20 07:45,Line fault
+OUT00771,Cold Store Feeder,2025-08-01 09:15,2025-08-01 09:48,Storm
+OUT00772,Cold Store Feeder,2025-08-19 22:40,2025-08-20 01:12,Planned maintenance
+OUT00773,Cold Store Feeder,17/08/2025 14:00,17/08/2025 14:17,Line fault
+OUT00774,Cold Store Feeder,2025-08-08 09:45,2025-08-08 10:43,Planned maintenance
+OUT00775,Cold Store Feeder,2025-09-24 05:05,2025-09-24 08:00,overload
+OUT00776,Cold Store Feeder,23/09/2025 00:00,23/09/2025 00:47,Cable damage
+OUT00777,Cold Store Feeder,2025-09-16 08:10,2025-09-16 09:30,Transformer fault
+OUT00778,Cold Store,2025-09-01 14:05,2025-09-01 15:20,Transformer fault
+OUT00779,Cold Store Feeder,2025-10-13 01:45,2025-10-13 03:45,Overload
+OUT00780,Cold Store Feeder,2025-10-29 04:00,2025-10-29 05:24,Overload
+OUT00781,Cold Store Feeder,2025-11-22 14:00,2025-11-22 15:21,Transformer fault
+OUT00782,Cold Store Feeder,2025-11-24 15:25,2025-11-24 15:48,Transformer fault
+OUT00783,Cold Store Feeder  ,2025-11-25 12:10,2025-11-25 13:02,Line fault
+OUT00784,Cold Store Feeder,2025-12-01 14:10,2025-12-01 15:16,Planned maintenance
+OUT00785,Cold Store Feeder,2025-12-14 18:10,2025-12-14 19:24,Line fault
+OUT00786,Cold Store Feeder,04/12/2025 04:25,04/12/2025 05:16,Storm
+OUT00787,Hillview Feeder,2025-01-07 06:25,2025-01-07 07:03,Planned maintenance
+OUT00788,Hillview Feeder,2025-01-04 02:55,2025-01-04 03:53,Storm
+OUT00789,Hillview Feeder,2025-03-31 19:15,2025-03-31 23:38,Line fault
+OUT00790,Hillview Feeder,2025-03-08 10:50,2025-03-08 11:24,Storm 
+OUT00791,Hillview Feeder,2025-03-21 14:55,2025-03-21 16:49,Line fault
+OUT00792,Hillview Feeder,2025-04-24 20:00,2025-04-24 20:13,Transformer fault
+OUT00793,Hillview Feeder,11/04/2025 10:10,11/04/2025 14:23,Storm
+OUT00794,Hillview Feeder,19/05/2025 09:40,19/05/2025 10:49,Storm
+OUT00795,Hillview Feeder,2025-05-25 12:15,2025-05-25 13:35,Cable damage
+OUT00796,Hillview,2025-06-05 02:40,2025-06-05 05:24,Planned maintenance
+OUT00797,Hillview Feeder,2025-06-07 23:35,2025-06-08 00:02,Cable damage
+OUT00797,Hillview Feeder,2025-06-07 23:35,2025-06-08 00:02,Cable damage
+OUT00798,Hillview Feeder,2025-07-30 12:00,2025-07-30 14:06,Storm
+OUT00799,Hillview Feeder,2025-07-04 19:55,2025-07-05 00:27,Cable damage
+OUT00800,Hillview Feeder,07/08/2025 03:00,07/08/2025 03:37,Storm
+OUT00801,Hillview Feeder,2025-08-03 02:15,2025-08-03 05:07,Overload
+OUT00802,Hillview Feeder,2025-08-15 16:30,2025-08-15 17:08,Cable damage
+OUT00803,Hillview Feeder,2025-08-14 03:40,2025-08-14 04:27,Overload
+OUT00804,Hillview Feeder,2025-08-13 06:50,2025-08-13 07:22,Cable damage
+OUT00805,Hillview Feeder,2025-09-16 16:15,2025-09-16 20:37,Transformer fault
+OUT00806,Hillview Feeder,27/09/2025 22:35,28/09/2025 00:34,Transformer fault
+OUT00807,Hillview Feeder,2025-09-12 19:20,2025-09-13 01:02,Transformer fault
+OUT00808,Hillview-Feeder,2025-09-16 23:20,2025-09-17 02:00,Planned maintenance
+OUT00809,Hillview Feeder,2025-10-15 10:55,2025-10-15 12:08,Planned maintenance
+OUT00809,Hillview Feeder,2025-10-15 10:55,2025-10-15 12:08,Planned maintenance
+OUT00810,Hillview Feeder,2025-10-26 09:40,2025-10-26 10:35,Storm
+OUT00811,Hillview Feeder,2025-11-28 17:35,2025-11-28 20:19,Planned maintenance
+OUT00812,Hillview Feeder,2025-11-08 16:45,2025-11-08 17:09,Overload
+OUT00813,Hillview Feeder,2025-12-01 01:15,2025-12-01 02:50,Planned maintenance
+OUT00814,Hillview Feeder,2025-12-12 22:35,2025-12-12 23:17,Transformer fault
+OUT00815,Hillview Feeder,2025-12-27 08:05,2025-12-27 08:54,Planned maintenance
+OUT00815,Hillview Feeder,2025-12-27 08:05,2025-12-27 08:54,Planned maintenance
+OUT00816,Lakeside Feeder,2025-01-20 18:50,2025-01-20 22:24,Planned maintenance
+OUT00817,Lakeside Feeder,2025-01-30 19:30,2025-01-30 22:13,Planned maintenance
+OUT00818,Lakeside Feeder,15/03/2025 00:55,15/03/2025 02:30,STORM
+OUT00819,Lakeside Feeder,2025-03-22 19:30,2025-03-22 20:35,Transformer fault
+OUT00820,Lakeside Feeder,2025-03-27 00:15,2025-03-27 02:27,Transformer fault
+OUT00821,Lakeside Feeder,2025-04-21 04:45,2025-04-21 07:19,TRANSFORMER FAULT
+OUT00822,Lakeside Feeder,2025-04-18 03:45,2025-04-18 04:13,Cable damage
+OUT00823,Lakeside Feeder,2025-05-17 16:50,2025-05-17 17:51,Transformer fault
+OUT00824,Lakeside Feeder,2025-05-21 03:45,2025-05-21 04:15,Cable damage
+OUT00825,Lakeside Feeder,2025-05-29 08:15,2025-05-29 13:11,Storm
+OUT00826,Lakeside Feeder,2025-06-23 11:00,2025-06-23 12:09,Overload
+OUT00827,Lakeside Feeder,2025-06-30 06:35,2025-06-30 07:49,Storm
+OUT00828,Lakeside Feeder,2025-06-22 19:30,2025-06-22 23:10,Overload
+OUT00829,Lakeside Feeder,2025-07-12 17:30,2025-07-12 17:54,Cable damage
+OUT00829,Lakeside Feeder,2025-07-12 17:30,2025-07-12 17:54,Cable damage
+OUT00830,Lakeside-Feeder,2025-07-23 18:45,2025-07-23 19:25,Cable damage
+OUT00831,Lakeside Feeder,2025-07-24 23:30,2025-07-25 05:20,Storm
+OUT00832,Lakeside Feeder,2025-07-09 11:00,2025-07-09 11:28,Overload
+OUT00833,Lakeside Feeder,2025-08-07 18:55,2025-08-07 19:39,Storm
+OUT00834,Lakeside Feeder,2025-09-30 23:35,2025-09-30 23:58,Planned maintenance
+OUT00835,LAKESIDE FEEDER,2025-09-16 01:00,2025-09-16 02:50,Cable damage
+OUT00836,Lakeside Feeder,30/09/2025 06:15,30/09/2025 07:13,Storm
+OUT00837,Lakeside Feeder,2025-10-20 05:00,2025-10-20 05:41,Line fault
+OUT00838,Lakeside Feeder,2025-10-26 03:45,2025-10-26 04:16,Cable damage
+OUT00839,Lakeside Feeder,2025-10-09 23:30,2025-10-10 02:06,Line fault
+OUT00840,Lakeside,2025-11-25 18:40,2025-11-25 21:14,Storm
+OUT00841,Lakeside Feeder,15/11/2025 14:45,15/11/2025 16:43,Planned maintenance
+OUT00842,Lakeside Feeder,2025-11-08 18:30,2025-11-08 19:38,Planned maintenance
+OUT00843,Lakeside Feeder,2025-11-27 09:45,2025-11-27 11:25,Storm 
+OUT00844,Lakeside Feeder,2025-11-19 04:55,2025-11-19 06:04,Overload
+OUT00845,Lakeside Feeder,2025-11-22 12:25,2025-11-22 13:04,Line fault
+OUT00846,Lakeside Feeder,2025-11-05 20:00,2025-11-05 20:31,Storm
+OUT00847,Lakeside Feeder,2025-11-12 21:45,2025-11-12 23:15,Transformer fault
+OUT00848,Lakeside Feeder,2025-12-14 11:08,2025-12-14 09:10,Line fault
+OUT00849,Lakeside Feeder,2025-12-06 12:45,2025-12-06 13:05,Storm
+OUT00850,Lakeside Feeder,2025-12-27 20:00,2025-12-27 20:27,Line fault
+OUT00851,Lakeside Feeder,2025-12-10 14:45,2025-12-10 15:50,Cable damage
+OUT00852,Lakeside Feeder,2025-12-14 18:15,2025-12-14 20:16,Overload
+OUT00852,Lakeside Feeder,2025-12-14 18:15,2025-12-14 20:16,Overload
+OUT00853,Greenfield Feeder,2025-01-30 23:55,2025-01-31 00:46,storm
+OUT00854,Greenfield Feeder,2025-01-21 08:05,2025-01-21 08:35,Line fault
+OUT00855,Greenfield Feeder,19/01/2025 16:25,19/01/2025 17:11,Storm
+OUT00855,Greenfield Feeder,19/01/2025 16:25,19/01/2025 17:11,Storm
+OUT00856,Greenfield Feeder,2025-02-15 23:20,2025-02-16 00:18,Transformer fault
+OUT00857,Greenfield Feeder,27/02/2025 15:10,27/02/2025 16:11,Line fault
+OUT00858,Greenfield Feeder,2025-03-17 10:10,2025-03-17 10:58,Cable damage
+OUT00859,Greenfield Feeder,2025-03-12 06:15,2025-03-12 10:33,Planned maintenance
+OUT00860,Greenfield Feeder,2025-03-22 18:55,2025-03-22 19:55,Planned maintenance
+OUT00861,Greenfield Feeder,2025-04-02 01:55,2025-04-02 04:14,Cable damage
+OUT00862,Greenfield Fdr,2025-05-15 22:25,2025-05-15 23:45,Line fault
+OUT00863,Greenfield Feeder,2025-06-21 21:50,2025-06-22 01:12,Overload
+OUT00864,Greenfield Feeder,2025-06-27 00:50,2025-06-27 02:00,Transformer fault
+OUT00865,Greenfield Feeder,2025-06-07 23:45,2025-06-08 00:44,Planned maintenance
+OUT00866,Greenfield Feeder,2025-06-09 17:10,2025-06-09 19:30,Overload
+OUT00867,Greenfield Feeder,25/07/2025 12:50,25/07/2025 14:40,Overload
+OUT00868,Greenfield Feeder,2025-07-03 13:07,2025-07-03 12:40,Cable damage
+OUT00869,Greenfield Feeder,2025-07-11 21:25,2025-07-11 23:11,Storm
+OUT00870,Greenfield Feeder,2025-07-27 23:15,2025-07-27 23:31,Line fault
+OUT00871,Greenfield Feeder,2025-07-20 00:35,2025-07-20 01:14,Cable damage
+OUT00872,Greenfield Feeder,2025-07-02 16:05,2025-07-02 17:26,Storm
+OUT00873,Greenfield Feeder,2025-07-09 01:15,2025-07-09 02:59,Planned maintenance
+OUT00874,Greenfield Feeder,2025-08-08 22:20,2025-08-08 23:23,Storm 
+OUT00875,Greenfield Feeder,30/08/2025 20:20,30/08/2025 21:02,PLANNED MAINTENANCE
+OUT00876,Greenfield Feeder,2025-08-09 17:20,2025-08-09 18:55,Overload
+OUT00876,Greenfield Feeder,2025-08-09 17:20,2025-08-09 18:55,Overload
+OUT00877,Greenfield Feeder,2025-08-02 06:10,2025-08-02 07:10,Overload
+OUT00878,Greenfield Feeder,2025-08-17 14:35,2025-08-17 16:49,Storm
+OUT00879,Greenfield Feeder,2025-08-14 05:10,2025-08-14 06:01,Overload
+OUT00880,Greenfield Feeder,2025-08-13 08:45,2025-08-13 09:43,Line fault
+OUT00881,Greenfield Feeder,2025-09-08 19:20,2025-09-08 20:46,Overload
+OUT00882,Greenfield Feeder,2025-09-16 06:50,2025-09-16 08:52,Line fault
+OUT00883,Greenfield Feeder,2025-09-20 23:20,2025-09-21 01:36,Planned maintenance
+OUT00884,Greenfield Feeder,2025-09-25 02:30,2025-09-25 05:36,Cable damage
+OUT00885,Greenfield Feeder,2025-10-07 16:25,2025-10-07 16:46,Planned maintenance
+OUT00886,Greenfield Feeder,2025-10-20 19:30,2025-10-20 19:54,Transformer fault
+OUT00887,GREENFIELD FEEDER,03/10/2025 09:40,03/10/2025 12:13,Planned maintenance
+OUT00888,Greenfield Feeder,2025-11-06 22:55,2025-11-07 00:21,Storm
+OUT00889,Greenfield Feeder,2025-11-19 06:45,2025-11-19 07:01,Storm
+OUT00890,Greenfield Feeder,2025-11-04 04:00,2025-11-04 04:53,Planned maintenance
+OUT00891,greenfield feeder,2025-11-16 09:10,2025-11-16 09:33,Line fault
+OUT00892,Greenfield Feeder,31/12/2025 17:30,31/12/2025 19:37,Line fault
+OUT00893,Greenfield Feeder,22/12/2025 16:50,22/12/2025 18:01,Storm
+OUT00894,Greenfield Feeder,2025-12-08 22:05,2025-12-09 03:33,Overload
+OUT00895,Greenfield Feeder,2025-12-07 04:50,2025-12-07 06:53,cable damage
+OUT00896,Sunrise Feeder,2025-02-05 10:50,2025-02-05 12:30,Line fault
+OUT00897,Sunrise Feeder,2025-02-21 05:00,2025-02-21 05:32,Cable damage
+OUT00898,sunrise feeder,2025-03-02 04:35,2025-03-02 04:51,Storm
+OUT00899,Sunrise Feeder,15/04/2025 08:55,15/04/2025 09:39,Cable damage
+OUT00900,Sunrise Feeder,2025-04-15 07:30,2025-04-15 08:56,Transformer fault
+OUT00901,Sunrise Feeder,2025-04-30 23:40,2025-05-01 00:39,Line fault
+OUT00901,Sunrise Feeder,2025-04-30 23:40,2025-05-01 00:39,Line fault
+OUT00902,Sunrise Feeder,2025-04-08 16:36,2025-04-08 15:55,Cable damage
+OUT00903,Sunrise Feeder,2025-05-24 18:40,2025-05-24 19:18,Transformer fault
+OUT00904,Sunrise Feeder,20/05/2025 19:40,20/05/2025 21:20,Cable damage
+OUT00905,Sunrise Feeder,2025-05-16 01:45,2025-05-16 01:58,Storm
+OUT00906,Sunrise Feeder,2025-05-22 15:40,2025-05-22 17:10,Planned maintenance
+OUT00906,Sunrise Feeder,2025-05-22 15:40,2025-05-22 17:10,Planned maintenance
+OUT00907,Sunrise Feeder,2025-06-21 15:15,2025-06-21 15:47,Planned maintenance 
+OUT00908,Sunrise Feeder,2025-06-22 22:20,2025-06-22 22:43,Cable damage
+OUT00909,Sunrise Feeder,2025-06-14 12:25,2025-06-14 13:51,Storm
+OUT00910,Sunrise Feeder,2025-06-13 07:25,2025-06-13 08:01,Storm
+OUT00911,Sunrise Feeder,2025-06-07 10:20,2025-06-07 14:17,Overload
+OUT00912,Sunrise Feeder,2025-07-15 23:35,2025-07-16 00:15,Storm
+OUT00913,Sunrise Feeder,2025-07-05 13:50,2025-07-05 15:06,Cable damage
+OUT00914,Sunrise Feeder,2025-07-23 10:25,2025-07-23 12:02,Line fault
+OUT00915,Sunrise Feeder,2025-07-06 20:55,2025-07-06 22:58,Storm
+OUT00916,Sunrise Feeder,2025-07-10 13:45,2025-07-10 14:34,Cable damage
+OUT00917,Sunrise Feeder,2025-08-17 05:45,2025-08-17 07:08,Line fault
+OUT00918,Sunrise Feeder,2025-08-04 11:45,2025-08-04 12:29,Line fault
+OUT00919,Sunrise Feeder,23/08/2025 02:10,23/08/2025 03:14,Storm
+OUT00920,Sunrise-Feeder,2025-09-08 12:50,2025-09-08 13:28,line fault
+OUT00921,Sunrise Feeder,2025-09-14 09:05,2025-09-14 10:29,Line fault
+OUT00922,Sunrise Feeder,2025-10-20 21:25,2025-10-20 23:25,Planned maintenance
+OUT00923,Sunrise Feeder,2025-10-28 11:25,2025-10-28 12:35,Planned maintenance
+OUT00924,Sunrise Feeder,2025-10-05 22:45,2025-10-06 03:52,Overload
+OUT00925,Sunrise Feeder,2025-10-15 01:25,2025-10-15 02:56,Transformer fault
+OUT00926,Sunrise Feeder,2025-10-08 23:45,2025-10-09 04:28,Storm
+OUT00927,Sunrise Feeder,2025-12-08 20:55,2025-12-08 21:54,Transformer fault
+OUT00928,Sunrise Feeder,2025-12-20 01:50,2025-12-20 02:24,Planned maintenance
+OUT00929,Maple Feeder,2025-01-05 07:00,2025-01-05 07:57,Line fault
+OUT00930,Maple Feeder  ,2025-02-04 04:50,2025-02-04 06:20,Cable damage
+OUT00931,Maple Feeder,2025-02-08 18:30,2025-02-08 19:05,Line fault
+OUT00932,Maple Feeder,13/02/2025 13:20,13/02/2025 16:33,Planned maintenance
+OUT00933,Maple Feeder,2025-02-08 04:10,2025-02-08 04:35,Storm
+OUT00934,Maple Feeder,2025-02-28 14:35,2025-02-28 16:06,Storm
+OUT00935,Maple Feeder,2025-02-04 06:50,2025-02-04 08:44,Line fault
+OUT00936,Maple Feeder,30/03/2025 08:30,30/03/2025 18:42,Transformer fault
+OUT00937,Maple Feeder,2025-03-01 00:45,2025-03-01 01:22,Storm
+OUT00938,Maple Feeder,2025-03-10 10:20,2025-03-10 11:10,Storm
+OUT00939,Maple Feeder,2025-03-12 23:40,2025-03-13 00:31,Planned maintenance
+OUT00940,Maple Feeder,2025-04-26 00:30,2025-04-26 01:38,Planned maintenance
+OUT00941,Maple Feeder,2025-04-09 22:30,2025-04-10 00:32,Planned maintenance
+OUT00942,Maple Feeder,07/05/2025 14:50,07/05/2025 15:33,Cable damage
+OUT00943,Maple Feeder,2025-05-09 06:10,2025-05-09 06:56,Storm
+OUT00944,Maple Feeder,2025-05-05 00:15,2025-05-05 01:22,Overload
+OUT00945,Maple Feeder,2025-06-23 15:45,2025-06-23 18:24,Line fault
+OUT00946,Maple Feeder,2025-06-05 12:20,2025-06-05 14:09,Storm
+OUT00947,Maple Feeder,2025-06-11 23:20,2025-06-12 00:23,Storm
+OUT00948,Maple Feeder,2025-07-27 07:15,2025-07-27 11:03,Transformer fault
+OUT00949,Maple Feeder,2025-07-09 07:40,2025-07-09 10:40,Overload
+OUT00950,Maple Feeder,2025-08-17 02:25,2025-08-17 03:15,Cable damage
+OUT00951,Maple Feeder,2025-08-03 10:36,2025-08-03 09:50,PLANNED MAINTENANCE
+OUT00952,Maple Feeder,2025-08-08 05:45,2025-08-08 07:13,Overload
+OUT00953,Maple Feeder,2025-09-20 16:30,2025-09-20 16:56,Storm
+OUT00954,Maple Feeder,2025-09-13 06:50,2025-09-13 08:34,Line fault
+OUT00955,Maple Feeder,2025-09-08 07:15,2025-09-08 08:01,Transformer fault
+OUT00956,Maple Feeder,2025-09-10 20:45,2025-09-10 21:42,Transformer fault
+OUT00957,Maple Feeder,2025-10-09 17:35,2025-10-09 18:30,Line fault
+OUT00958,Maple Feeder,2025-11-19 21:25,2025-11-19 23:08,Cable damage
+OUT00959,Maple Feeder,2025-11-02 12:00,2025-11-02 13:53,Line fault
+OUT00960,Maple Feeder,2025-11-03 09:35,2025-11-03 10:46,Transformer fault 
+OUT00961,Maple Feeder,2025-12-30 18:15,2025-12-30 18:50,Cable damage
+OUT00962,Maple Feeder,2025-12-29 06:20,2025-12-29 07:03,Planned maintenance
+OUT00963,Maple Feeder,2025-12-27 18:20,2025-12-27 19:08,Planned maintenance
+OUT00964,Orchard Feeder,2025-01-28 18:25,2025-01-28 20:59,Line fault
+OUT00965,Orchard Feeder,2025-02-11 15:15,2025-02-11 17:26,Storm
+OUT00966,Orchard Feeder,2025-03-17 08:30,2025-03-17 09:07,Storm
+OUT00967,Orchard Feeder,2025-03-15 22:30,2025-03-15 23:37,Line fault
+OUT00968,Orchard-Feeder,2025-04-08 05:05,2025-04-08 05:41,Planned maintenance
+OUT00969,Orchard Feeder,2025-05-26 19:10,2025-05-26 21:23,Overload
+OUT00970,Orchard Feeder,2025-05-11 18:05,2025-05-11 18:49,Cable damage
+OUT00970,Orchard Feeder,2025-05-11 18:05,2025-05-11 18:49,Cable damage
+OUT00971,Orchard Feeder,2025-05-13 21:05,2025-05-13 22:29,Overload
+OUT00972,Orchard Feeder,2025-05-11 18:50,2025-05-11 19:47,Line fault
+OUT00973,Orchard Feeder,2025-05-28 14:45,2025-05-28 15:41,Storm
+OUT00973,Orchard Feeder,2025-05-28 14:45,2025-05-28 15:41,Storm
+OUT00974,Orchard Feeder,2025-06-21 05:55,2025-06-21 08:02,Planned maintenance
+OUT00975,Orchard Feeder,2025-06-11 13:10,2025-06-11 14:29,Overload
+OUT00976,Orchard Feeder,2025-06-22 03:35,2025-06-22 07:32,Overload
+OUT00977,Orchard Feeder,2025-06-13 07:40,2025-06-13 09:12,Overload
+OUT00978,Orchard Feeder,2025-06-30 15:30,2025-06-30 18:13,LINE FAULT
+OUT00979,Orchard Feeder,2025-06-08 18:55,2025-06-08 22:07,Overload
+OUT00980,Orchard Feeder,2025-06-16 23:45,2025-06-17 00:48,Overload
+OUT00981,Orchard Feeder,2025-06-05 19:35,2025-06-05 21:17,Storm
+OUT00982,Orchard Feeder,2025-07-29 13:00,2025-07-29 13:45,Planned maintenance
+OUT00983,Orchard Feeder,2025-07-25 15:50,2025-07-25 18:35,Overload
+OUT00983,Orchard Feeder,2025-07-25 15:50,2025-07-25 18:35,Overload
+OUT00984,Orchard Feeder,2025-07-21 08:40,2025-07-21 09:27,Line fault
+OUT00984,Orchard Feeder,2025-07-21 08:40,2025-07-21 09:27,Line fault
+OUT00985,Orchard Fdr,2025-07-09 10:45,2025-07-09 10:59,Cable damage
+OUT00986,Orchard Feeder,15/07/2025 14:40,15/07/2025 18:03,Overload
+OUT00987,Orchard Feeder,2025-07-16 00:10,2025-07-16 01:20,Overload
+OUT00988,Orchard Feeder,2025-08-16 14:20,2025-08-16 16:59,Planned maintenance
+OUT00989,Orchard Feeder,2025-08-12 05:00,2025-08-12 05:48,Storm
+OUT00990,Orchard Feeder,2025-08-18 03:35,2025-08-18 07:07,Storm
+OUT00991,Orchard Feeder,2025-08-10 07:30,2025-08-10 08:31,Line fault
+OUT00992,Orchard Feeder,2025-08-23 22:50,2025-08-24 00:04,Cable damage
+OUT00993,Orchard Feeder,2025-08-04 03:05,2025-08-04 03:40,Cable damage
+OUT00994,Orchard Feeder,2025-08-23 18:30,2025-08-23 19:24,Overload
+OUT00995,Orchard Feeder,21/08/2025 21:35,22/08/2025 09:07,Overload
+OUT00996,Orchard Feeder,2025-08-01 21:25,2025-08-01 22:41,Planned maintenance
+OUT00997,Orchard Feeder,2025-09-13 12:10,2025-09-13 13:19,Line fault
+OUT00998,Orchard Feeder,2025-09-21 08:25,2025-09-21 11:52,Transformer fault
+OUT00999,Orchard Feeder,2025-09-19 05:00,,Overload
+OUT01000,Orchard Feeder,2025-09-23 23:30,2025-09-24 00:20,Transformer fault
+OUT01001,Orchard Feeder,2025-10-08 03:20,2025-10-08 05:47,Storm
+OUT01002,Orchard Feeder,2025-10-14 21:35,2025-10-14 22:58,Line fault
+OUT01003,Orchard Feeder,2025-11-04 03:50,2025-11-04 05:11,Line fault
+OUT01004,Orchard Feeder,2025-11-21 18:30,2025-11-21 19:23,Cable damage
+OUT01005,Orchard Feeder,2025-12-19 17:00,2025-12-19 17:44,Cable damage
+OUT01006,Riverside Feeder,2025-01-29 08:45,2025-01-29 09:19,Transformer fault
+OUT01007,Riverside Feeder,2025-01-24 14:05,2025-01-24 15:24,Line fault
+OUT01007,Riverside Feeder,2025-01-24 14:05,2025-01-24 15:24,Line fault
+OUT01008,Riverside Feeder,2025-01-30 04:25,2025-01-30 04:43,Transformer fault
+OUT01009,Riverside,2025-01-12 09:00,2025-01-12 12:06,Transformer fault
+OUT01010,Riverside Feeder,2025-02-19 17:50,2025-02-19 18:47,Storm
+OUT01011,Riverside Feeder,2025-02-14 20:30,2025-02-15 00:46,Line fault
+OUT01012,Riverside Feeder,2025-02-22 09:05,2025-02-22 12:04,Planned maintenance
+OUT01013,Riverside Feeder,2025-02-10 19:55,2025-02-10 20:47,Transformer fault
+OUT01014,Riverside Feeder,2025-02-20 02:25,2025-02-20 04:13,Cable damage
+OUT01015,Riverside Feeder,2025-03-14 07:40,2025-03-14 08:52,Transformer fault
+OUT01016,Riverside Feeder,2025-03-28 21:05,2025-03-28 23:17,Planned maintenance
+OUT01017,Riverside Feeder,2025-03-14 01:40,2025-03-14 01:57,Storm
+OUT01018,Riverside Feeder,2025-03-11 01:15,2025-03-11 01:45,Transformer fault
+OUT01019,Riverside Feeder,2025-03-10 09:35,2025-03-10 12:01,Storm
+OUT01020,Riverside Feeder,2025-04-21 10:30,2025-04-21 11:41,Transformer fault
+OUT01021,Riverside Feeder,2025-05-01 17:10,2025-05-01 19:51,Transformer fault
+OUT01022,Riverside Feeder,2025-06-03 00:40,2025-06-03 04:48,Overload
+OUT01023,Riverside Feeder,2025-06-12 19:30,2025-06-12 21:39,Planned maintenance
+OUT01024,Riverside Feeder,2025-06-23 20:00,2025-06-23 21:27,Storm
+OUT01025,Riverside Feeder,2025-06-02 13:35,2025-06-02 14:51,Overload
+OUT01026,Riverside Feeder,2025-06-05 18:50,2025-06-05 21:05,Planned maintenance
+OUT01027,Riverside Feeder,03/06/2025 17:05,03/06/2025 21:25,overload
+OUT01028,Riverside Feeder,2025-06-02 12:40,2025-06-02 14:35,Overload
+OUT01029,Riverside Feeder,2025-06-15 15:05,2025-06-15 16:29,Overload
+OUT01030,Riverside Feeder,03/06/2025 11:40,03/06/2025 12:24,Line fault
+OUT01031,Riverside Feeder,2025-06-10 18:30,2025-06-10 19:48,Cable damage
+OUT01032,Riverside Feeder,2025-06-09 22:25,2025-06-09 22:50,Planned maintenance
+OUT01033,Riverside Feeder,2025-07-19 02:30,2025-07-19 04:38,TRANSFORMER FAULT
+OUT01034,Riverside Feeder,2025-07-20 03:55,2025-07-20 05:15,Overload
+OUT01035,Riverside Feeder,2025-07-19 00:15,2025-07-19 01:55,Overload
+OUT01036,Riverside Feeder,2025-07-03 11:10,2025-07-03 12:05,Overload
+OUT01037,Riverside Feeder,2025-07-07 18:00,2025-07-07 19:03,Overload
+OUT01038,Riverside Feeder,2025-07-08 15:30,2025-07-08 16:45,Transformer fault
+OUT01039,Riverside Feeder,2025-07-15 14:35,2025-07-15 15:32,Cable damage
+OUT01040,Riverside Feeder,2025-07-07 21:40,2025-07-08 00:40,Overload
+OUT01041,riverside feeder,2025-07-29 03:30,2025-07-29 06:01,Line fault
+OUT01042,Riverside Feeder,2025-07-12 22:00,2025-07-12 23:45,Overload
+OUT01043,Riverside Feeder,2025-07-15 16:05,2025-07-15 16:43,Transformer fault 
+OUT01044,Riverside Feeder,2025-08-14 08:25,2025-08-14 09:35,CABLE DAMAGE
+OUT01045,Riverside Feeder,2025-08-13 04:05,2025-08-13 05:57,Cable damage
+OUT01046,Riverside Feeder,2025-08-18 06:25,2025-08-18 08:38,Overload
+OUT01047,Riverside Feeder,12/08/2025 07:15,12/08/2025 09:23,Line fault
+OUT01048,Riverside Feeder,2025-08-14 20:05,2025-08-14 21:08,Storm
+OUT01049,Riverside Feeder,05/08/2025 05:30,05/08/2025 06:00,Transformer fault
+OUT01050,Riverside Feeder,2025-09-28 08:15,2025-09-28 08:45,Storm
+OUT01051,Riverside Feeder,2025-10-07 06:30,2025-10-07 08:52,Transformer fault
+OUT01052,Riverside Feeder,2025-10-15 16:30,2025-10-15 17:34,Line fault
+OUT01053,Riverside Feeder,2025-10-19 16:20,2025-10-19 17:31,Transformer fault
+OUT01054,Riverside Feeder,2025-11-16 17:10,2025-11-16 18:25,Transformer fault
+OUT01055,Riverside Feeder,2025-11-30 08:55,2025-11-30 09:59,Storm
+OUT01056,Valley Feeder,2025-01-18 23:45,2025-01-19 00:31,Transformer fault
+OUT01057,Valley Feeder,2025-01-17 09:30,2025-01-17 10:49,Transformer fault
+OUT01058,Valley Feeder,2025-02-25 01:20,2025-02-25 02:21,Cable damage
+OUT01059,Valley-Feeder,2025-02-02 19:10,2025-02-02 20:28,Planned maintenance
+OUT01060,Valley Feeder,2025-02-01 12:30,2025-02-01 13:07,Storm
+OUT01061,Valley Feeder,2025-02-06 05:45,2025-02-06 06:27,Transformer fault
+OUT01061,Valley Feeder,2025-02-06 05:45,2025-02-06 06:27,Transformer fault
+OUT01062,Valley Feeder,2025-03-21 22:30,2025-03-21 23:12,Line fault
+OUT01063,Valley Feeder,2025-05-02 22:55,2025-05-03 00:11,Cable damage
+OUT01064,Valley Feeder,2025-05-18 15:10,2025-05-18 16:10,Line fault
+OUT01065,VALLEY FEEDER,2025-05-14 02:55,2025-05-14 03:54,Line fault
+OUT01066,Valley Feeder,2025-05-21 19:40,2025-05-21 20:58,Line fault
+OUT01067,Valley Feeder,2025-06-29 03:25,2025-06-29 02:50,Cable damage
+OUT01068,Valley Feeder,2025-06-08 00:25,2025-06-08 01:11,Planned maintenance
+OUT01069,Valley Feeder,2025-06-15 13:50,2025-06-15 14:25,Planned maintenance
+OUT01070,Valley Feeder,2025-06-29 13:55,2025-06-29 15:16,Transformer fault
+OUT01071,Valley Feeder,2025-06-06 13:30,2025-06-06 14:39,Line fault
+OUT01072,New Valley Feeder,2025-07-04 20:40,2025-07-04 22:07,Overload
+OUT01073,New Valley Feeder,17/07/2025 03:30,17/07/2025 04:26,Storm
+OUT01074,New Valley Feeder,2025-08-11 03:20,2025-08-11 05:31,Overload
+OUT01075,New Valley Feeder,2025-08-07 14:45,2025-08-07 16:11,Planned maintenance
+OUT01076,New Valley Feeder,2025-08-21 03:00,2025-08-21 05:16,Cable damage
+OUT01077,New Valley Feeder,2025-08-23 22:55,2025-08-23 23:43,Cable damage
+OUT01078,New Valley Feeder  ,2025-08-23 07:10,2025-08-23 09:05,Cable damage
+OUT01079,New Valley Feeder,10/09/2025 16:35,10/09/2025 17:56,Planned maintenance
+OUT01080,New Valley Feeder,2025-09-27 16:45,2025-09-27 17:52,Storm
+OUT01081,New Valley Feeder,2025-09-27 22:35,2025-09-28 01:53,Overload
+OUT01082,New Valley Feeder,2025-09-26 04:25,2025-09-26 05:17,Cable damage
+OUT01083,New Valley Feeder,2025-09-08 12:55,2025-09-08 13:47,Transformer fault
+OUT01084,New Valley Feeder,2025-10-14 12:15,2025-10-14 12:37,Line fault
+OUT01085,New Valley Feeder,2025-10-21 10:40,2025-10-21 12:00,Transformer fault
+OUT01086,New Valley Feeder,2025-10-28 18:00,2025-10-28 19:12,Line fault
+OUT01087,New Valley Feeder,2025-10-21 12:05,2025-10-21 13:24,Storm
+OUT01088,New Valley Feeder,04/11/2025 02:45,04/11/2025 03:56,Transformer fault
+OUT01089,New Valley Feeder,2025-11-21 02:05,2025-11-21 02:45,cable damage
+OUT01090,New Valley Feeder,2025-12-12 13:35,2025-12-12 14:26,Cable damage
+OUT01091,Meadow Feeder,2025-01-04 17:35,2025-01-04 18:59,Storm
+OUT01092,Meadow Feeder,2025-01-06 10:50,2025-01-06 15:58,Storm
+OUT01093,Meadow Feeder,2025-01-08 20:40,2025-01-08 18:35,Planned maintenance
+OUT01094,Meadow Feeder,2025-02-14 11:50,2025-02-14 13:16,Cable damage
+OUT01095,Meadow Feeder,2025-02-11 13:00,2025-02-11 14:06,Line fault
+OUT01096,Meadow Feeder,24/02/2025 12:25,24/02/2025 13:14,Line fault
+OUT01097,Meadow Feeder,2025-03-05 03:05,2025-03-05 04:11,Storm
+OUT01098,Meadow Feeder,2025-03-12 13:20,2025-03-12 18:46,Overload
+OUT01099,Meadow Feeder,2025-03-13 07:35,2025-03-13 09:16,Planned maintenance
+OUT01100,Meadow Feeder,2025-04-08 12:10,2025-04-08 13:35,Cable damage
+OUT01101,Meadow Feeder,2025-04-20 23:10,2025-04-21 00:02,Transformer fault
+OUT01102,Meadow Feeder,2025-04-01 07:00,2025-04-01 08:36,Storm
+OUT01103,Meadow Feeder,2025-04-21 19:10,2025-04-21 19:44,Cable damage
+OUT01104,Meadow Feeder,2025-04-28 03:55,2025-04-28 05:07,Transformer fault
+OUT01105,Meadow Feeder,2025-05-18 09:20,2025-05-18 12:51,Overload
+OUT01106,Meadow Feeder,2025-05-13 14:55,2025-05-13 16:29,Cable damage
+OUT01107,MEADOW FEEDER,2025-05-22 20:20,2025-05-22 21:26,Cable damage
+OUT01108,Meadow Feeder,13/05/2025 18:45,13/05/2025 19:55,Overload
+OUT01109,Meadow Feeder,16/05/2025 13:10,16/05/2025 14:12,Line fault
+OUT01110,Meadow Feeder,2025-06-21 04:20,2025-06-21 04:47,Planned maintenance
+OUT01111,Meadow Feeder,2025-06-30 15:35,2025-06-30 17:03,Storm
+OUT01112,Meadow Feeder,2025-06-27 10:45,2025-06-27 13:05,Overload
+OUT01113,Meadow Feeder,2025-06-13 16:35,2025-06-13 17:37,Cable damage
+OUT01114,Meadow Feeder,2025-06-21 20:45,2025-06-21 22:52,cable damage
+OUT01115,Meadow Feeder,2025-06-28 16:40,2025-06-28 17:44,Overload
+OUT01116,Meadow Feeder,02/06/2025 03:15,02/06/2025 05:27,Overload 
+OUT01117,Meadow Feeder,2025-06-27 19:10,2025-06-27 19:44,Planned maintenance
+OUT01118,Meadow Feeder,2025-07-07 14:05,2025-07-07 14:48,Line fault
+OUT01119,Meadow Feeder,2025-07-10 17:10,2025-07-10 17:53,Planned maintenance
+OUT01120,Meadow Feeder,2025-07-22 11:40,2025-07-22 12:47,Storm
+OUT01121,Meadow Feeder,2025-07-30 04:15,2025-07-30 04:52,Planned maintenance
+OUT01122,Meadow Feeder,2025-08-21 09:10,2025-08-21 09:55,Line fault
+OUT01123,Meadow Feeder,2025-08-19 22:55,2025-08-20 00:41,Transformer fault
+OUT01124,Meadow Feeder,2025-08-31 05:15,2025-08-31 06:03,Planned maintenance
+OUT01125,Meadow Feeder,2025-08-07 13:30,2025-08-07 15:41,Line fault
+OUT01126,Meadow Feeder,2025-08-19 00:25,2025-08-19 01:09,Line fault
+OUT01127,Meadow Feeder,2025-09-06 06:10,2025-09-06 06:57,Line fault
+OUT01128,Meadow Feeder,2025-09-19 21:25,2025-09-19 22:24,Planned maintenance
+OUT01129,Meadow Feeder,2025-09-21 22:25,2025-09-21 23:36,Line fault
+OUT01130,Meadow Feeder,2025-10-11 01:55,2025-10-11 11:46,Transformer fault
+OUT01131,Meadow Feeder,2025-10-05 21:05,2025-10-05 21:31,Planned maintenance
+OUT01132,Meadow Feeder,2025-10-08 19:05,2025-10-08 19:29,Cable damage
+OUT01133,Meadow Feeder,2025-10-21 05:00,2025-10-21 05:28,CABLE DAMAGE
+OUT01134,Meadow Feeder,2025-11-20 09:55,2025-11-20 10:28,Transformer fault
+OUT01135,Meadow Fdr,2025-11-19 13:40,2025-11-19 14:55,Storm
+OUT01136,Meadow Feeder,2025-11-15 11:10,2025-11-15 11:56,Transformer fault
+OUT01137,Meadow Feeder,2025-11-27 18:05,2025-11-27 18:23,PLANNED MAINTENANCE
+OUT01138,Meadow Feeder,2025-11-25 12:35,2025-11-25 14:08,Storm
+OUT01139,Meadow Feeder,2025-11-10 11:00,2025-11-10 11:20,Cable damage
+OUT01140,Meadow-Feeder,2025-12-05 13:45,2025-12-05 15:37,Line fault
+OUT01141,Meadow Feeder,22/12/2025 21:50,22/12/2025 22:24,Storm
+OUT01142,Pinewood Feeder,2025-01-22 04:30,2025-01-22 05:22,Storm
+OUT01143,Pinewood Feeder,2025-02-27 22:00,2025-02-27 22:47,Transformer fault
+OUT01144,Pinewood Feeder,2025-02-25 08:15,2025-02-25 08:59,Transformer fault
+OUT01145,Pinewood Feeder,2025-02-05 09:10,2025-02-05 10:15,Storm
+OUT01145,Pinewood Feeder,2025-02-05 09:10,2025-02-05 10:15,Storm
+OUT01146,Pinewood Feeder,2025-02-09 19:35,2025-02-09 20:21,cable damage
+OUT01147,Pinewood Feeder,2025-03-10 01:35,2025-03-10 02:29,Transformer fault
+OUT01148,Pinewood Feeder,2025-03-22 07:15,2025-03-22 07:48,Line fault
+OUT01149,Pinewood Feeder,2025-03-04 05:05,2025-03-04 05:36,Cable damage
+OUT01150,Pinewood Feeder,2025-04-15 21:55,2025-04-15 23:33,Line fault
+OUT01151,Pinewood Feeder,2025-04-18 23:05,,Overload
+OUT01152,Pinewood Feeder,2025-05-15 13:45,2025-05-15 14:25,Overload
+OUT01153,Pinewood Feeder,2025-05-22 02:50,2025-05-22 03:25,Planned maintenance
+OUT01154,Pinewood Feeder,2025-05-05 18:35,2025-05-05 19:16,Transformer fault
+OUT01155,Pinewood Feeder,2025-05-30 21:10,2025-05-30 21:42,Transformer fault
+OUT01156,Pinewood Feeder,2025-06-05 15:00,2025-06-05 16:36,Overload
+OUT01157,Pinewood Feeder,2025-06-24 07:05,2025-06-24 09:01,Overload
+OUT01158,Pinewood Feeder,2025-06-02 08:40,2025-06-02 10:16,Overload
+OUT01159,Pinewood Feeder,2025-06-22 04:25,2025-06-22 05:23,Cable damage
+OUT01160,Pinewood Feeder,2025-06-01 04:20,2025-06-01 05:00,Cable damage
+OUT01161,Pinewood Feeder,2025-06-05 19:00,2025-06-05 21:50,Transformer fault
+OUT01162,PINEWOOD FEEDER,2025-06-12 23:05,2025-06-12 23:33,Line fault
+OUT01163,Pinewood Feeder,2025-06-10 16:50,2025-06-10 17:47,Overload
+OUT01164,Pinewood Feeder,2025-06-07 20:00,2025-06-07 23:41,Overload
+OUT01165,Pinewood Feeder,2025-06-08 02:50,2025-06-08 04:05,Storm
+OUT01166,Pinewood Feeder,2025-06-14 03:10,2025-06-14 04:28,Overload
+OUT01167,Pinewood Fdr,2025-07-05 15:40,2025-07-05 17:00,Overload
+OUT01168,Pinewood Feeder,2025-07-06 06:20,2025-07-06 07:25,Overload
+OUT01169,Pinewood Feeder,2025-07-16 07:55,2025-07-16 08:53,Overload
+OUT01170,Pinewood Feeder,2025-07-01 08:00,2025-07-01 09:50,Overload
+OUT01171,Pinewood Feeder,2025-07-25 15:55,2025-07-25 16:28,Cable damage
+OUT01172,Pinewood Feeder,2025-07-06 08:45,2025-07-06 09:28,Cable damage
+OUT01173,Pinewood Feeder,2025-07-10 12:20,2025-07-10 14:26,Overload
+OUT01174,Pinewood Feeder,2025-07-21 15:45,2025-07-21 17:03,Overload
+OUT01175,Pinewood Feeder,2025-07-28 06:25,2025-07-28 08:01,Overload
+OUT01176,Pinewood Feeder,2025-08-14 22:40,2025-08-15 01:43,Planned maintenance
+OUT01177,Pinewood Feeder,2025-08-02 14:15,2025-08-02 16:01,Line fault
+OUT01178,Pinewood Feeder,2025-08-03 21:00,,Planned maintenance
+OUT01179,Pinewood Feeder,2025-08-12 09:20,2025-08-12 13:09,Overload
+OUT01180,Pinewood Feeder,2025-08-29 16:10,2025-08-29 18:37,Overload
+OUT01181,Pinewood Feeder,2025-08-12 13:55,2025-08-12 14:46,Overload
+OUT01182,Pinewood Feeder,2025-09-12 01:20,2025-09-12 02:10,Storm
+OUT01183,Pinewood Feeder,2025-09-22 00:50,2025-09-22 01:55,Overload
+OUT01184,Pinewood,23/09/2025 10:00,23/09/2025 11:20,Storm
+OUT01185,Pinewood Feeder,2025-09-27 02:30,2025-09-27 03:07,Overload
+OUT01186,Pinewood Feeder,07/09/2025 17:45,07/09/2025 18:33,Storm
+OUT01187,Pinewood Feeder  ,2025-09-06 00:25,2025-09-06 05:36,Overload 
+OUT01188,Pinewood Feeder,2025-09-21 19:30,2025-09-21 20:44,Line fault
+OUT01189,Pinewood Feeder,30/10/2025 08:45,30/10/2025 09:44,Planned maintenance
+OUT01190,Pinewood Fdr,2025-11-01 05:55,2025-11-01 06:21,Storm
+OUT01191,Pinewood Feeder,2025-11-11 02:50,2025-11-11 03:34,Cable damage
+OUT01192,Pinewood Feeder,2025-12-31 18:10,2025-12-31 21:54,Planned maintenance
+OUT01193,Pinewood Feeder,2025-12-11 10:05,2025-12-11 11:06,Line fault
+OUT01194,Pinewood Feeder,2025-12-12 14:20,2025-12-12 16:26,Overload
+OUT01195,Canal Feeder,2025-01-18 04:00,2025-01-18 09:01,Line fault
+OUT01196,Canal Feeder,2025-01-26 10:45,2025-01-26 13:40,Planned maintenance
+OUT01197,Canal Feeder,2025-01-22 22:35,2025-01-23 00:54,Storm
+OUT01198,Canal Feeder,2025-01-30 15:45,2025-01-30 18:14,Line fault
+OUT01199,Canal Feeder,2025-01-03 12:30,2025-01-03 13:28,Cable damage
+OUT01200,Canal Feeder,2025-01-10 12:45,2025-01-10 14:00,Storm
+OUT01201,Canal Feeder,2025-02-23 11:40,2025-02-23 12:58,Line fault
+OUT01202,Canal Feeder  ,2025-02-21 08:40,2025-02-21 09:57,Planned maintenance
+OUT01203,Canal Feeder,2025-02-22 07:10,2025-02-22 09:04,Overload
+OUT01204,Canal Feeder,2025-02-04 15:00,2025-02-04 16:36,Planned maintenance
+OUT01205,Canal Feeder,27/02/2025 21:05,27/02/2025 23:32,Storm
+OUT01206,Canal Feeder,2025-02-22 01:25,2025-02-22 02:00,Planned maintenance
+OUT01207,Canal Feeder,2025-02-24 15:35,2025-02-24 16:12,Planned maintenance
+OUT01208,Canal Feeder,2025-03-02 21:25,2025-03-02 22:41,Transformer fault
+OUT01209,Canal Feeder,2025-03-23 10:55,2025-03-23 11:32,Transformer fault
+OUT01210,Canal Feeder,01/03/2025 14:25,01/03/2025 15:13,Line fault
+OUT01211,Canal Feeder,2025-03-09 17:20,2025-03-09 19:24,Planned maintenance
+OUT01212,Canal Feeder,2025-03-08 19:10,2025-03-08 19:42,Storm
+OUT01213,Canal Feeder,2025-04-20 02:55,2025-04-20 04:07,Transformer fault
+OUT01214,Canal Feeder,2025-04-12 00:50,2025-04-12 01:30,Transformer fault
+OUT01215,Canal Feeder,2025-04-27 23:45,2025-04-28 01:33,Transformer fault
+OUT01216,Canal Feeder,2025-05-11 05:20,2025-05-11 08:03,Overload
+OUT01217,Canal Feeder,2025-05-05 02:45,2025-05-05 04:19,Storm
+OUT01218,Canal Feeder,2025-06-22 05:35,2025-06-22 11:05,Overload
+OUT01219,Canal Feeder,2025-06-21 18:10,2025-06-21 18:33,Transformer fault
+OUT01220,Canal Feeder,2025-06-28 22:55,2025-06-29 00:38,Overload
+OUT01221,Canal Feeder,2025-06-09 04:20,2025-06-09 05:55,Overload
+OUT01222,Canal Feeder,2025-06-28 06:25,2025-06-28 06:48,Overload
+OUT01223,Canal Feeder,2025-06-09 23:10,2025-06-09 23:54,Cable damage
+OUT01224,CANAL FEEDER,23/07/2025 09:40,23/07/2025 10:28,Transformer fault
+OUT01225,Canal Feeder,2025-07-06 20:45,2025-07-06 23:06,Cable damage
+OUT01226,Canal Feeder,2025-07-11 21:25,2025-07-11 22:30,Storm
+OUT01227,Canal Feeder,2025-07-19 07:50,,Storm
+OUT01228,Canal Feeder,2025-07-21 19:25,2025-07-21 20:36,Transformer fault
+OUT01229,Canal Feeder,2025-07-18 10:10,2025-07-18 10:50,Overload
+OUT01230,Canal Feeder,2025-07-10 17:25,2025-07-10 20:02,Overload
+OUT01230,Canal Feeder,2025-07-10 17:25,2025-07-10 20:02,Overload
+OUT01231,Canal Feeder,2025-07-18 08:35,2025-07-18 09:36,Overload
+OUT01232,Canal Feeder,2025-07-06 19:55,2025-07-06 20:59,Overload
+OUT01232,Canal Feeder,2025-07-06 19:55,2025-07-06 20:59,Overload
+OUT01233,Canal Feeder,2025-08-13 12:05,2025-08-13 14:47,Overload
+OUT01234,Canal Feeder,2025-08-05 14:25,2025-08-05 14:56,Storm
+OUT01235,Canal Feeder,2025-08-19 20:35,2025-08-19 23:44,Line fault
+OUT01236,Canal Feeder,2025-08-12 21:10,2025-08-12 23:15,Overload
+OUT01237,Canal Feeder,2025-08-19 11:00,2025-08-19 11:49,Transformer fault
+OUT01238,Canal Feeder,2025-08-11 14:30,2025-08-11 15:57,Cable damage
+OUT01239,Canal Feeder,2025-08-07 08:45,2025-08-07 12:02,Transformer fault
+OUT01240,Canal Feeder,2025-08-25 04:05,2025-08-25 05:38,Overload
+OUT01241,Canal Feeder,2025-09-30 08:25,2025-09-30 09:51,Overload
+OUT01242,Canal Feeder,2025-09-08 19:10,2025-09-08 19:56,Transformer fault
+OUT01243,Canal Feeder,2025-09-20 10:00,2025-09-20 11:27,Line fault
+OUT01244,Canal Feeder,10/09/2025 03:40,10/09/2025 05:33,Cable damage
+OUT01245,Canal Feeder,2025-09-07 06:40,2025-09-07 07:52,Planned maintenance
+OUT01246,Canal Feeder,2025-09-10 08:15,2025-09-10 10:03,Overload
+OUT01247,Canal Feeder,2025-09-16 11:05,2025-09-16 16:03,overload
+OUT01248,Canal Feeder,2025-09-06 14:50,2025-09-06 16:05,Overload
+OUT01249,Canal Feeder,07/09/2025 00:45,07/09/2025 01:26,Line fault
+OUT01250,Canal Feeder,2025-10-23 01:20,2025-10-23 03:13,Planned maintenance
+OUT01251,Canal Feeder,01/10/2025 22:40,02/10/2025 01:24,Overload
+OUT01252,Canal Feeder,2025-10-04 04:30,2025-10-04 05:27,Planned maintenance
+OUT01253,Canal Feeder,2025-10-30 02:45,2025-10-30 03:24,Planned maintenance
+OUT01254,Canal Feeder,16/10/2025 16:10,16/10/2025 16:54,Line fault
+OUT01255,Canal Feeder,2025-10-08 04:45,2025-10-08 07:32,Transformer fault
+OUT01255,Canal Feeder,2025-10-08 04:45,2025-10-08 07:32,Transformer fault
+OUT01256,Canal Feeder,29/11/2025 03:50,29/11/2025 04:52,Transformer fault
+OUT01257,CANAL FEEDER,2025-11-17 05:05,2025-11-17 05:47,Line fault
+OUT01258,Canal Feeder,2025-12-18 14:40,2025-12-18 16:10,Planned maintenance
+OUT01259,Canal Feeder,2025-12-19 04:15,2025-12-19 05:36,Planned maintenance
+OUT01260,Canal Feeder,11/12/2025 05:15,11/12/2025 07:24,Planned maintenance
+OUT01261,Canal Fdr,2025-12-12 22:05,2025-12-12 22:24,Planned maintenance
+OUT01262,Windmill Feeder,03/01/2025 08:30,03/01/2025 09:41,Overload
+OUT01263,Windmill Feeder,2025-01-02 22:10,2025-01-02 23:27,Planned maintenance
+OUT01264,Windmill Feeder,2025-01-15 05:15,2025-01-15 04:20,Line fault
+OUT01265,Windmill Feeder,2025-02-28 12:30,2025-02-28 16:29,Transformer fault
+OUT01266,Windmill Feeder,2025-02-28 02:10,,Overload
+OUT01267,Windmill Feeder,2025-02-15 08:15,2025-02-15 09:39,Line fault
+OUT01268,Windmill Feeder,02/02/2025 06:15,02/02/2025 07:54,Line fault
+OUT01269,Windmill Feeder,2025-02-15 12:55,2025-02-15 14:08,Planned maintenance
+OUT01270,Windmill Feeder,22/03/2025 10:55,22/03/2025 11:25,Storm
+OUT01271,Windmill Feeder,2025-03-30 23:45,2025-03-31 00:12,Transformer fault
+OUT01272,Windmill Feeder  ,2025-03-01 20:25,2025-03-01 21:09,Cable damage
+OUT01273,Windmill Feeder,2025-03-16 23:05,2025-03-17 01:36,Planned maintenance
+OUT01274,Windmill Feeder,2025-03-12 16:15,2025-03-12 19:19,Transformer fault
+OUT01274,Windmill Feeder,2025-03-12 16:15,2025-03-12 19:19,Transformer fault
+OUT01275,Windmill Feeder,2025-03-31 22:03,2025-03-31 20:45,Transformer fault
+OUT01276,Windmill Feeder,2025-03-03 15:30,2025-03-03 17:01,Cable damage
+OUT01277,Windmill Feeder,2025-04-17 09:35,2025-04-17 10:38,Planned maintenance
+OUT01278,Windmill Feeder,2025-04-10 08:25,2025-04-10 10:10,Overload
+OUT01279,Windmill Feeder,2025-04-27 03:10,2025-04-27 03:54,Cable damage
+OUT01280,Windmill Feeder,2025-05-17 08:25,2025-05-17 09:00,Line fault
+OUT01281,Windmill Feeder,2025-05-18 03:55,2025-05-18 05:02,Transformer fault
+OUT01282,Windmill Feeder,2025-05-30 21:50,2025-05-30 23:20,Planned maintenance
+OUT01283,Windmill Feeder,2025-05-22 20:30,2025-05-22 21:06,Planned maintenance
+OUT01284,Windmill Feeder,2025-05-25 23:05,2025-05-26 00:34,Overload
+OUT01285,Windmill Feeder,2025-06-23 04:00,2025-06-23 06:11,Overload
+OUT01286,Windmill Feeder,2025-06-20 16:10,,Cable damage
+OUT01287,Windmill Feeder,2025-06-02 13:00,2025-06-02 13:21,Line fault
+OUT01288,Windmill Feeder,2025-06-27 21:50,2025-06-27 22:49,Line fault
+OUT01289,Windmill Feeder,2025-06-30 06:25,2025-06-30 07:30,Line fault
+OUT01290,Windmill Feeder,2025-06-28 09:45,2025-06-28 12:31,Cable damage
+OUT01291,Windmill Feeder,2025-06-10 09:50,2025-06-10 12:14,Overload
+OUT01292,Windmill Feeder,2025-06-22 18:45,2025-06-22 20:39,Overload 
+OUT01293,Windmill Feeder,2025-06-30 17:20,2025-06-30 19:26,Transformer fault
+OUT01294,Windmill Feeder,2025-06-10 19:35,2025-06-10 23:48,Overload
+OUT01295,Windmill Feeder,2025-06-11 23:00,2025-06-12 00:49,Overload
+OUT01296,Windmill Feeder,2025-06-30 07:10,2025-06-30 09:20,Overload
+OUT01297,Windmill Feeder,2025-07-03 19:35,2025-07-03 20:08,Line fault
+OUT01298,Windmill Feeder,2025-07-03 20:40,2025-07-03 21:10,Planned maintenance
+OUT01299,Windmill Feeder,2025-07-31 16:15,2025-07-31 18:19,Overload
+OUT01300,Windmill Feeder,2025-07-08 03:30,2025-07-08 04:27,Cable damage
+OUT01301,Windmill Feeder,2025-07-13 02:30,2025-07-13 04:27,Overload
+OUT01302,Windmill Feeder,2025-08-02 04:45,,Storm
+OUT01303,Windmill Feeder,04/08/2025 16:50,04/08/2025 18:46,Overload
+OUT01304,Windmill-Feeder,2025-08-17 20:30,2025-08-17 22:51,Overload
+OUT01305,Windmill Feeder,2025-08-05 14:59,2025-08-05 14:15,Transformer fault
+OUT01306,Windmill Feeder,2025-09-07 14:00,2025-09-07 14:54,Cable damage
+OUT01307,Windmill Feeder,2025-09-28 10:10,2025-09-28 11:25,Transformer fault
+OUT01308,Windmill Feeder,25/10/2025 23:10,25/10/2025 23:40,Storm
+OUT01309,Windmill Feeder,2025-11-28 06:05,2025-11-28 07:06,Storm
+OUT01310,Windmill Feeder,2025-11-15 21:10,2025-11-15 22:09,Overload
+OUT01311,Windmill Feeder,2025-12-08 15:20,2025-12-08 16:28,Storm
+OUT01312,Windmill Feeder,2025-12-25 15:30,2025-12-25 16:32,Cable damage
+OUT01312,Windmill Feeder,2025-12-25 15:30,2025-12-25 16:32,Cable damage
+OUT01313,Windmill Feeder,2025-12-23 07:31,2025-12-23 04:10,Planned maintenance
+OUT01314,Harvest Feeder,2025-01-20 16:55,2025-01-20 17:34,Planned maintenance
+OUT01315,Harvest Feeder,04/01/2025 01:05,04/01/2025 01:24,Storm
+OUT01316,Harvest Feeder,2025-01-06 02:05,2025-01-06 02:31,Cable damage
+OUT01317,Harvest Feeder,2025-01-08 02:55,2025-01-08 04:23,Line fault
+OUT01318,Harvest Feeder,2025-01-02 11:10,2025-01-02 15:14,Cable damage
+OUT01319,Harvest Feeder,2025-01-06 17:15,2025-01-06 17:58,Cable damage
+OUT01320,Harvest Feeder,2025-01-26 15:45,,Transformer fault
+OUT01321,Harvest Feeder,2025-02-14 11:20,2025-02-14 12:35,Planned maintenance
+OUT01322,Harvest Feeder,2025-02-24 18:55,2025-02-24 21:48,Transformer fault
+OUT01323,Harvest Feeder,07/03/2025 02:15,07/03/2025 02:57,Line fault
+OUT01323,Harvest Feeder,07/03/2025 02:15,07/03/2025 02:57,Line fault
+OUT01324,Harvest Feeder,2025-04-09 13:00,2025-04-09 13:43,Transformer fault
+OUT01325,Harvest Feeder,2025-04-19 15:45,2025-04-19 17:00,Cable damage
+OUT01326,Harvest Feeder,2025-04-18 23:28,2025-04-18 21:15,Line fault
+OUT01327,Harvest Feeder,2025-04-12 12:30,2025-04-12 13:08,Storm
+OUT01328,Harvest Feeder,2025-04-01 21:30,2025-04-01 22:58,Planned maintenance
+OUT01328,Harvest Feeder,2025-04-01 21:30,2025-04-01 22:58,Planned maintenance
+OUT01329,Harvest Feeder,22/04/2025 05:00,22/04/2025 05:43,Cable damage
+OUT01330,Harvest Feeder,2025-04-28 10:20,2025-04-28 11:02,Cable damage
+OUT01331,Harvest Feeder,2025-05-16 03:25,2025-05-16 06:02,Overload
+OUT01332,Harvest Feeder,2025-05-01 04:45,2025-05-01 05:12,Storm
+OUT01333,Harvest Feeder,2025-05-22 14:05,2025-05-22 16:16,Planned maintenance
+OUT01334,Harvest Feeder,06/05/2025 18:45,06/05/2025 19:52,Line fault
+OUT01335,Harvest Feeder,2025-06-07 00:50,2025-06-07 01:22,Cable damage
+OUT01336,Harvest Feeder,2025-06-01 14:20,2025-06-01 15:47,Storm
+OUT01337,Harvest Feeder,09/06/2025 06:10,09/06/2025 07:18,Planned maintenance
+OUT01338,Harvest Feeder,2025-06-11 02:10,2025-06-11 04:01,Transformer fault
+OUT01339,Harvest Feeder,2025-06-04 07:40,2025-06-04 09:49,Storm
+OUT01340,Harvest Feeder,10/06/2025 08:05,10/06/2025 11:00,Cable damage
+OUT01341,Harvest Feeder,11/07/2025 04:00,11/07/2025 06:35,Planned maintenance
+OUT01342,Harvest Feeder,2025-07-20 11:35,2025-07-20 13:38,Cable damage
+OUT01343,Harvest Feeder,2025-07-02 05:00,2025-07-02 06:38,Planned maintenance
+OUT01344,Harvest Feeder,2025-07-26 11:50,2025-07-26 12:25,Transformer fault
+OUT01345,Harvest Feeder,2025-08-18 04:15,2025-08-18 05:03,Storm
+OUT01346,Harvest Feeder,28/08/2025 20:50,28/08/2025 21:42,Line fault
+OUT01347,Harvest Feeder,2025-08-31 13:20,2025-08-31 16:48,Storm
+OUT01348,Harvest Feeder,2025-08-05 00:20,2025-08-05 01:16,Planned maintenance
+OUT01349,Harvest Feeder,2025-09-24 11:20,2025-09-24 12:28,Planned maintenance
+OUT01350,Harvest Feeder,2025-09-11 04:10,2025-09-11 04:44,Storm
+OUT01351,Harvest Feeder,2025-09-28 18:40,2025-09-28 19:38,Transformer fault
+OUT01352,Harvest Feeder,2025-10-08 08:25,2025-10-08 09:26,Planned maintenance
+OUT01353,Harvest Feeder,2025-10-02 18:05,2025-10-02 18:36,Transformer fault
+OUT01354,Harvest Feeder,2025-10-23 07:30,2025-10-23 08:45,Transformer fault
+OUT01355,Harvest Feeder,2025-11-01 23:05,2025-11-01 23:54,Planned maintenance
+OUT01356,Harvest Feeder,2025-11-27 23:50,2025-11-28 01:11,Storm
+OUT01357,Harvest Feeder,2025-11-27 21:20,2025-11-27 22:17,Cable damage
+OUT01357,Harvest Feeder,2025-11-27 21:20,2025-11-27 22:17,Cable damage
+OUT01358,Harvest Feeder,2025-11-08 23:50,2025-11-09 02:19,Transformer fault
+OUT01359,Harvest Feeder,2025-12-03 15:35,2025-12-03 18:50,Planned maintenance
+OUT01360,Harvest Feeder,2025-12-30 16:50,2025-12-30 18:40,Line fault
+OUT01361,Harvest Feeder,2025-12-31 12:50,2025-12-31 14:00,Cable damage
+OUT01362,Harvest Feeder,2025-12-25 12:30,2025-12-25 14:24,Storm
+OUT01363,Tubewell Feeder,2025-01-21 05:30,2025-01-21 06:53,Cable damage
+OUT01364,Tubewell Feeder,2025-01-31 11:05,2025-01-31 14:50,Line fault
+OUT01365,Tubewell Feeder,2025-02-18 02:25,2025-02-18 04:23,Storm
+OUT01366,Tubewell Feeder,2025-02-20 14:00,2025-02-20 15:41,Line fault
+OUT01367,Tubewell Feeder,2025-02-06 22:20,2025-02-06 23:17,Transformer fault
+OUT01368,Tubewell Feeder,2025-03-27 07:20,2025-03-27 10:15,Storm
+OUT01369,Tubewell Feeder,2025-03-09 06:45,2025-03-09 08:32,Line fault
+OUT01370,Tubewell Feeder,2025-04-17 22:05,2025-04-17 22:54,Planned maintenance
+OUT01371,Tubewell Feeder,2025-04-24 01:50,,Storm
+OUT01372,Tubewell Feeder,2025-04-23 15:00,2025-04-23 17:19,Planned maintenance 
+OUT01373,Tubewell Feeder,2025-04-26 02:20,2025-04-26 03:16,Storm
+OUT01374,Tubewell Feeder,2025-05-21 18:05,2025-05-21 19:36,LINE FAULT
+OUT01375,Tubewell Feeder,2025-05-12 20:55,2025-05-12 22:20,Overload
+OUT01376,Tubewell Feeder,2025-05-31 19:15,2025-05-31 21:03,Overload
+OUT01377,Tubewell Feeder,2025-05-12 01:25,2025-05-12 01:49,Line fault
+OUT01378,Tubewell Feeder,2025-05-11 06:20,2025-05-11 08:56,Line fault
+OUT01379,Tubewell Feeder,2025-05-17 16:20,2025-05-17 18:22,Overload
+OUT01380,Tubewell Feeder,24/05/2025 06:45,24/05/2025 08:08,Cable damage
+OUT01381,Tubewell Feeder,2025-05-26 12:45,2025-05-26 13:40,Cable damage
+OUT01382,Tubewell Feeder,2025-05-02 10:10,2025-05-02 12:02,Overload
+OUT01383,Tubewell Feeder,2025-05-11 06:35,2025-05-11 06:55,Cable damage
+OUT01384,Tubewell Feeder,20/05/2025 01:25,20/05/2025 03:29,Overload
+OUT01385,Tubewell Feeder,2025-05-24 18:25,2025-05-24 19:46,Planned maintenance
+OUT01386,Tubewell Feeder,2025-06-11 01:30,2025-06-11 06:45,Transformer fault
+OUT01387,Tubewell Feeder,2025-06-25 20:50,2025-06-26 00:14,Overload
+OUT01388,Tubewell Feeder  ,2025-06-09 09:10,2025-06-09 11:10,Transformer fault
+OUT01389,Tubewell Feeder,2025-06-24 05:15,2025-06-24 06:33,Cable damage
+OUT01390,Tubewell Feeder,2025-06-01 16:40,2025-06-01 18:21,Overload
+OUT01391,Tubewell Fdr,2025-06-04 00:55,2025-06-04 01:13,Storm
+OUT01392,Tubewell Feeder,2025-06-30 19:35,2025-06-30 19:49,Planned maintenance
+OUT01393,Tubewell Feeder,2025-06-26 16:35,2025-06-26 17:12,Transformer fault
+OUT01394,Tubewell Feeder,2025-06-05 01:30,2025-06-05 03:45,Overload
+OUT01395,Tubewell Feeder,2025-06-24 23:55,2025-06-25 00:26,Line fault
+OUT01396,Tubewell Feeder,04/06/2025 18:05,04/06/2025 21:02,Line fault
+OUT01397,Tubewell Feeder  ,2025-07-12 04:35,2025-07-12 05:45,Overload
+OUT01398,Tubewell Feeder,2025-07-23 11:30,2025-07-23 12:53,Overload
+OUT01399,Tubewell Feeder,2025-07-18 23:00,2025-07-19 00:56,Transformer fault
+OUT01400,Tubewell Feeder,2025-07-04 02:20,2025-07-04 04:45,Overload
+OUT01401,Tubewell Feeder,2025-07-06 00:45,2025-07-06 01:44,Storm
+OUT01402,Tubewell Feeder,2025-07-14 21:15,2025-07-14 22:36,LINE FAULT
+OUT01403,Tubewell Feeder,2025-07-31 11:00,2025-07-31 12:01,Overload
+OUT01404,Tubewell Feeder,2025-07-04 00:20,2025-07-04 01:58,Overload
+OUT01405,Tubewell Feeder,2025-07-22 21:50,2025-07-23 00:54,Overload
+OUT01406,Tubewell Feeder,2025-07-07 14:05,2025-07-07 14:52,Line fault
+OUT01407,Tubewell Feeder,2025-07-05 05:55,2025-07-05 07:41,Storm
+OUT01408,Tubewell Feeder,2025-07-25 11:25,2025-07-25 14:16,Overload
+OUT01408,Tubewell Feeder,2025-07-25 11:25,2025-07-25 14:16,Overload
+OUT01409,Tubewell Feeder,2025-07-24 02:15,2025-07-24 02:41,Overload
+OUT01410,Tubewell Feeder,23/08/2025 21:45,23/08/2025 22:47,Cable damage
+OUT01411,Tubewell Feeder,2025-08-01 13:50,2025-08-01 14:04,line fault
+OUT01412,Tubewell Feeder,2025-08-31 04:40,2025-08-31 06:02,Line fault
+OUT01413,Tubewell Feeder,2025-08-12 03:45,2025-08-12 04:11,Transformer fault
+OUT01414,Tubewell Feeder,18/08/2025 15:55,18/08/2025 19:47,Overload
+OUT01415,Tubewell Feeder,2025-08-14 01:55,2025-08-14 03:25,Overload
+OUT01416,Tubewell Feeder,06/08/2025 00:05,06/08/2025 00:45,Overload
+OUT01417,Tubewell Feeder,22/08/2025 03:25,22/08/2025 04:53,Overload
+OUT01418,Tubewell Feeder,2025-09-07 09:30,2025-09-07 12:36,Storm
+OUT01419,Tubewell Feeder,07/09/2025 09:05,07/09/2025 12:49,Overload
+OUT01420,Tubewell Feeder,17/09/2025 17:10,17/09/2025 18:04,Storm
+OUT01421,Tubewell Feeder,2025-09-16 19:35,2025-09-16 20:36,Cable damage
+OUT01422,Tubewell Feeder,2025-11-25 01:40,2025-11-25 02:35,Planned maintenance
+OUT01423,Tubewell Feeder,18/11/2025 20:40,18/11/2025 21:30,Storm
+OUT01424,Tubewell Feeder,2025-11-14 19:30,2025-11-14 22:17,Planned maintenance
+OUT01425,Tubewell Feeder,2025-12-29 07:25,2025-12-29 08:12,Transformer fault
+OUT01426,tubewell feeder,2025-12-17 06:10,2025-12-17 12:30,storm
+OUT01427,Tubewell Feeder,2025-12-11 16:55,2025-12-11 18:24,Transformer fault
+OUT01428,Tubewell Feeder,2025-12-05 08:05,2025-12-05 09:24,Transformer fault
+OUT01429,Brick Kiln Feeder,2025-01-28 16:40,2025-01-28 17:46,Cable damage
+OUT01430,Brick Kiln Feeder,2025-01-14 18:45,2025-01-14 20:02,Cable damage
+OUT01431,brick kiln feeder,2025-01-23 16:40,2025-01-23 18:07,Line fault
+OUT01432,Brick Kiln Feeder,2025-01-06 01:35,2025-01-06 03:23,Storm
+OUT01433,Brick Kiln Feeder,2025-02-04 03:15,2025-02-04 06:06,Line fault
+OUT01434,Brick Kiln Feeder,2025-02-21 09:45,2025-02-21 10:48,Cable damage
+OUT01435,Brick Kiln Feeder,2025-02-19 04:45,2025-02-19 05:13,Storm
+OUT01436,Brick Kiln Feeder,2025-02-02 08:55,2025-02-02 09:26,Planned maintenance
+OUT01437,Brick Kiln Feeder,22/02/2025 09:40,22/02/2025 10:24,Cable damage
+OUT01438,Brick Kiln Feeder,2025-02-08 02:55,2025-02-08 03:21,Line fault
+OUT01439,Brick Kiln Feeder,2025-03-20 06:40,2025-03-20 13:17,CABLE DAMAGE
+OUT01440,Brick Kiln Feeder,2025-03-19 03:35,2025-03-19 04:24,Planned maintenance
+OUT01441,Brick Kiln Feeder,2025-04-23 17:50,2025-04-23 18:01,Cable damage
+OUT01442,Brick Kiln Feeder,2025-04-28 12:00,2025-04-28 12:47,Planned maintenance
+OUT01443,Brick Kiln Feeder,2025-04-01 03:00,2025-04-01 05:59,Storm
+OUT01444,Brick Kiln Feeder,2025-04-07 00:40,2025-04-07 03:10,Cable damage 
+OUT01445,Brick Kiln Feeder,2025-04-14 15:10,2025-04-14 15:40,Line fault
+OUT01446,Brick Kiln Feeder  ,2025-04-28 01:45,2025-04-28 02:25,Cable damage
+OUT01447,Brick Kiln Feeder,2025-04-06 22:00,2025-04-07 03:55,Overload 
+OUT01448,Brick Kiln Feeder,2025-04-06 08:50,2025-04-06 09:13,Overload
+OUT01449,Brick Kiln Feeder,2025-05-18 16:40,2025-05-18 17:24,Cable damage
+OUT01450,Brick Kiln Feeder,2025-05-13 05:05,2025-05-13 05:54,Cable damage 
+OUT01451,Brick Kiln Feeder,2025-05-19 00:45,2025-05-19 03:23,Transformer fault
+OUT01452,Brick Kiln Feeder,2025-05-05 17:55,2025-05-05 23:55,Overload
+OUT01453,Brick Kiln Feeder,03/05/2025 00:00,03/05/2025 00:36,Planned maintenance
+OUT01454,Brick Kiln Feeder,2025-05-25 12:25,2025-05-25 13:28,Cable damage
+OUT01455,Brick-Kiln-Feeder,2025-05-10 17:10,2025-05-10 17:59,Planned maintenance
+OUT01456,Brick Kiln Feeder,2025-05-21 21:40,2025-05-21 22:28,Storm
+OUT01457,Brick Kiln Feeder,2025-05-05 23:35,2025-05-06 00:11,Transformer fault
+OUT01458,Brick Kiln Feeder,2025-05-14 04:55,2025-05-14 06:06,Cable damage
+OUT01459,Brick Kiln Feeder,2025-05-03 05:50,2025-05-03 06:41,Storm
+OUT01460,Brick Kiln,2025-06-05 05:00,2025-06-05 06:45,Overload
+OUT01461,Brick Kiln Feeder,2025-06-01 08:15,2025-06-01 09:56,Overload
+OUT01462,Brick Kiln Feeder,2025-06-24 05:10,2025-06-24 08:07,Overload 
+OUT01463,Brick Kiln Feeder,2025-06-04 03:15,2025-06-04 04:01,Storm
+OUT01464,Brick Kiln Feeder,2025-06-18 09:15,2025-06-18 10:00,transformer fault
+OUT01465,Brick Kiln Feeder,2025-06-15 13:35,2025-06-15 13:59,Overload
+OUT01466,Brick Kiln Feeder,2025-06-24 19:10,2025-06-24 19:37,Overload
+OUT01467,Brick Kiln Feeder,2025-06-29 16:40,2025-06-29 17:33,Overload
+OUT01468,Brick Kiln Feeder,2025-06-22 10:00,2025-06-22 11:29,Transformer fault
+OUT01469,Brick Kiln Feeder,2025-06-10 13:30,2025-06-10 15:37,Overload
+OUT01470,Brick Kiln Feeder,2025-06-02 13:45,2025-06-02 15:45,Storm
+OUT01471,Brick Kiln Feeder,2025-07-03 00:25,2025-07-03 07:41,Overload
+OUT01472,Brick Kiln Feeder,2025-07-12 22:50,2025-07-12 23:36,Overload
+OUT01473,Brick Kiln Feeder,29/07/2025 11:10,29/07/2025 12:03,Line fault
+OUT01474,Brick Kiln Feeder,2025-07-05 16:10,2025-07-05 17:24,Overload
+OUT01475,Brick Kiln Feeder,2025-07-09 08:00,2025-07-09 11:04,Overload 
+OUT01476,Brick Kiln Feeder,01/07/2025 08:10,01/07/2025 09:18,OVERLOAD
+OUT01477,Brick Kiln Fdr,2025-07-20 11:15,2025-07-20 14:26,Overload
+OUT01478,Brick Kiln Feeder,2025-07-20 10:25,2025-07-20 13:01,Cable damage
+OUT01479,Brick Kiln Feeder,2025-07-29 15:40,2025-07-29 16:13,Overload
+OUT01480,Brick Kiln Feeder,2025-07-05 14:00,2025-07-05 16:57,Overload
+OUT01481,Brick Kiln Feeder,2025-07-25 18:50,2025-07-25 19:14,Transformer fault
+OUT01482,Brick Kiln Feeder,2025-07-17 09:20,2025-07-17 11:02,Overload
+OUT01483,Brick Kiln Feeder,2025-08-11 05:35,2025-08-11 06:08,Overload
+OUT01484,Brick Kiln Fdr,2025-08-10 21:50,2025-08-11 01:27,Planned maintenance
+OUT01485,Brick Kiln Feeder,2025-08-15 06:00,2025-08-15 06:50,Transformer fault
+OUT01486,Brick Kiln Feeder,2025-08-01 00:50,2025-08-01 03:49,Overload
+OUT01487,Brick Kiln Feeder,2025-08-13 01:25,2025-08-13 02:31,Line fault
+OUT01488,Brick Kiln Feeder,2025-08-15 23:55,2025-08-16 02:30,Overload
+OUT01489,Brick Kiln Feeder,2025-08-27 19:05,2025-08-27 19:37,Planned maintenance
+OUT01490,Brick Kiln Feeder,2025-08-18 23:25,2025-08-19 01:35,Transformer fault
+OUT01491,Brick Kiln Feeder,2025-08-22 20:00,2025-08-22 21:14,Cable damage
+OUT01492,Brick Kiln Feeder,2025-09-15 16:45,2025-09-15 17:46,Storm
+OUT01493,Brick Kiln Feeder,2025-09-12 08:40,2025-09-12 10:21,Overload
+OUT01494,Brick Kiln Feeder,2025-09-22 06:20,2025-09-22 10:02,Overload
+OUT01495,Brick Kiln Feeder,2025-09-16 17:25,2025-09-16 17:57,Transformer fault
+OUT01496,Brick Kiln Feeder,2025-09-04 13:05,2025-09-04 14:41,Overload
+OUT01497,Brick Kiln Feeder,2025-09-01 08:45,2025-09-01 09:49,Overload
+OUT01498,Brick Kiln Feeder,2025-09-10 22:45,2025-09-10 23:42,Storm
+OUT01499,Brick Kiln Feeder,18/09/2025 20:45,18/09/2025 21:45,Transformer fault
+OUT01500,Brick Kiln Feeder,2025-09-26 02:40,2025-09-26 03:30,line fault
+OUT01501,Brick Kiln Feeder,2025-09-26 05:55,2025-09-26 06:22,TRANSFORMER FAULT
+OUT01502,Brick Kiln Feeder,2025-09-11 12:00,2025-09-11 12:44,Planned maintenance
+OUT01503,Brick Kiln Feeder,2025-10-31 23:00,2025-11-01 00:06,Overload
+OUT01504,Brick Kiln Feeder,2025-10-04 17:15,2025-10-04 19:09,Cable damage
+OUT01505,Brick Kiln Feeder,26/10/2025 01:25,26/10/2025 03:18,Storm
+OUT01506,Brick Kiln Feeder,2025-10-12 01:40,2025-10-12 02:31,Storm
+OUT01507,Brick Kiln Feeder,2025-10-26 09:50,2025-10-26 10:41,Overload
+OUT01508,Brick Kiln Feeder,2025-10-03 07:05,2025-10-03 11:44,Cable damage
+OUT01509,Brick Kiln Feeder,2025-10-04 22:55,2025-10-05 00:13,Storm
+OUT01510,Brick Kiln Feeder,2025-10-18 10:15,2025-10-18 10:58,Storm
+OUT01511,Brick Kiln Feeder,2025-11-12 12:30,2025-11-12 13:08,Cable damage
+OUT01512,Brick Kiln Feeder,07/11/2025 08:30,07/11/2025 09:06,Line fault
+OUT01513,Brick Kiln Feeder,2025-11-09 07:25,2025-11-09 08:03,Planned maintenance
+OUT01514,Brick Kiln,2025-11-03 06:45,2025-11-03 08:54,Transformer fault
+OUT01515,Brick Kiln Feeder,21/12/2025 19:40,21/12/2025 21:47,Transformer fault
+OUT01516,Brick Kiln Feeder,2025-12-23 03:00,2025-12-23 03:48,Cable damage
+OUT01517,Brick Kiln Feeder,26/12/2025 08:35,26/12/2025 09:04,Transformer fault
+OUT01518,Brick Kiln Feeder,2025-12-28 10:40,2025-12-28 11:21,Transformer fault
+OUT01518,Brick Kiln Feeder,2025-12-28 10:40,2025-12-28 11:21,Transformer fault
+OUT01519,Brick Kiln Feeder,2025-12-27 23:30,2025-12-28 01:22,Planned maintenance
+OUT01520,BRICK KILN FEEDER,2025-12-20 10:40,2025-12-20 15:48,Cable damage
+OUT01521,Brick Kiln Feeder,02/12/2025 05:00,02/12/2025 08:11,Overload
+OUT01522,Brick Kiln Feeder,2025-12-29 10:40,2025-12-29 12:29,Overload
+OUT01523,Well Side Feeder,2025-01-17 20:00,2025-01-17 21:31,Planned maintenance
+OUT01524,Well Side Feeder,2025-01-03 18:10,2025-01-03 19:00,Cable damage
+OUT01525,Well Side Feeder,2025-01-12 17:05,2025-01-12 18:37,Overload
+OUT01526,Well Side Feeder,2025-01-25 05:45,2025-01-25 06:02,Transformer fault
+OUT01527,Well Side Feeder,2025-02-02 02:50,2025-02-02 03:47,Transformer fault
+OUT01528,Well Side Feeder,2025-02-24 11:15,2025-02-24 13:33,Line fault
+OUT01529,Well Side Feeder,2025-02-22 13:05,2025-02-22 14:02,Line fault
+OUT01530,Well Side Feeder,2025-02-28 16:21,2025-02-28 12:45,Line fault
+OUT01531,Well Side Feeder,05/03/2025 00:25,05/03/2025 01:21,Cable damage
+OUT01532,Well Side Feeder,2025-03-18 05:45,2025-03-18 07:19,Storm
+OUT01533,Well Side Feeder,15/03/2025 09:15,15/03/2025 10:03,Storm
+OUT01534,Well Side Feeder,2025-03-13 23:10,2025-03-14 00:23,Planned maintenance
+OUT01535,Well Side Feeder,2025-03-21 18:05,2025-03-21 19:16,transformer fault
+OUT01536,Well Side Feeder,2025-04-29 14:20,2025-04-29 14:55,Overload
+OUT01537,Well Side Feeder,2025-04-17 04:25,2025-04-17 10:43,Overload
+OUT01538,Well Side Feeder,2025-04-29 09:30,2025-04-29 11:09,Line fault
+OUT01539,Well Side Feeder,2025-04-09 13:00,2025-04-09 13:15,Cable damage
+OUT01540,Well Side Feeder,2025-05-18 18:20,2025-05-18 20:04,Cable damage
+OUT01541,Well Side Feeder,2025-05-28 07:47,2025-05-28 07:10,Cable damage
+OUT01542,Well Side Feeder,2025-05-08 18:45,2025-05-08 21:09,Storm
+OUT01543,Well Side Feeder,2025-05-09 18:40,2025-05-09 19:55,Planned maintenance
+OUT01544,Well Side Feeder,2025-05-05 07:10,2025-05-05 08:59,Overload
+OUT01545,Well Side Feeder,2025-05-11 07:00,2025-05-11 07:49,Cable damage
+OUT01546,Well Side Feeder,2025-05-16 12:05,2025-05-16 13:41,Line fault
+OUT01547,Well Side Feeder,2025-06-18 05:00,2025-06-18 06:34,Overload
+OUT01548,Well Side Feeder,2025-06-14 21:30,2025-06-15 01:40,Overload
+OUT01549,Well Side Feeder,2025-06-16 22:05,2025-06-17 00:43,Planned maintenance
+OUT01550,Well Side Feeder,2025-07-23 01:00,2025-07-23 02:03,Overload
+OUT01551,Well Side Feeder,2025-07-09 01:10,2025-07-09 03:11,Overload
+OUT01552,Well Side Feeder,2025-07-31 03:30,2025-07-31 04:58,Cable damage
+OUT01553,Well Side Feeder,30/07/2025 10:25,30/07/2025 11:40,Overload
+OUT01554,Well Side Feeder,2025-07-21 09:30,2025-07-21 10:52,Overload
+OUT01555,Well Side Feeder,2025-07-26 03:50,2025-07-26 04:39,Overload
+OUT01556,Well Side Feeder,2025-07-09 22:45,2025-07-09 23:50,Cable damage
+OUT01557,Well Side Feeder,2025-07-06 20:50,2025-07-07 00:32,Planned maintenance
+OUT01558,Well Side Feeder,19/07/2025 08:55,19/07/2025 13:52,Overload
+OUT01559,Well Side Feeder,2025-07-19 12:55,2025-07-19 14:11,Overload
+OUT01560,Well Side Feeder,2025-08-24 04:10,2025-08-24 06:36,Overload
+OUT01561,Well Side Feeder,2025-08-30 08:05,2025-08-30 09:58,Transformer fault
+OUT01562,Well Side Feeder,2025-08-11 12:00,2025-08-11 12:34,Line fault
+OUT01563,Well Side Feeder,2025-08-14 08:35,2025-08-14 09:34,Planned maintenance
+OUT01564,Well Side Feeder,2025-08-08 13:15,2025-08-08 14:15,Overload
+OUT01565,Well Side Feeder,2025-08-23 14:15,2025-08-23 15:59,Overload
+OUT01566,Well Side Feeder,2025-08-09 03:00,2025-08-09 05:06,Planned maintenance
+OUT01567,Well Side Feeder,03/08/2025 15:15,03/08/2025 18:45,Planned maintenance
+OUT01568,Well Side Feeder,2025-08-12 04:00,2025-08-12 06:17,Storm
+OUT01569,Well Side Feeder,2025-08-03 22:10,2025-08-03 23:10,Storm
+OUT01570,Well Side Feeder,2025-09-05 23:10,2025-09-06 04:04,Planned maintenance
+OUT01571,Well Side Feeder,2025-09-11 06:15,2025-09-11 08:01,Overload
+OUT01572,Well Side Feeder,2025-09-25 16:00,2025-09-25 16:32,Overload
+OUT01573,Well Side Feeder,2025-09-09 23:40,2025-09-09 20:10,Transformer fault
+OUT01574,Well Side Feeder,2025-10-11 01:50,2025-10-11 03:01,Planned maintenance
+OUT01575,Well Side Feeder,2025-12-18 13:40,2025-12-18 16:12,Line fault
+OUT01576,Well Side Feeder,2025-12-14 07:20,2025-12-14 07:57,Storm
+OUT01577,Well Side Feeder,2025-12-03 03:10,2025-12-03 04:04,Transformer fault
+OUT01578,Well Side Feeder,2025-12-15 00:50,2025-12-15 01:40,Transformer fault
+OUT01579,Well Side Feeder,2025-12-21 22:55,2025-12-21 23:29,Transformer fault
+OUT01580,Well Side Feeder,2025-12-27 12:40,2025-12-27 13:46,TRANSFORMER FAULT
+OUT01581,Well Side Feeder,18/12/2025 19:20,18/12/2025 21:11,Transformer fault
+OUT01582,Pasture Feeder,2025-01-20 22:45,2025-01-20 23:48,Storm
+OUT01583,Pasture Feeder,2025-01-26 15:45,2025-01-26 16:45,Transformer fault
+OUT01584,Pasture Feeder,2025-01-08 16:25,2025-01-08 17:36,Transformer fault
+OUT01585,Pasture Feeder,2025-01-08 11:55,2025-01-08 14:28,Cable damage
+OUT01586,Pasture Feeder,2025-01-01 03:40,2025-01-01 04:49,Cable damage
+OUT01587,Pasture Feeder,2025-04-08 16:35,2025-04-08 20:29,Transformer fault
+OUT01588,Pasture Feeder,2025-04-06 20:25,2025-04-06 21:16,Line fault
+OUT01589,Pasture Feeder,2025-04-30 11:10,2025-04-30 11:35,Transformer fault
+OUT01590,Pasture Feeder,2025-04-30 17:30,2025-04-30 18:09,Planned maintenance
+OUT01591,Pasture Feeder,2025-04-07 04:25,2025-04-07 06:55,Overload
+OUT01592,Pasture Feeder,2025-05-12 09:15,2025-05-12 11:32,Planned maintenance
+OUT01593,Pasture Feeder,2025-05-14 14:20,2025-05-14 15:40,Storm
+OUT01594,Pasture Feeder,2025-05-17 03:10,2025-05-17 04:19,Planned maintenance
+OUT01595,Pasture Feeder,2025-06-03 13:20,2025-06-03 14:28,Cable damage
+OUT01596,Pasture Feeder,2025-06-15 15:25,2025-06-15 16:22,Storm
+OUT01597,Pasture Feeder,28/06/2025 16:10,28/06/2025 17:26,Transformer fault
+OUT01598,Pasture Feeder,2025-06-12 08:55,2025-06-12 11:37,Transformer fault 
+OUT01599,Pasture Feeder,2025-07-24 16:55,2025-07-24 17:13,Line fault
+OUT01600,Pasture Feeder,2025-07-18 10:15,2025-07-18 12:14,STORM
+OUT01601,Pasture Feeder,2025-07-01 09:30,2025-07-01 10:27,Planned maintenance
+OUT01602,Pasture Feeder,2025-07-26 08:45,2025-07-26 09:10,Line fault
+OUT01603,Pasture Feeder,2025-08-25 10:30,2025-08-25 12:37,Overload
+OUT01604,Pasture Feeder,2025-08-18 23:05,2025-08-19 01:22,Storm
+OUT01605,pasture feeder,2025-08-25 16:30,2025-08-25 18:44,Storm
+OUT01606,Pasture Feeder,2025-09-14 10:15,2025-09-14 11:09,Storm
+OUT01607,Pasture-Feeder,23/09/2025 03:25,23/09/2025 03:47,cable damage
+OUT01608,Pasture Feeder,2025-09-05 23:20,2025-09-06 00:29,Storm
+OUT01609,Pasture Feeder,2025-09-27 00:45,2025-09-27 01:26,Transformer fault
+OUT01610,Pasture Feeder,2025-10-18 15:15,2025-10-18 16:34,Planned maintenance
+OUT01611,Pasture Feeder,2025-10-03 02:25,2025-10-03 02:57,Cable damage
+OUT01612,Pasture Feeder,2025-10-01 23:35,2025-10-02 00:02,Planned maintenance
+OUT01613,Pasture Feeder,2025-10-26 07:40,2025-10-26 08:29,Cable damage
+OUT01614,Pasture Feeder,2025-10-08 19:35,2025-10-08 21:19,Storm
+OUT01615,Pasture Feeder,2025-10-08 11:35,2025-10-08 12:54,Cable damage 
+OUT01616,Pasture Feeder,2025-10-02 11:20,2025-10-02 13:36,Storm
+OUT01617,Pasture Feeder,2025-11-23 21:10,2025-11-23 22:35,Line fault
+OUT01618,Pasture Feeder,2025-11-01 13:45,2025-11-01 14:49,Transformer fault
+OUT01619,Pasture Feeder,23/11/2025 15:25,23/11/2025 16:23,Cable damage
+OUT01620,Pasture Feeder,2025-11-01 00:55,2025-11-01 01:59,Cable damage
+OUT01621,Pasture Feeder,2025-11-14 16:10,2025-11-14 17:32,Planned maintenance
+OUT01622,Pasture Feeder,03/11/2025 09:20,03/11/2025 09:39,Storm
+OUT01623,Pasture Fdr,2025-11-01 05:25,2025-11-01 06:11,Line fault
+OUT01624,Pasture Feeder,2025-12-27 22:20,2025-12-28 00:00,Line fault
+OUT01625,Pasture Feeder,2025-12-08 04:20,2025-12-08 05:51,Transformer fault
+OUT01626,Pasture Feeder,2025-12-19 13:25,2025-12-19 14:36,Planned maintenance
+OUT01627,Pasture Feeder,2025-12-13 14:05,2025-12-13 15:04,line fault
+OUT01628,Pasture Feeder,2025-12-20 13:25,2025-12-20 15:21,Planned maintenance
+OUT01629,Pasture Feeder,2025-12-01 09:20,2025-12-01 09:58,Line fault
+OUT01630,Barrage Feeder,2025-01-16 07:00,2025-01-16 08:24,Cable damage
+OUT01631,Barrage Feeder,2025-01-19 22:05,2025-01-19 23:07,Line fault
+OUT01632,Barrage Feeder,2025-01-23 04:25,2025-01-23 05:09,Cable damage
+OUT01633,Barrage Feeder,2025-01-26 08:30,2025-01-26 09:58,Line fault
+OUT01634,Barrage Feeder,2025-01-01 17:50,2025-01-01 18:32,Planned maintenance
+OUT01635,Barrage Feeder,2025-02-05 11:45,2025-02-05 12:24,Storm
+OUT01636,Barrage Feeder,2025-02-19 09:10,2025-02-19 09:56,Transformer fault
+OUT01637,Barrage Feeder,2025-02-12 17:25,2025-02-12 18:39,Line fault
+OUT01638,barrage feeder,2025-02-16 13:10,2025-02-16 14:00,Transformer fault
+OUT01639,Barrage Feeder,2025-02-25 20:50,2025-02-25 21:33,Planned maintenance
+OUT01639,Barrage Feeder,2025-02-25 20:50,2025-02-25 21:33,Planned maintenance
+OUT01640,Barrage Feeder,2025-02-09 10:05,2025-02-09 10:52,Storm
+OUT01641,Barrage Feeder,2025-02-05 02:10,2025-02-05 02:38,Planned maintenance
+OUT01642,Barrage Feeder,2025-03-09 01:45,2025-03-09 02:18,Storm
+OUT01643,Barrage Feeder,2025-03-08 17:40,2025-03-08 19:03,Planned maintenance
+OUT01644,Barrage Feeder,2025-03-17 17:55,2025-03-17 16:45,Line fault
+OUT01645,Barrage Feeder,2025-04-19 06:10,2025-04-19 06:42,Cable damage
+OUT01646,Barrage Feeder,2025-04-21 17:15,2025-04-21 18:10,Planned maintenance
+OUT01647,Barrage Feeder,2025-05-03 17:05,2025-05-03 18:01,Line fault
+OUT01648,Barrage Feeder,2025-05-30 20:45,2025-05-30 21:13,Line fault
+OUT01649,Barrage Feeder,05/05/2025 10:20,05/05/2025 11:02,Line fault
+OUT01650,Barrage Feeder,2025-05-16 10:45,2025-05-16 11:08,Cable damage
+OUT01651,Barrage Feeder,2025-05-30 06:25,2025-05-30 11:24,Cable damage
+OUT01652,Barrage Feeder,2025-06-10 11:38,2025-06-10 11:00,Storm
+OUT01653,Barrage Feeder,2025-06-30 00:05,2025-06-30 01:40,Storm
+OUT01654,Barrage Feeder,2025-06-29 10:25,2025-06-29 12:19,Planned maintenance
+OUT01655,Barrage Feeder,2025-07-15 23:15,2025-07-16 00:47,Planned maintenance
+OUT01656,Barrage Feeder,2025-07-20 15:45,2025-07-20 16:10,Line fault
+OUT01657,Barrage Feeder,2025-08-10 10:30,2025-08-10 11:08,Planned maintenance
+OUT01658,Barrage Feeder,2025-08-29 22:15,2025-08-30 03:21,Planned maintenance
+OUT01659,Barrage Feeder,2025-08-18 20:20,2025-08-18 21:50,Planned maintenance
+OUT01660,Barrage Feeder,2025-08-25 06:25,2025-08-25 07:21,Cable damage
+OUT01661,Barrage Feeder,2025-08-22 09:40,2025-08-22 11:21,Planned maintenance
+OUT01662,Barrage Feeder,2025-08-09 15:45,2025-08-09 17:05,Line fault
+OUT01663,Barrage,2025-09-01 21:20,2025-09-01 21:30,Line fault
+OUT01664,Barrage Feeder,2025-09-09 13:30,2025-09-09 16:12,Cable damage
+OUT01665,Barrage Feeder,2025-09-22 10:05,2025-09-22 12:22,Overload
+OUT01666,Barrage-Feeder,2025-10-09 16:00,2025-10-09 17:16,Cable damage
+OUT01667,Barrage Feeder  ,2025-10-12 23:20,2025-10-13 00:50,Line fault
+OUT01668,Barrage Feeder,2025-11-29 11:45,2025-11-29 12:42,Storm
+OUT01669,Barrage Feeder,2025-12-07 17:40,2025-12-07 18:44,Line fault
+OUT01670,Barrage Feeder,03/12/2025 16:35,03/12/2025 18:08,Transformer fault
+OUT01671,Barrage Feeder,2025-12-30 11:20,2025-12-30 12:39,Storm
+OUT01672,Barrage Feeder,2025-12-04 01:55,2025-12-04 02:42,Transformer fault
+OUT01673,Barrage Feeder,2025-12-14 01:45,2025-12-14 04:23,Storm
+OUT01674,Barrage Feeder,2025-12-26 07:35,2025-12-26 08:07,Storm
+OUT01675,Barrage Feeder,2025-12-08 00:45,2025-12-08 02:50,Line fault
+OUT01676,Stonebridge Feeder,23/01/2025 16:40,23/01/2025 18:30,line fault
+OUT01677,Stonebridge Feeder,2025-01-06 04:55,2025-01-06 06:02,Transformer fault
+OUT01678,Stonebridge Feeder,2025-01-09 16:10,2025-01-09 18:30,Cable damage
+OUT01679,Stonebridge Feeder,2025-02-04 23:15,2025-02-05 00:35,Cable damage
+OUT01680,Stonebridge Feeder,2025-02-09 18:45,2025-02-09 19:37,Transformer fault 
+OUT01681,Stonebridge Feeder,2025-02-22 19:20,2025-02-22 23:23,Storm
+OUT01682,Stonebridge Feeder,2025-02-19 03:50,2025-02-19 05:08,Line fault
+OUT01683,Stonebridge Feeder,2025-02-17 04:20,2025-02-17 06:18,Transformer fault
+OUT01684,Stonebridge Feeder,2025-02-23 16:55,2025-02-23 18:04,Transformer fault
+OUT01685,Stonebridge Feeder,2025-03-18 10:50,2025-03-18 11:22,Storm
+OUT01686,Stonebridge Feeder,2025-03-29 11:20,2025-03-29 12:58,Line fault
+OUT01687,Stonebridge Feeder,2025-04-06 04:55,2025-04-06 06:00,Storm
+OUT01688,Stonebridge Feeder,2025-04-11 04:30,2025-04-11 07:41,Storm
+OUT01689,Stonebridge Feeder,2025-04-15 21:15,2025-04-15 22:53,Overload
+OUT01690,Stonebridge Feeder,2025-04-18 22:30,2025-04-19 00:52,Planned maintenance
+OUT01691,Stonebridge Feeder,2025-04-19 14:30,2025-04-19 16:06,Transformer fault
+OUT01691,Stonebridge Feeder,2025-04-19 14:30,2025-04-19 16:06,Transformer fault
+OUT01692,Stonebridge Feeder,2025-04-10 14:55,2025-04-10 18:52,Cable damage
+OUT01693,Stonebridge Feeder  ,2025-04-04 21:30,2025-04-04 22:34,Transformer fault
+OUT01694,Stonebridge Feeder,2025-04-08 13:05,2025-04-08 14:11,PLANNED MAINTENANCE
+OUT01695,Stonebridge Feeder,15/05/2025 07:00,15/05/2025 07:32,Storm
+OUT01696,Stonebridge Feeder,2025-05-12 11:40,2025-05-12 15:06,Transformer fault
+OUT01697,Stonebridge Feeder,2025-05-31 09:30,2025-05-31 12:59,Overload
+OUT01698,Stonebridge Feeder,06/05/2025 04:40,06/05/2025 04:51,Storm
+OUT01699,Stonebridge Feeder,2025-05-25 14:50,2025-05-25 15:51,Line fault
+OUT01700,Stonebridge Feeder,2025-05-22 22:00,2025-05-22 22:31,Planned maintenance
+OUT01701,Stonebridge Feeder,2025-05-20 21:05,2025-05-20 23:08,Storm
+OUT01702,Stonebridge Feeder,2025-05-25 19:50,2025-05-25 20:45,Line fault
+OUT01703,Stonebridge Feeder,2025-05-01 10:35,2025-05-01 12:46,Transformer fault
+OUT01704,Stonebridge Feeder,2025-06-04 06:25,2025-06-04 08:45,Overload
+OUT01705,Stonebridge Feeder,10/06/2025 17:25,10/06/2025 18:06,Cable damage
+OUT01706,Stonebridge Fdr,2025-06-12 22:25,2025-06-12 23:55,Cable damage
+OUT01707,Stonebridge Feeder,2025-06-28 03:45,2025-06-28 04:31,Overload
+OUT01708,Stonebridge Feeder,2025-06-16 04:35,2025-06-16 05:02,Line fault
+OUT01709,Stonebridge Feeder,2025-06-14 04:30,2025-06-14 06:53,Overload
+OUT01710,Stonebridge Feeder,2025-06-07 18:20,2025-06-07 19:14,Overload
+OUT01711,Stonebridge Feeder,2025-06-26 22:30,2025-06-26 23:50,Overload
+OUT01712,Stonebridge Feeder,2025-06-21 00:15,2025-06-21 02:06,Overload
+OUT01713,Stonebridge Feeder,2025-06-25 13:00,2025-06-25 15:58,Overload
+OUT01714,Stonebridge Feeder,2025-06-01 20:15,2025-06-01 22:58,LINE FAULT
+OUT01714,Stonebridge Feeder,2025-06-01 20:15,2025-06-01 22:58,LINE FAULT
+OUT01715,Stonebridge Feeder,2025-06-14 05:30,2025-06-14 06:25,Line fault
+OUT01716,Stonebridge Feeder,2025-06-12 23:45,2025-06-13 01:31,Overload
+OUT01717,Stonebridge Feeder,2025-06-15 04:20,2025-06-15 05:52,Overload
+OUT01718,Stonebridge Feeder,2025-06-04 17:50,2025-06-04 22:33,Planned maintenance
+OUT01719,Stonebridge Feeder,2025-06-14 05:00,2025-06-14 05:58,Planned maintenance 
+OUT01720,Stonebridge Feeder,2025-07-30 20:35,2025-07-30 21:43,Cable damage
+OUT01721,Stonebridge Feeder,2025-07-12 10:05,2025-07-12 11:54,Transformer fault
+OUT01722,Stonebridge Feeder,2025-07-26 04:10,2025-07-26 09:52,Overload
+OUT01723,Stonebridge Feeder,2025-07-13 07:25,2025-07-13 07:59,planned maintenance
+OUT01724,Stonebridge Feeder,2025-07-04 10:10,,overload
+OUT01725,stonebridge feeder,2025-07-31 07:15,2025-07-31 08:27,Overload
+OUT01726,Stonebridge Feeder,2025-07-20 09:40,2025-07-20 10:34,Storm
+OUT01727,Stonebridge Feeder,2025-07-28 19:55,2025-07-28 21:48,Line fault
+OUT01727,Stonebridge Feeder,2025-07-28 19:55,2025-07-28 21:48,Line fault
+OUT01728,Stonebridge Feeder,2025-07-26 07:25,2025-07-26 08:52,Planned maintenance
+OUT01729,Stonebridge Feeder,18/07/2025 13:40,18/07/2025 16:44,Planned maintenance
+OUT01730,Stonebridge Feeder,2025-07-16 20:15,2025-07-16 21:16,Overload
+OUT01731,Stonebridge Feeder,2025-07-24 09:50,2025-07-24 10:58,Overload
+OUT01732,Stonebridge Feeder,2025-08-12 05:40,2025-08-12 06:49,Cable damage
+OUT01733,Stonebridge Feeder,2025-08-26 01:00,2025-08-26 01:44,Line fault
+OUT01734,STONEBRIDGE FEEDER,2025-08-31 16:10,2025-08-31 17:11,Overload
+OUT01734,STONEBRIDGE FEEDER,2025-08-31 16:10,2025-08-31 17:11,Overload
+OUT01735,Stonebridge Feeder,2025-09-17 03:55,2025-09-17 07:38,Cable damage
+OUT01736,Stonebridge Feeder,2025-09-17 03:45,2025-09-17 04:32,Line fault
+OUT01737,Stonebridge Feeder,2025-09-10 16:55,2025-09-10 17:17,overload
+OUT01738,Stonebridge Feeder,2025-09-08 01:00,2025-09-08 04:26,Planned maintenance
+OUT01739,Stonebridge Feeder,24/09/2025 22:20,25/09/2025 01:02,Transformer fault
+OUT01740,Stonebridge Feeder,2025-09-09 07:20,2025-09-09 09:30,Line fault
+OUT01741,Stonebridge Feeder,2025-10-19 01:50,2025-10-19 06:52,Overload
+OUT01742,Stonebridge Feeder,2025-11-19 10:20,2025-11-19 13:20,Storm
+OUT01743,Stonebridge Feeder,2025-11-09 23:05,2025-11-10 00:52,Cable damage
+OUT01744,Stonebridge Feeder,2025-11-27 06:05,2025-11-27 06:42,Transformer fault
+OUT01745,Stonebridge Feeder,2025-11-21 12:40,2025-11-21 13:34,Cable damage
+OUT01746,Stonebridge,2025-12-22 10:05,2025-12-22 11:08,Transformer fault
+OUT01747,Stonebridge Feeder,2025-12-14 11:30,2025-12-14 12:20,Cable damage
+OUT01748,Stonebridge Feeder,2025-12-07 21:20,2025-12-08 00:10,Cable damage
+OUT01749,Stonebridge Feeder,25/12/2025 18:10,25/12/2025 20:26,Planned maintenance
+OUT01749,Stonebridge Feeder,25/12/2025 18:10,25/12/2025 20:26,Planned maintenance
+OUT01750,Mango Grove Feeder,2025-01-02 21:40,2025-01-02 22:54,Storm
+OUT01751,Mango Grove Feeder,2025-01-20 16:45,2025-01-20 17:36,Line fault 
+OUT01752,Mango Grove Feeder,2025-01-13 20:45,2025-01-13 21:36,Storm
+OUT01753,Mango Grove Feeder,19/01/2025 15:35,19/01/2025 16:20,Planned maintenance
+OUT01754,Mango Grove Feeder,23/01/2025 09:50,23/01/2025 11:14,Cable damage
+OUT01755,Mango Grove Feeder,2025-01-21 00:25,2025-01-21 01:43,Planned maintenance
+OUT01756,Mango Grove Feeder,2025-01-02 23:00,2025-01-02 21:05,Cable damage
+OUT01757,Mango Grove Feeder,2025-02-15 04:20,2025-02-15 05:50,Cable damage
+OUT01758,Mango Grove Feeder,2025-02-22 15:30,2025-02-22 17:06,Transformer fault
+OUT01759,Mango Grove Feeder,2025-03-31 18:25,2025-03-31 19:32,Planned maintenance
+OUT01760,Mango Grove Feeder,2025-03-19 22:25,2025-03-20 04:23,Storm
+OUT01761,Mango Grove Feeder,2025-04-02 19:10,2025-04-02 21:28,Line fault
+OUT01762,Mango Grove Feeder,2025-04-24 18:35,2025-04-24 19:14,Line fault
+OUT01763,Mango Grove Feeder,2025-04-22 14:40,2025-04-22 16:52,Line fault
+OUT01764,Mango Grove Feeder,2025-04-03 01:40,2025-04-03 03:04,Overload
+OUT01765,Mango Grove Feeder,2025-04-06 21:55,2025-04-06 22:12,Overload
+OUT01766,Mango Grove Feeder,2025-05-05 10:40,2025-05-05 13:45,Overload
+OUT01767,Mango Grove Feeder,2025-05-25 17:10,2025-05-25 17:57,Line fault
+OUT01768,Mango Grove Feeder,2025-05-28 16:15,2025-05-28 16:54,Line fault
+OUT01769,Mango Grove Feeder,2025-05-28 11:45,2025-05-28 14:09,Overload
+OUT01770,Mango Grove Feeder,2025-05-05 22:40,2025-05-05 23:32,Overload
+OUT01771,Mango Grove Feeder,2025-05-16 22:55,2025-05-16 23:34,Line fault
+OUT01772,Mango Grove Feeder,2025-06-04 04:05,2025-06-04 04:38,OVERLOAD
+OUT01773,Mango Grove Feeder,2025-06-23 02:40,2025-06-23 04:01,Overload 
+OUT01774,Mango Grove Feeder,2025-06-15 16:50,2025-06-15 18:19,Overload
+OUT01775,Mango Grove Feeder,2025-06-06 14:55,2025-06-06 16:33,Overload
+OUT01776,Mango Grove Feeder,2025-06-04 12:15,2025-06-04 15:55,storm
+OUT01777,Mango Grove Feeder,2025-06-13 23:20,2025-06-14 00:26,Line fault
+OUT01778,Mango Grove Feeder,2025-06-25 02:35,2025-06-25 04:03,Overload
+OUT01778,Mango Grove Feeder,2025-06-25 02:35,2025-06-25 04:03,Overload
+OUT01779,Mango Grove Feeder,2025-06-18 11:10,2025-06-18 12:33,Line fault
+OUT01780,Mango Grove Feeder,2025-06-05 19:00,2025-06-05 20:41,Planned maintenance
+OUT01781,Mango Grove Feeder,2025-06-26 18:50,2025-06-26 20:37,Storm
+OUT01782,Mango Grove Feeder,2025-07-27 16:20,2025-07-27 17:47,Overload
+OUT01783,Mango Grove Feeder,2025-07-21 18:05,2025-07-21 18:49,Transformer fault
+OUT01784,Mango Grove Feeder,2025-07-09 08:30,2025-07-09 10:49,Transformer fault
+OUT01785,Mango Grove Feeder,2025-08-01 01:20,2025-08-01 05:06,Overload
+OUT01786,Mango Grove Feeder,2025-08-02 11:45,2025-08-02 13:32,Planned maintenance
+OUT01787,Mango Grove Feeder,2025-08-23 20:45,2025-08-23 21:39,Overload
+OUT01788,Mango Grove Feeder,2025-08-20 23:10,2025-08-21 00:46,Planned maintenance
+OUT01789,Mango Grove Feeder,2025-08-10 09:30,2025-08-10 10:21,Overload
+OUT01790,Mango Grove Feeder,2025-08-05 18:35,,Overload
+OUT01791,Mango Grove Feeder,2025-08-17 23:35,2025-08-18 00:27,Overload
+OUT01792,Mango Grove Feeder,2025-08-15 12:45,2025-08-15 13:43,Cable damage
+OUT01793,Mango Grove Feeder,2025-08-29 18:55,2025-08-29 20:08,Line fault
+OUT01794,Mango Grove Feeder,2025-08-08 15:40,2025-08-08 18:16,Overload
+OUT01795,Mango Grove Feeder,2025-08-17 22:05,2025-08-17 23:49,Line fault
+OUT01796,Mango Grove Feeder,2025-08-26 22:40,2025-08-27 12:40,Overload
+OUT01797,Mango Grove Feeder,2025-08-10 05:15,2025-08-10 06:23,Storm
+OUT01798,Mango Grove Feeder,16/08/2025 09:35,16/08/2025 10:31,Overload
+OUT01798,Mango Grove Feeder,16/08/2025 09:35,16/08/2025 10:31,Overload
+OUT01799,Mango Grove Feeder,2025-09-30 00:07,2025-09-29 21:10,Overload
+OUT01800,Mango Grove Feeder,2025-09-12 19:25,,Line fault
+OUT01801,Mango Grove Feeder,2025-09-05 08:05,2025-09-05 08:40,Transformer fault
+OUT01802,Mango Grove Feeder,25/09/2025 12:50,25/09/2025 13:44,Line fault
+OUT01803,Mango Grove Feeder,13/09/2025 19:55,13/09/2025 21:12,Planned maintenance
+OUT01804,Mango Grove Feeder,2025-09-01 13:55,2025-09-01 15:39,Overload
+OUT01805,Mango Grove Feeder,2025-10-01 07:45,2025-10-01 09:00,Overload
+OUT01806,Mango Grove Feeder,2025-10-15 09:45,2025-10-15 10:40,Line fault
+OUT01807,Mango Grove Feeder,2025-10-05 20:05,2025-10-05 20:29,Storm
+OUT01808,Mango Grove Feeder,2025-10-08 11:15,2025-10-08 12:28,Overload
+OUT01809,Mango Grove Feeder,2025-10-21 21:25,2025-10-21 22:07,Cable damage
+OUT01810,Mango Grove Feeder,2025-10-19 12:45,2025-10-19 14:43,Line fault
+OUT01811,Mango Grove Feeder,2025-10-09 13:05,2025-10-09 14:34,Overload
+OUT01812,MANGO GROVE FEEDER,2025-11-17 04:25,2025-11-17 05:08,Planned maintenance
+OUT01813,Mango Grove Feeder,2025-11-08 10:50,,Line fault
+OUT01813,Mango Grove Feeder,2025-11-08 10:50,,Line fault
+OUT01814,Mango Grove Feeder,2025-11-04 01:05,2025-11-04 02:09,line fault
+OUT01815,Mango Grove Feeder,2025-11-01 22:10,2025-11-01 22:26,Transformer fault
+OUT01816,Mango Grove Feeder,2025-11-03 12:25,2025-11-03 14:27,Transformer fault
+OUT01817,Mango Grove Feeder,2025-12-08 05:45,2025-12-08 08:05,Transformer fault 
+OUT01818,Mango Grove Feeder,2025-12-27 01:45,2025-12-27 03:46,Line fault
+OUT01819,Mango Grove Feeder,2025-12-12 05:20,2025-12-12 07:14,Line fault
+OUT01820,Mango Grove Fdr,2025-12-13 19:45,2025-12-13 20:51,Transformer fault

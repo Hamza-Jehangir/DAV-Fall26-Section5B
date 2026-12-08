@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CityLight 2026 Recovery Plan — Public Citizen Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow">CITYLIGHT PUBLIC TRANSPARENCY PORTAL · REVISED Rs 70M PLAN</span>
+      <h1>Where Is CityLight Investing — And Why?</h1>
+      <p class="subtitle">
+        Explore all <strong>40 neighbourhood feeders</strong> across Central, Industrial, Suburban, and Rural areas.
+        Compare energy losses, bill payment recovery, power outage hours, and households served — and switch smoothly
+        between <strong>2025 Current Conditions</strong> and <strong>2026 Expected Improvements</strong>.
+      </p>
+      <div class="fairness-note">
+        <strong>Our Fairness Commitment:</strong> Every region receives investment under the revised Rs 70 million plan.
+        Losses and outages reflect aging equipment, meter faults, or commercial bypasses — <em>never</em> a judgement on local residents.
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Controls Bar -->
+    <section class="controls-card">
+      <div class="control-group">
+        <span class="control-label">Condition View (Animated)</span>
+        <div class="toggle-pills" role="group" aria-label="Condition toggle">
+          <button id="btnCurrent" class="pill-btn active" data-mode="current">2025 Current Conditions</button>
+          <button id="btnExpected" class="pill-btn" data-mode="expected">2026 Expected After Plan</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Expected Effectiveness</span>
+        <div class="toggle-pills">
+          <button class="eff-btn" data-eff="low">Conservative (Low)</button>
+          <button class="eff-btn active" data-eff="mid">Expected (Mid)</button>
+          <button class="eff-btn" data-eff="high">Optimistic (High)</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Filter Region</span>
+        <select id="filterRegion">
+          <option value="ALL">All 4 Regions (40 Feeders)</option>
+          <option value="Central">Central (10)</option>
+          <option value="Industrial">Industrial (10)</option>
+          <option value="Suburban">Suburban (10)</option>
+          <option value="Rural">Rural (10)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Filter Plan Status</span>
+        <select id="filterStatus">
+          <option value="ALL">All Feeders</option>
+          <option value="SELECTED">Selected for 2026 Plan (7)</option>
+          <option value="NOT_SELECTED">Not Selected / Phase 2 (33)</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <span class="control-label">Search Feeder</span>
+        <input type="text" id="searchInput" placeholder="e.g. Brick Kiln, Meadow..." />
+      </div>
+    </section>
+
+    <!-- Live Animated Summary Strip -->
+    <section class="summary-strip" id="summaryStrip"></section>
+
+    <!-- Main Linked Visuals Grid -->
+    <section class="visuals-grid">
+      <!-- Left: All-40 Feeders Multi-Metric Comparison (Controlled Create/Update/Remove SVG) -->
+      <div class="panel chart-panel">
+        <div class="panel-head">
+          <div>
+            <h2>All Feeders Compared: Losses, Payment Recovery, Reliability &amp; Consumers</h2>
+            <p class="hint">
+              X = Unbilled Energy Loss (%) · Y = Payment Recovery (%) · Circle Size = Consumer Count ·
+              Border/Glow = Selected for 2026 Plan · Fill = Outage Hours (Green &lt;60h, Amber 60–95h, Red &gt;95h).
+              <strong>Click any circle to inspect its 12-month story.</strong>
+            </p>
+          </div>
+          <div class="legend-row">
+            <span class="dot green"></span>&lt;60h Outages
+            <span class="dot amber"></span>60–95h
+            <span class="dot red"></span>&gt;95h
+            <span class="ring-swatch"></span>Selected in Rs 70M Plan
+          </div>
+        </div>
+        <svg id="bubbleChart" viewBox="0 0 700 430" aria-label="40 Feeders Comparison Chart"></svg>
+        <div class="join-telemetry" id="joinTelemetry"></div>
+      </div>
+
+      <!-- Right: Linked Feeder Story & 12-Month History -->
+      <div class="panel detail-panel">
+        <div id="feederStoryBox"></div>
+        <div class="history-charts">
+          <h3>Linked 12-Month History (2025)</h3>
+          <p class="hint">Top: Monthly Energy Supplied vs Billed (MWh) · Bottom: Monthly Total Outage Hours &amp; Overload Hours</p>
+          <svg id="historyEnergySvg" viewBox="0 0 520 185"></svg>
+          <svg id="historyOutageSvg" viewBox="0 0 520 175"></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Visible Feeders 4-Metric Comparison Strips -->
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Feeder-by-Feeder Scorecards (<span id="visibleCount">40</span> shown)</h2>
+          <p class="hint">Sorted by Composite Priority Score. Click any card to update the linked monthly history above.</p>
+        </div>
+        <div>
+          <label for="sortBy" class="inline-lbl">Sort by:</label>
+          <select id="sortBy">
+            <option value="priority">Priority Score</option>
+            <option value="loss">Unbilled Losses (%)</option>
+            <option value="collection">Lowest Payment Recovery</option>
+            <option value="outages">Most Outage Hours</option>
+            <option value="consumers">Most Consumers</option>
+          </select>
+        </div>
+      </div>
+      <div id="feederCards" class="cards-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    CityLight Public Consultation Data · All figures verified against cleaned 2025 operational records (including Rural Sep–Dec meter fault correction).
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

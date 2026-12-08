@@ -1,0 +1,10 @@
+scope,hypothesis,test,statistic_1,p_value_1,statistic_2,p_value_2,interpretation
+Monthly (n=480),Loading % vs Total Outage Hours,Pearson r & Spearman rho,r=0.5169,3.744e-34,rho=0.3919,4.566e-19,Statistically significant positive association (correlation does not prove causation)
+Monthly (n=480),Loading % vs Overload Outage Hours,Pearson r & Spearman rho,r=0.6266,1.032e-53,rho=0.6377,3.746e-56,Statistically significant positive association (correlation does not prove causation)
+Monthly (n=480),Unbilled Loss % vs Non-Payment %,Pearson r & Spearman rho,r=0.8485,3.440e-134,rho=0.8436,3.559e-131,Statistically significant positive association (correlation does not prove causation)
+Feeder (n=40),Peak Loading % vs Total Outage Hours,Pearson r & Spearman rho,r=0.6790,1.459e-06,rho=0.7168,1.963e-07,Statistically significant positive association (correlation does not prove causation)
+Feeder (n=40),Peak Loading % vs Overload Outage Hours,Pearson r & Spearman rho,r=0.8679,4.146e-13,rho=0.9234,2.211e-17,Statistically significant positive association (correlation does not prove causation)
+Feeder (n=40),Unbilled Loss % vs Non-Payment %,Pearson r & Spearman rho,r=0.8825,5.109e-14,rho=0.8809,6.590e-14,Statistically significant positive association (correlation does not prove causation)
+Feeder (n=40),"Overload hours: Peak >=95% (n=17, med=37.68h) vs <95% (n=23, med=4.62h)",Mann-Whitney U (one-sided),U=384.0,1.346e-07,Ratio=8.16x,,Feeders at >=95% peak loading experience ~8.2x higher median overload outage hours
+"Regional (4 regions, n=40)",Unbilled Loss % differs across regions (despite high intra-regional dispersion),Kruskal-Wallis H,H=16.0098,1.129e-03,,,"Regional medians differ, yet within-region ranges span 15-23 percentage points"
+Rural Feeders (n=10),Rural Loss % Pre-Memo (mean 27.11%) vs Post-Memo (mean 23.98%),Paired t-test,t=39.7407,2.012e-11,Delta=-3.13 pp,,Memo 1.14x fault correction lowers Rural reported loss rate by 3.13 percentage points on average
